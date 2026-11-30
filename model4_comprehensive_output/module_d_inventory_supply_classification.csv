@@ -1,0 +1,32 @@
+facility_id,facility_name,facility_category,stock_quantity,minimum_stock_level,avg_daily_demand_30d,supplier_lead_time_days,days_of_cover,supplies_classification,inventory_purchase_recommendation
+FAC001,Hot Desk Table,Furniture,,,,14,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC017,Charging Cable / Adapter,Electrical,23.0,8.0,0.033,4,697.0 days,Sufficient Stock,No purchase needed; 697.0 days of cover available
+FAC018,Air Conditioner - Open Floor,Climate Control,,,,14,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC030,Projector / Display - MR07,Other,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC012,Printer / Scanner / Photocopier,Printing,,,,12,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC016,Power Sockets - Meeting & Cabin,Electrical,,,,5,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC013,Printer Paper (A4 ream),Printing,30.0,10.0,0.933,3,32.2 days,Sufficient Stock,No purchase needed; 32.2 days of cover available
+FAC015,Power Sockets - Open Floor,Electrical,,,,5,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC011,Internet Router / Core Switch,Internet,,,,10,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC019,Air Conditioner - Meeting & Cabin,Climate Control,,,,14,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC004,Dedicated Desk Ergonomic Chair,Furniture,,,,14,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC029,Projector / Display - MR06,Other,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC026,Projector / Display - MR03,Other,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC005,Meeting Room Table,Furniture,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC027,Projector / Display - MR04,Other,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC025,Projector / Display - MR02,Other,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC003,Dedicated Desk,Furniture,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC006,Meeting Room Chair,Furniture,,,,10,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC024,Projector / Display - MR01,Other,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC023,Locker,Other,,,,14,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC014,Printer Toner Cartridge,Printing,8.0,2.0,0.0,5,Demand unrecorded,Sufficient Stock,Stock above minimum; no purchase needed
+FAC028,Projector / Display - MR05,Other,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC007,Cabin Desk,Furniture,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC022,Drinking Water Can (20L),Drinking Water,13.0,12.0,4.167,1,3.1 days,Below Safety Threshold (Reorder Due Soon),Reorder justified by demand: 3.1 days cover <= 4 lead days
+FAC002,Hot Desk Ergonomic Chair,Furniture,,,,14,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC008,Cabin Ergonomic Chair,Furniture,,,,14,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC021,Water Dispenser,Drinking Water,,,,10,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC009,Wi-Fi Access Point - Open Floor,Internet,,,,7,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC020,Ventilation / Exhaust Fan,Climate Control,,,,7,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,,,,7,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy
+FAC031,Projector / Display - MR08,Other,,,,21,N/A (Durable Asset),Durable Asset (Not a Consumable Supply),No stock purchase - apply equipment maintenance policy

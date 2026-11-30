@@ -1,0 +1,2 @@
+rows,selected_k,silhouette,davies_bouldin,calinski_harabasz,pca_variance_explained_pct
+2000,5,0.3145855679066695,1.2332333788898793,670.8687608451444,46.60798444530082

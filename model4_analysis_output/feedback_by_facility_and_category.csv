@@ -1,0 +1,22 @@
+﻿facility_name,feedback_category,feedback_count,mean_feedback_rating,most_common_sentiment
+Air Conditioner - Meeting & Cabin,Cooling,16,3.9375,Positive
+Air Conditioner - Open Floor,Cooling,109,4.18348623853211,Positive
+Cabin Ergonomic Chair,Comfort,82,4.353658536585366,Positive
+Dedicated Desk Ergonomic Chair,Comfort,283,4.180212014134276,Positive
+Hot Desk Ergonomic Chair,Comfort,235,4.017021276595744,Positive
+Hot Desk Table,Comfort,2,3.0,Neutral
+Locker,Other,2,3.0,Neutral
+Meeting Room Chair,Comfort,50,4.44,Positive
+Power Sockets - Meeting & Cabin,Power,23,4.434782608695652,Positive
+Power Sockets - Open Floor,Power,91,4.065934065934066,Positive
+Printer / Scanner / Photocopier,Printing,125,4.144,Positive
+Projector / Display - MR01,Other,1,2.0,Negative
+Water Dispenser,Drinking Water,115,4.208695652173913,Positive
+Wi-Fi Access Point - Meeting & Cabin,Internet,119,4.319327731092437,Positive
+Wi-Fi Access Point - Open Floor,Internet,568,4.140845070422535,Positive
+,Availability,181,3.3756906077348066,Positive
+,Cleanliness,654,4.351681957186544,Positive
+,Noise,81,4.098765432098766,Positive
+,Other,403,3.2431761786600495,Positive
+,Price,182,3.131868131868132,Negative
+,Privacy,78,4.3076923076923075,Positive

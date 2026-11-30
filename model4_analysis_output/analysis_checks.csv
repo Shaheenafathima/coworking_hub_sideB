@@ -1,0 +1,6 @@
+﻿area,check,status,details
+utilization,Data loaded,PASS,"20440 rows, 22 columns"
+customer_usage,Data loaded,PASS,"14764 rows, 26 columns"
+facility_usage,Data loaded,PASS,"13131 rows, 19 columns"
+inventory,Data loaded,PASS,"372 rows, 30 columns"
+feedback,Data loaded,PASS,"3400 rows, 13 columns"

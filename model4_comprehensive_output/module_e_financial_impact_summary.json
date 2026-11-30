@@ -1,0 +1,12 @@
+{
+    "annual_maintenance_incurred_inr": 611874.0,
+    "monthly_avg_maintenance_inr": 50989.5,
+    "estimated_annual_operating_cost_inr": 3763333.108333333,
+    "blind_replacement_capex_inr": 74000.0,
+    "potential_repair_first_savings_inr": 40700.0,
+    "total_workspace_actual_revenue_inr": 1628928.54,
+    "idle_capacity_opportunity_value_inr": 1959476.9414243563,
+    "realistic_10pct_offpeak_revenue_inr": 195947.69414243565,
+    "lost_cancellation_spend_inr": 0.0,
+    "profit_measurement_statement": "Actual profit improvement must be measured through pilot tracking (A/B testing of off-peak passes and vendor repair quotes) rather than assumed as guaranteed gains."
+}

@@ -1,0 +1,38 @@
+{
+    "model_name": "Random Forest Regressor",
+    "target": "utilization_rate",
+    "dataset": "4_workspace_utilization_dataset.csv",
+    "original_rows": 20440,
+    "valid_rows": 20440,
+    "distinct_dates": 365,
+    "features": [
+        "calendar_year",
+        "calendar_month",
+        "calendar_day",
+        "calendar_day_of_week",
+        "calendar_is_weekend",
+        "hour",
+        "workspace_type",
+        "total_capacity",
+        "is_holiday",
+        "is_event_day",
+        "is_exam_season"
+    ],
+    "train_rows": 16352,
+    "test_rows": 4088,
+    "train_start_date": "2025-10-01",
+    "train_end_date": "2026-07-19",
+    "test_start_date": "2026-07-20",
+    "test_end_date": "2026-09-30",
+    "baseline_metrics": {
+        "MAE": 0.2790109674340392,
+        "RMSE": 0.32191078230664005,
+        "R2": -0.018157649175597923
+    },
+    "random_forest_metrics": {
+        "MAE": 0.056196586087386494,
+        "RMSE": 0.07151181175127977,
+        "R2": 0.9497542256736893
+    },
+    "data_provenance_note": "Dataset provenance is unverified. Metrics describe this dataset and do not establish real-world predictive performance."
+}

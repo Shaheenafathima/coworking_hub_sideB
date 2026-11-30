@@ -1,0 +1,2001 @@
+member_id,age,profession,industry,membership_type,membership_duration_months,monthly_spending,visit_frequency,workspace_booking_count,average_booking_hours,event_participation_count,preferred_workspace,interests,membership_status,feedback_rating
+M0001,21.0,Founder,Design,Premium,12,44.5,4,4,0.7,2,Hot Desk,"Ai, Business, Finance",Cancelled,5.0
+M0002,46.0,Student,Consulting,Monthly,8,461.02,9,8,4.77,3,Dedicated Desk,Technology,Cancelled,3.1
+M0003,42.0,Entrepreneur,IT,Weekly,19,116.63,11,10,0.5,2,Hot Desk,"Business, Marketing, Technology",Active,4.5
+M0004,34.0,Marketer,Marketing,Monthly,24,121.66,6,6,1.49,1,Hot Desk,"Art, Marketing",Active,4.5
+M0005,34.0,Freelancer,Consulting,Daily,10,590.75,7,8,6.25,3,Hot Desk,"Ai, Writing",Active,3.9
+M0006,49.0,Developer,Manufacturing,Monthly,27,332.01,9,9,4.4,1,Dedicated Desk,Photography,Active,4.1
+M0007,,Marketer,Education,Monthly,23,63.91,3,2,1.8,1,Dedicated Desk,"Ai, Finance",Active,4.4
+M0008,43.0,Developer,Media,Daily,6,155.72,8,6,1.25,1,Hot Desk,"Finance, Technology",Active,3.9
+M0009,25.0,Freelancer,Finance,Daily,33,499.31,6,7,6.9,1,Meeting Room,"Business, Finance, Marketing",Active,3.7
+M0010,21.0,Writer,Finance,Monthly,2,135.26,5,5,1.35,0,Hot Desk,"Business, Design, Finance",Active,3.6
+M0011,37.0,Marketer,Design,Weekly,23,,4,4,3.0,1,Hot Desk,"Ai, Writing",Active,5.0
+M0012,54.0,Entrepreneur,Consulting,Premium,16,435.65,5,4,5.89,1,Dedicated Desk,,Active,3.8
+M0013,45.0,Developer,Media,Monthly,23,893.3199999999999,7,8,3.39,0,Dedicated Desk,Writing,Active,4.2
+M0014,46.0,Analyst,Marketing,Monthly,28,570.84,10,8,5.9,5,Hot Desk,"Art, Business, Startups",Cancelled,4.6
+M0015,44.0,Writer,Education,Weekly,25,234.75,8,8,1.74,0,Cabin,"Ai, Writing",Active,4.0
+M0016,47.0,Entrepreneur,Finance,Monthly,23,25.54,2,2,0.94,3,Hot Desk,"Ai, Business, Design",Expired,4.1
+M0017,36.0,Marketer,Education,Premium,30,230.06,4,3,3.93,5,Hot Desk,"Business, Writing",Cancelled,4.5
+M0018,22.0,Freelancer,Finance,Daily,25,101.35,3,3,5.45,2,Dedicated Desk,"Ai, Design, Technology",Active,3.5
+M0019,49.0,Freelancer,Finance,Weekly,29,201.72,6,6,3.55,3,Hot Desk,"Marketing, Technology",Active,3.0
+M0020,34.0,Marketer,Media,Weekly,15,45.11,6,6,1.1,0,Meeting Room,"Ai, Finance",Active,3.6
+M0021,36.0,Entrepreneur,Finance,Monthly,8,1490.69,12,15,10.0,4,Dedicated Desk,"Photography, Technology",Active,
+M0022,31.0,Writer,IT,Monthly,9,91.63,2,2,0.75,2,Hot Desk,"Ai, Finance",Active,3.7
+M0023,24.0,Writer,Healthcare,Monthly,22,597.45,14,11,2.77,0,Cabin,Photography,Active,4.2
+M0024,52.0,Consultant,Education,Monthly,19,497.15,7,6,5.87,1,Cabin,Finance,Cancelled,3.2
+M0025,46.0,Student,Marketing,Weekly,3,276.04,10,11,2.57,1,Dedicated Desk,"Art, Marketing",Active,5.0
+M0026,41.0,Marketer,Finance,Daily,8,247.63,7,6,3.98,2,Meeting Room,"Art, Finance, Marketing",Active,3.9
+M0027,32.0,Writer,Education,Weekly,34,0.0,7,8,0.5,0,Dedicated Desk,"Art, Startups",Expired,3.8
+M0028,48.0,Analyst,Marketing,Premium,26,223.55,6,5,3.86,0,Hot Desk,"Design, Photography",Active,4.0
+M0029,38.0,Consultant,Media,Monthly,27,73.11,7,6,1.04,4,Cabin,,Active,5.0
+M0030,34.0,Entrepreneur,Marketing,Monthly,7,361.73,9,8,2.81,0,Meeting Room,Ai,Active,4.4
+M0031,34.0,Consultant,Healthcare,Monthly,3,31.14,8,9,0.73,1,Hot Desk,Finance,Active,4.0
+M0032,26.0,Developer,Healthcare,Daily,11,354.88,9,10,4.13,0,Hot Desk,"Art, Photography",Active,2.1
+M0033,21.0,Student,Education,Weekly,30,325.83,8,8,3.51,1,Dedicated Desk,"Marketing, Photography, Writing",Active,5.0
+M0034,38.0,Writer,Education,Weekly,18,187.0,6,5,2.78,1,Cabin,"Ai, Business, Writing",Active,
+M0035,50.0,Analyst,Marketing,Premium,28,,4,5,4.86,0,Hot Desk,"Finance, Photography, Technology",Active,3.5
+M0036,20.0,Founder,IT,Monthly,18,187.29,5,6,3.77,0,Meeting Room,Art,Active,3.6
+M0037,49.0,Consultant,Media,Monthly,18,87.05,11,10,0.71,1,Hot Desk,"Ai, Design",Active,5.0
+M0038,48.0,Student,Media,Daily,22,649.53,11,12,4.77,1,Cabin,"Art, Business",Active,4.1
+M0039,28.0,Analyst,Design,Weekly,34,460.43,9,11,3.81,2,Meeting Room,Writing,Active,3.0
+M0040,41.0,Marketer,Design,Monthly,16,209.29,9,8,1.24,4,Hot Desk,"Art, Finance, Marketing",Active,4.0
+M0041,24.0,Designer,Design,Monthly,21,251.67,11,10,2.49,5,Dedicated Desk,"Design, Photography, Technology",Expired,
+M0042,46.0,Founder,Media,Premium,33,220.47,12,12,1.68,3,Hot Desk,"Business, Design, Photography",Active,4.4
+M0043,43.0,Freelancer,E-commerce,Monthly,14,1254.28,13,13,8.96,1,Dedicated Desk,"Business, Design, Finance",Active,3.8
+M0044,31.0,Freelancer,Finance,Monthly,30,57.21,8,9,0.93,1,Dedicated Desk,"Art, Marketing, Technology",Active,3.0
+M0045,20.0,Designer,Marketing,Monthly,19,249.79,12,12,1.75,1,Cabin,Photography,Active,4.0
+M0046,53.0,Analyst,IT,Premium,31,172.7,7,6,2.35,0,Dedicated Desk,Marketing,Expired,4.1
+M0047,34.0,Marketer,Marketing,Monthly,17,176.4,8,7,2.71,3,Hot Desk,"Photography, Startups, Technology",Expired,3.2
+M0048,51.0,Consultant,Education,Monthly,23,114.38,2,2,1.8,2,Hot Desk,"Finance, Startups, Technology",Active,2.7
+M0049,43.0,Freelancer,Design,Premium,12,183.17,6,4,2.66,1,Hot Desk,"Business, Marketing, Startups",Active,4.3
+M0050,46.0,Writer,Marketing,Weekly,23,350.49,10,9,3.56,2,Dedicated Desk,"Marketing, Startups, Technology",Active,3.9
+M0051,46.0,Developer,Design,Premium,12,,3,2,1.36,2,Meeting Room,Design,Expired,3.9
+M0052,25.0,Entrepreneur,Design,Daily,22,162.28,7,8,1.8,1,Cabin,Ai,Cancelled,4.6
+M0053,31.0,Entrepreneur,E-commerce,Monthly,28,930.03,10,8,7.69,4,Hot Desk,Design,Active,
+M0054,35.0,Analyst,Consulting,Monthly,16,578.61,11,9,4.84,0,Meeting Room,"Design, Photography",Active,4.1
+M0055,36.0,Freelancer,IT,Monthly,16,480.96,12,14,4.76,3,Hot Desk,Marketing,Active,4.6
+M0056,19.0,Entrepreneur,Design,Monthly,12,42.14,7,5,0.67,2,Meeting Room,"Art, Photography, Technology",Active,4.0
+M0057,38.0,Freelancer,Consulting,Monthly,26,,9,10,8.53,2,Hot Desk,"Finance, Photography",Active,3.1
+M0058,23.0,Freelancer,Healthcare,Weekly,21,217.55,6,5,2.28,0,Hot Desk,,Expired,3.6
+M0059,45.0,Entrepreneur,Education,Weekly,19,656.52,9,10,5.14,0,Meeting Room,Design,Active,3.8
+M0060,43.0,Marketer,Healthcare,Weekly,1,155.67,6,5,2.83,0,Dedicated Desk,Writing,Cancelled,3.0
+M0061,52.0,Founder,Finance,Monthly,4,60.16,9,7,0.5,1,Meeting Room,"Finance, Technology",Active,4.4
+M0062,45.0,Consultant,IT,Monthly,1,151.01,5,4,1.88,1,Cabin,"Finance, Photography",Active,4.1
+M0063,31.0,Developer,Media,Weekly,30,409.22,6,7,4.89,1,Hot Desk,"Ai, Photography, Writing",Active,3.6
+M0064,53.0,Freelancer,Healthcare,Premium,30,,10,12,4.99,0,Hot Desk,Writing,Active,4.8
+M0065,33.0,Consultant,E-commerce,Monthly,3,298.5,7,6,2.92,2,Dedicated Desk,"Finance, Technology",Active,3.7
+M0066,,Consultant,Design,Monthly,2,0.0,7,6,0.9,0,Dedicated Desk,"Finance, Technology",Active,5.0
+M0067,51.0,Freelancer,Consulting,Monthly,28,919.6,18,15,5.24,5,Dedicated Desk,"Art, Finance",Active,3.9
+M0068,31.0,Analyst,Marketing,Weekly,19,70.55,4,3,1.35,2,Hot Desk,"Finance, Marketing",Active,3.4
+M0069,20.0,Entrepreneur,E-commerce,Monthly,11,239.08,11,9,2.81,1,Hot Desk,Marketing,Cancelled,3.5
+M0070,35.0,Marketer,Finance,Monthly,22,165.33,3,3,3.72,5,Dedicated Desk,"Ai, Finance",Expired,4.2
+M0071,47.0,Developer,IT,Daily,9,295.26,5,4,3.98,1,Hot Desk,"Marketing, Startups",Expired,3.4
+M0072,25.0,Writer,E-commerce,Premium,7,88.59,4,4,3.62,5,Dedicated Desk,"Business, Photography",Active,4.2
+M0073,,Marketer,Consulting,Premium,13,171.32,8,6,1.18,1,Hot Desk,Writing,Active,3.8
+M0074,22.0,Entrepreneur,Manufacturing,Monthly,32,174.03,6,7,1.74,2,Meeting Room,"Photography, Startups",Active,3.8
+M0075,43.0,Writer,Design,Premium,27,142.73,8,8,1.15,2,Dedicated Desk,"Ai, Photography, Writing",Active,4.1
+M0076,35.0,Marketer,IT,Premium,7,204.38,5,4,4.2,1,Hot Desk,Ai,Active,4.8
+M0077,30.0,Marketer,Manufacturing,Weekly,20,75.71,2,2,3.8,2,Cabin,Design,Active,3.7
+M0078,26.0,Marketer,Media,Monthly,31,,14,12,1.32,2,Dedicated Desk,"Art, Writing",Active,4.2
+M0079,38.0,Designer,Education,Monthly,34,583.31,10,12,4.65,3,Dedicated Desk,"Ai, Business, Writing",Active,4.4
+M0080,42.0,Developer,E-commerce,Weekly,27,351.21,8,9,4.63,1,Hot Desk,"Business, Photography, Startups",Active,3.3
+M0081,52.0,Founder,Manufacturing,Weekly,5,541.84,10,12,5.74,1,Hot Desk,,Expired,4.5
+M0082,34.0,Student,Education,Daily,9,394.86,7,8,3.7,1,Meeting Room,"Ai, Business, Photography",Active,4.7
+M0083,23.0,Entrepreneur,E-commerce,Monthly,8,304.89,7,6,3.88,4,Hot Desk,Business,Active,4.8
+M0084,48.0,Writer,E-commerce,Monthly,6,238.15,12,12,1.84,1,Dedicated Desk,"Design, Photography",Active,3.3
+M0085,41.0,Developer,Healthcare,Monthly,7,86.01,4,4,2.22,1,Hot Desk,"Design, Technology, Writing",Expired,3.4
+M0086,43.0,Writer,Media,Weekly,12,540.93,8,7,5.37,0,Dedicated Desk,"Business, Technology",Active,4.1
+M0087,21.0,Freelancer,Education,Weekly,20,45.03,6,6,1.54,1,Dedicated Desk,"Design, Technology",Expired,4.0
+M0088,29.0,Writer,Manufacturing,Monthly,14,163.58,6,5,1.22,0,Hot Desk,"Design, Finance, Startups",Active,4.1
+M0089,46.0,Entrepreneur,Manufacturing,Monthly,15,,9,10,3.91,1,Hot Desk,"Art, Marketing",Active,3.9
+M0090,48.0,Student,Manufacturing,Premium,9,196.0,14,13,0.5,0,Dedicated Desk,Writing,Active,4.2
+M0091,34.0,Founder,E-commerce,Premium,6,144.5,7,5,1.46,6,Dedicated Desk,"Business, Technology",Active,2.3
+M0092,47.0,Entrepreneur,IT,Premium,35,828.64,13,16,5.9,0,Meeting Room,"Technology, Writing",Active,4.6
+M0093,49.0,Founder,Design,Premium,21,921.57,12,14,6.71,4,Dedicated Desk,"Business, Finance, Photography",Active,5.0
+M0094,32.0,Developer,Marketing,Premium,9,307.75,6,5,5.0,0,Meeting Room,"Art, Marketing, Startups",Active,
+M0095,51.0,Developer,Manufacturing,Monthly,29,322.89,8,6,2.71,1,Meeting Room,"Ai, Marketing, Writing",Active,4.2
+M0096,28.0,Freelancer,Healthcare,Daily,30,198.8,9,10,1.23,4,Hot Desk,"Finance, Photography, Startups",Active,5.0
+M0097,,Analyst,Healthcare,Daily,34,149.82,11,10,0.71,2,Meeting Room,"Art, Marketing, Startups",Active,
+M0098,43.0,Founder,Finance,Monthly,6,105.26,9,9,1.96,2,Meeting Room,"Technology, Writing",Expired,4.3
+M0099,41.0,Freelancer,E-commerce,Weekly,23,,5,5,0.72,1,Dedicated Desk,Startups,Expired,5.0
+M0100,23.0,Designer,Design,Weekly,35,580.33,8,7,8.3,1,Dedicated Desk,"Business, Finance, Marketing",Active,5.0
+M0101,48.0,Analyst,IT,Premium,29,66.78,5,4,1.88,1,Hot Desk,"Startups, Technology",Cancelled,3.4
+M0102,25.0,Writer,Manufacturing,Weekly,8,323.61,10,8,2.07,1,Hot Desk,Ai,Active,3.8
+M0103,47.0,Developer,Finance,Premium,32,107.36,4,3,4.45,2,Hot Desk,"Art, Marketing, Technology",Expired,4.7
+M0104,,Developer,IT,Monthly,15,142.51,7,7,0.6,0,Hot Desk,"Ai, Design, Finance",Cancelled,4.4
+M0105,47.0,Founder,IT,Monthly,18,385.4,17,14,2.11,0,Dedicated Desk,"Photography, Technology, Writing",Active,4.6
+M0106,47.0,Designer,Marketing,Monthly,20,212.61,8,10,2.55,0,Dedicated Desk,Design,Active,2.3
+M0107,46.0,Freelancer,Finance,Weekly,27,109.23,11,12,0.74,2,Hot Desk,"Ai, Finance, Photography",Cancelled,2.7
+M0108,42.0,Developer,Consulting,Monthly,5,788.3799999999999,13,11,1.15,2,Hot Desk,Marketing,Active,5.0
+M0109,35.0,Designer,Healthcare,Weekly,19,133.6,7,7,1.56,1,Hot Desk,"Finance, Marketing, Technology",Active,4.6
+M0110,44.0,Designer,Design,Premium,29,485.69,10,9,5.13,0,Meeting Room,"Photography, Technology",Expired,4.3
+M0111,28.0,Designer,IT,Weekly,20,821.77,11,10,6.57,0,Cabin,"Business, Design",Active,3.2
+M0112,46.0,Writer,Marketing,Weekly,10,0.0,1,1,3.56,2,Hot Desk,Photography,Active,3.8
+M0113,38.0,Analyst,Finance,Monthly,2,480.21,15,12,2.4,2,Cabin,Art,Active,4.5
+M0114,34.0,Analyst,Manufacturing,Monthly,20,44.36,2,1,5.91,3,Cabin,,Cancelled,3.1
+M0115,36.0,Freelancer,Education,Monthly,25,142.79,3,2,4.67,2,Cabin,"Finance, Photography",Active,3.6
+M0116,39.0,Designer,Marketing,Monthly,20,585.41,5,4,9.98,4,Meeting Room,"Finance, Writing",Expired,4.4
+M0117,,Analyst,IT,Weekly,35,149.01,11,12,0.5,2,Dedicated Desk,"Ai, Design, Technology",Active,4.5
+M0118,,Consultant,Finance,Monthly,22,173.31,5,6,2.61,1,Hot Desk,"Ai, Business, Writing",Active,3.7
+M0119,27.0,Consultant,Education,Weekly,18,202.6,10,11,1.64,2,Meeting Room,"Photography, Writing",Active,4.8
+M0120,22.0,Freelancer,IT,Weekly,2,34.21,7,9,0.59,3,Cabin,"Finance, Startups, Writing",Active,4.8
+M0121,34.0,Freelancer,E-commerce,Weekly,20,214.75,5,5,2.63,0,Hot Desk,,Active,2.8
+M0122,42.0,Analyst,Manufacturing,Weekly,6,1196.59,9,8,9.32,2,Dedicated Desk,Marketing,Active,5.0
+M0123,42.0,Consultant,Manufacturing,Weekly,26,116.81,11,13,0.98,3,Dedicated Desk,"Business, Finance",Active,4.9
+M0124,35.0,Writer,Education,Monthly,6,1056.02,11,9,10.0,4,Dedicated Desk,Ai,Active,4.2
+M0125,49.0,Freelancer,E-commerce,Weekly,32,191.12,4,3,4.75,0,Dedicated Desk,Marketing,Active,4.0
+M0126,,Designer,Healthcare,Weekly,11,353.89,4,5,6.07,1,Hot Desk,"Ai, Business, Finance",Expired,4.7
+M0127,20.0,Entrepreneur,IT,Monthly,16,870.33,12,13,6.04,1,Dedicated Desk,"Startups, Technology",Expired,4.5
+M0128,,Writer,IT,Daily,6,267.76,7,8,3.57,3,Hot Desk,"Business, Design, Marketing",Active,3.9
+M0129,39.0,Student,Healthcare,Monthly,8,136.78,9,7,1.86,1,Hot Desk,"Business, Finance",Expired,5.0
+M0130,41.0,Entrepreneur,Marketing,Premium,33,1.67,9,10,0.72,2,Dedicated Desk,"Business, Finance, Photography",Active,2.6
+M0131,38.0,Freelancer,IT,Monthly,10,120.46,14,12,0.99,1,Hot Desk,"Art, Writing",Cancelled,3.6
+M0132,38.0,Analyst,Manufacturing,Premium,18,266.82,7,6,3.92,1,Dedicated Desk,"Finance, Technology",Expired,
+M0133,21.0,Consultant,E-commerce,Daily,35,123.5,5,6,1.92,1,Hot Desk,"Business, Writing",Active,4.1
+M0134,38.0,Entrepreneur,Healthcare,Daily,22,96.22,8,8,1.11,1,Dedicated Desk,"Art, Design, Finance",Expired,4.6
+M0135,47.0,Marketer,Manufacturing,Monthly,2,280.88,7,7,3.15,1,Hot Desk,"Business, Design, Marketing",Active,3.1
+M0136,29.0,Writer,Manufacturing,Monthly,13,387.87,9,11,3.42,1,Hot Desk,Photography,Expired,3.9
+M0137,40.0,Consultant,Manufacturing,Premium,14,356.15,7,8,4.46,1,Cabin,"Business, Marketing, Technology",Active,4.9
+M0138,19.0,Student,Education,Daily,10,130.53,9,7,1.33,2,Dedicated Desk,"Ai, Technology",Active,3.1
+M0139,30.0,Consultant,Consulting,Monthly,9,68.89,5,4,2.4,1,Dedicated Desk,"Business, Marketing, Writing",Expired,3.9
+M0140,34.0,Marketer,Healthcare,Monthly,18,112.75,6,7,1.36,1,Dedicated Desk,"Design, Technology",Cancelled,3.7
+M0141,54.0,Freelancer,E-commerce,Weekly,14,191.3,13,14,0.84,1,Hot Desk,"Business, Startups, Writing",Active,4.4
+M0142,25.0,Founder,Consulting,Weekly,11,713.75,11,11,5.39,3,Hot Desk,"Finance, Photography, Startups",Active,4.4
+M0143,28.0,Analyst,Finance,Premium,15,231.96,5,4,5.14,1,Hot Desk,"Finance, Marketing",Active,4.2
+M0144,33.0,Writer,Marketing,Daily,13,160.92,7,5,0.52,1,Cabin,Writing,Expired,3.9
+M0145,54.0,Entrepreneur,Finance,Premium,9,283.08,9,11,2.73,0,Dedicated Desk,"Ai, Technology, Writing",Active,4.1
+M0146,49.0,Marketer,Education,Monthly,16,396.51,9,9,5.93,1,Cabin,"Business, Design",Cancelled,4.0
+M0147,19.0,Developer,Marketing,Monthly,33,601.49,12,14,4.57,1,Meeting Room,"Ai, Business, Design",Active,4.1
+M0148,26.0,Analyst,Consulting,Monthly,18,101.25,7,6,1.2,0,Hot Desk,"Art, Business, Finance",Active,5.0
+M0149,48.0,Founder,Consulting,Premium,21,434.28,6,5,6.39,0,Meeting Room,,Active,3.3
+M0150,20.0,Founder,Design,Weekly,35,821.81,10,10,5.94,0,Dedicated Desk,Business,Active,4.3
+M0151,49.0,Entrepreneur,Design,Daily,22,468.68,10,12,3.33,1,Dedicated Desk,Ai,Active,3.4
+M0152,28.0,Entrepreneur,Healthcare,Monthly,8,131.44,6,5,2.13,0,Dedicated Desk,"Design, Finance, Marketing",Active,5.0
+M0153,51.0,Founder,Manufacturing,Monthly,14,109.13,8,7,1.18,0,Dedicated Desk,Business,Active,4.2
+M0154,28.0,Consultant,Manufacturing,Daily,18,335.55,10,10,2.62,3,Hot Desk,"Business, Design",Active,3.2
+M0155,34.0,Freelancer,Education,Weekly,17,880.15,9,7,7.02,2,Hot Desk,"Finance, Startups",Active,3.9
+M0156,42.0,Marketer,Finance,Weekly,6,74.99,6,5,1.23,1,Hot Desk,"Photography, Technology",Active,3.1
+M0157,22.0,Marketer,E-commerce,Daily,4,277.78,3,3,7.44,0,Hot Desk,Technology,Active,3.7
+M0158,38.0,Writer,Design,Daily,13,411.2,11,8,4.42,2,Hot Desk,"Art, Technology, Writing",Active,4.5
+M0159,36.0,Founder,Finance,Premium,32,218.68,7,7,2.62,1,Hot Desk,"Photography, Startups",Expired,5.0
+M0160,47.0,Entrepreneur,IT,Weekly,26,380.16,7,5,5.97,3,Meeting Room,"Ai, Finance",Active,4.9
+M0161,54.0,Founder,Marketing,Premium,30,201.43,7,8,2.56,1,Hot Desk,"Photography, Startups, Writing",Active,4.0
+M0162,42.0,Designer,Design,Premium,7,208.24,6,7,2.26,1,Meeting Room,"Ai, Business, Writing",Active,4.5
+M0163,33.0,Marketer,Healthcare,Daily,15,482.6,8,9,5.22,1,Dedicated Desk,Ai,Active,4.7
+M0164,33.0,Analyst,Education,Monthly,21,155.97,7,7,2.7,1,Hot Desk,"Ai, Marketing",Active,5.0
+M0165,33.0,Analyst,E-commerce,Monthly,16,265.77,10,10,2.56,0,Hot Desk,Art,Active,3.7
+M0166,48.0,Analyst,Media,Monthly,15,77.76,4,3,1.6,4,Hot Desk,Writing,Active,5.0
+M0167,29.0,Entrepreneur,Marketing,Daily,13,182.18,9,9,2.22,4,Hot Desk,"Finance, Startups",Expired,3.3
+M0168,24.0,Founder,Finance,Weekly,2,746.96,9,7,8.05,3,Hot Desk,Technology,Active,4.9
+M0169,30.0,Analyst,Healthcare,Daily,31,88.22,5,5,0.5,0,Cabin,"Art, Finance, Technology",Active,3.7
+M0170,18.0,Analyst,Media,Monthly,33,17.34,8,6,1.19,1,Hot Desk,Business,Cancelled,3.6
+M0171,21.0,Student,Design,Premium,3,267.03,12,12,1.4,0,Dedicated Desk,"Design, Marketing, Photography",Active,3.9
+M0172,21.0,Freelancer,Education,Monthly,15,48.18,4,4,2.41,2,Dedicated Desk,Photography,Active,3.6
+M0173,46.0,Analyst,Healthcare,Monthly,19,58.0,7,7,2.11,2,Dedicated Desk,"Ai, Design, Technology",Expired,4.4
+M0174,44.0,Freelancer,Design,Premium,28,172.02,4,3,3.03,2,Meeting Room,"Ai, Finance, Startups",Active,5.0
+M0175,43.0,Designer,Marketing,Monthly,35,96.26,11,11,0.5,1,Dedicated Desk,Marketing,Active,2.6
+M0176,35.0,Freelancer,Design,Daily,15,58.85,3,3,3.0,1,Hot Desk,Finance,Expired,4.0
+M0177,44.0,Developer,Design,Premium,27,1070.46,12,15,8.01,2,Meeting Room,Marketing,Active,3.3
+M0178,23.0,Marketer,E-commerce,Monthly,33,416.48,9,10,2.7,2,Meeting Room,Business,Active,4.7
+M0179,51.0,Writer,Marketing,Daily,30,125.44,4,3,2.17,3,Cabin,"Finance, Startups, Writing",Active,5.0
+M0180,36.0,Marketer,Marketing,Monthly,11,256.35,4,4,2.46,1,Cabin,"Finance, Startups, Technology",Active,4.0
+M0181,52.0,Writer,Media,Premium,29,365.95,13,10,1.94,1,Dedicated Desk,"Marketing, Photography",Expired,3.6
+M0182,23.0,Designer,Design,Weekly,15,876.98,15,14,4.41,2,Dedicated Desk,"Art, Startups, Technology",Expired,3.0
+M0183,,Writer,Finance,Monthly,1,492.53,10,8,3.36,1,Hot Desk,,Expired,5.0
+M0184,43.0,Writer,Consulting,Weekly,27,263.56,7,7,3.2,1,Dedicated Desk,"Business, Technology",Active,5.0
+M0185,36.0,Writer,IT,Daily,30,242.37,3,3,5.97,2,Cabin,Marketing,Cancelled,2.7
+M0186,34.0,Designer,Healthcare,Daily,13,376.14,9,9,4.45,0,Hot Desk,"Marketing, Startups",Active,4.6
+M0187,24.0,Entrepreneur,Education,Monthly,16,18.09,7,8,0.5,2,Dedicated Desk,"Design, Photography, Startups",Active,3.3
+M0188,32.0,Designer,Education,Premium,13,202.66,10,10,1.91,2,Cabin,"Finance, Technology",Expired,3.7
+M0189,26.0,Marketer,IT,Daily,5,146.36,11,10,0.8,2,Hot Desk,"Business, Marketing, Photography",Expired,3.2
+M0190,29.0,Consultant,Manufacturing,Weekly,35,214.64,12,12,1.36,2,Dedicated Desk,"Finance, Writing",Active,2.7
+M0191,43.0,Entrepreneur,Marketing,Weekly,1,12.25,4,4,1.63,0,Cabin,"Business, Marketing, Photography",Active,4.1
+M0192,41.0,Marketer,Design,Daily,20,159.71,8,8,1.32,1,Hot Desk,"Business, Photography, Writing",Active,5.0
+M0193,40.0,Designer,E-commerce,Monthly,1,398.91,9,9,4.59,5,Hot Desk,"Art, Marketing",Active,3.5
+M0194,31.0,Designer,IT,Monthly,25,447.71,7,7,4.07,4,Hot Desk,Startups,Active,4.7
+M0195,53.0,Writer,Healthcare,Monthly,32,55.95,5,5,1.9,0,Hot Desk,"Marketing, Photography, Startups",Active,4.8
+M0196,21.0,Founder,Marketing,Monthly,23,548.99,9,8,3.96,1,Dedicated Desk,"Technology, Writing",Active,4.6
+M0197,30.0,Designer,Healthcare,Monthly,22,512.84,10,12,3.6,2,Cabin,Art,Expired,5.0
+M0198,22.0,Founder,Finance,Daily,29,327.75,8,7,2.87,1,Hot Desk,"Art, Business",Expired,4.8
+M0199,30.0,Consultant,Manufacturing,Weekly,35,190.99,7,5,2.34,0,Dedicated Desk,"Design, Marketing, Writing",Active,5.0
+M0200,53.0,Developer,Education,Premium,31,221.92,6,7,4.92,0,Hot Desk,Writing,Active,3.3
+M0201,31.0,Entrepreneur,Media,Monthly,9,331.73,10,12,2.56,0,Cabin,"Business, Finance, Photography",Active,4.6
+M0202,51.0,Student,E-commerce,Premium,20,462.22,12,13,3.13,1,Hot Desk,"Design, Photography, Writing",Active,5.0
+M0203,36.0,Student,Design,Premium,29,290.33,9,9,2.97,2,Cabin,"Art, Business",Expired,3.6
+M0204,43.0,Entrepreneur,Finance,Monthly,11,724.42,6,7,1.68,2,Hot Desk,Design,Active,1.7
+M0205,34.0,Marketer,Education,Premium,24,222.73,11,10,1.6,2,Cabin,"Photography, Startups",Expired,3.2
+M0206,27.0,Freelancer,Consulting,Monthly,1,234.55,9,9,2.22,3,Dedicated Desk,"Ai, Art",Active,3.6
+M0207,46.0,Developer,Manufacturing,Daily,31,300.78,8,8,4.53,1,Meeting Room,"Photography, Writing",Expired,4.5
+M0208,53.0,Founder,Manufacturing,Daily,22,205.95,9,9,2.4,3,Dedicated Desk,Writing,Active,3.7
+M0209,27.0,Designer,Education,Daily,27,0.0,7,7,0.5,0,Meeting Room,Startups,Active,4.1
+M0210,46.0,Developer,Media,Daily,29,77.31,5,6,3.35,2,Dedicated Desk,"Art, Design, Technology",Active,3.7
+M0211,27.0,Writer,Finance,Monthly,8,78.19,3,2,1.74,1,Hot Desk,"Ai, Finance, Startups",Active,4.0
+M0212,44.0,Freelancer,E-commerce,Monthly,16,71.4,8,6,1.31,0,Dedicated Desk,Business,Active,4.1
+M0213,47.0,Writer,Marketing,Monthly,31,167.08,5,5,4.23,3,Hot Desk,"Art, Marketing, Photography",Active,3.7
+M0214,,Developer,E-commerce,Monthly,6,426.55,9,9,4.21,1,Cabin,"Finance, Technology",Active,4.7
+M0215,45.0,Developer,Media,Daily,29,337.66,13,15,2.89,3,Hot Desk,Marketing,Active,5.0
+M0216,28.0,Entrepreneur,Manufacturing,Monthly,11,417.67,13,16,2.1,2,Cabin,"Design, Photography, Startups",Active,3.3
+M0217,20.0,Marketer,Marketing,Monthly,21,63.17,3,3,1.8,4,Dedicated Desk,"Business, Design, Finance",Active,
+M0218,21.0,Analyst,Design,Daily,18,112.74,6,7,0.81,2,Dedicated Desk,"Business, Finance",Active,3.1
+M0219,34.0,Designer,Healthcare,Weekly,25,0.0,8,7,0.5,4,Cabin,Finance,Active,2.9
+M0220,51.0,Developer,Finance,Weekly,30,214.69,11,9,1.91,3,Dedicated Desk,"Art, Design, Photography",Active,4.8
+M0221,22.0,Analyst,Finance,Weekly,13,73.54,6,5,1.94,1,Dedicated Desk,"Art, Startups, Technology",Active,5.0
+M0222,34.0,Developer,Healthcare,Premium,7,88.46,6,7,1.23,3,Dedicated Desk,"Ai, Art",Active,3.9
+M0223,44.0,Student,Consulting,Monthly,15,1065.92,13,11,5.95,2,Dedicated Desk,,Active,5.0
+M0224,25.0,Marketer,Healthcare,Monthly,22,136.41,10,8,1.69,0,Cabin,"Art, Finance",Active,3.6
+M0225,44.0,Marketer,E-commerce,Daily,27,280.05,7,7,2.86,2,Hot Desk,Finance,Active,3.9
+M0226,29.0,Writer,Finance,Premium,27,256.13,9,8,3.31,5,Hot Desk,"Marketing, Technology",Active,5.0
+M0227,47.0,Founder,Marketing,Monthly,12,277.66,9,10,3.65,1,Cabin,Ai,Active,3.5
+M0228,39.0,Analyst,Media,Weekly,33,51.78,9,11,1.52,0,Dedicated Desk,Ai,Active,4.7
+M0229,38.0,Designer,Design,Monthly,3,242.35,9,7,2.05,1,Meeting Room,"Art, Startups, Technology",Active,3.9
+M0230,24.0,Analyst,IT,Monthly,5,476.16,16,17,2.66,2,Meeting Room,Writing,Active,3.6
+M0231,35.0,Writer,IT,Monthly,1,199.92,8,6,1.53,1,Meeting Room,"Ai, Design, Writing",Active,3.7
+M0232,49.0,Student,Manufacturing,Daily,33,208.52,5,4,5.57,0,Dedicated Desk,"Design, Technology",Active,
+M0233,18.0,Analyst,Media,Monthly,7,578.96,7,6,10.0,1,Cabin,"Startups, Technology",Expired,5.0
+M0234,46.0,Developer,Education,Daily,22,155.87,6,6,3.24,3,Hot Desk,"Business, Startups",Active,4.3
+M0235,36.0,Consultant,Education,Weekly,29,205.77,6,6,3.22,1,Hot Desk,Finance,Expired,4.0
+M0236,44.0,Freelancer,IT,Daily,27,395.58,6,6,5.31,1,Cabin,"Ai, Startups",Expired,3.6
+M0237,42.0,Designer,Manufacturing,Premium,34,499.28,10,12,4.55,0,Cabin,"Marketing, Startups",Cancelled,4.3
+M0238,33.0,Designer,Finance,Weekly,2,182.26,10,8,2.57,0,Hot Desk,Business,Active,4.7
+M0239,29.0,Marketer,E-commerce,Monthly,15,583.56,9,10,7.66,0,Meeting Room,"Design, Startups",Expired,3.9
+M0240,,Founder,Education,Weekly,18,114.43,8,9,1.59,0,Meeting Room,Writing,Active,4.8
+M0241,23.0,Designer,Design,Premium,25,622.57,10,8,4.26,0,Hot Desk,"Technology, Writing",Active,4.3
+M0242,39.0,Writer,Education,Monthly,22,207.91,7,6,2.04,3,Hot Desk,"Art, Design",Active,4.0
+M0243,21.0,Marketer,Consulting,Premium,20,505.99,11,8,3.52,0,Meeting Room,"Art, Business",Active,4.7
+M0244,42.0,Developer,IT,Weekly,11,40.14,6,5,1.88,1,Hot Desk,"Ai, Finance",Active,3.7
+M0245,41.0,Freelancer,Design,Daily,4,1112.14,12,11,7.5,2,Hot Desk,Technology,Active,3.2
+M0246,21.0,Founder,Education,Monthly,16,332.78,5,4,5.48,4,Dedicated Desk,Photography,Active,4.1
+M0247,46.0,Consultant,Education,Weekly,10,,11,13,3.4,1,Cabin,"Ai, Design, Photography",Active,4.1
+M0248,33.0,Developer,Finance,Premium,20,580.41,10,12,4.6,2,Cabin,"Design, Photography",Active,3.9
+M0249,47.0,Developer,Manufacturing,Premium,28,117.73,8,8,1.23,2,Dedicated Desk,"Art, Finance, Technology",Active,4.9
+M0250,19.0,Marketer,Design,Monthly,20,80.94,10,11,0.68,0,Cabin,Ai,Active,4.5
+M0251,24.0,Consultant,Marketing,Premium,21,99.51,4,5,1.54,1,Dedicated Desk,"Business, Photography",Active,4.0
+M0252,36.0,Consultant,Design,Monthly,2,698.58,9,9,7.36,0,Dedicated Desk,Photography,Active,4.1
+M0253,24.0,Designer,Manufacturing,Weekly,23,258.9,12,12,1.87,1,Hot Desk,Startups,Active,4.2
+M0254,30.0,Consultant,Design,Monthly,16,588.59,9,10,4.81,1,Dedicated Desk,"Art, Marketing, Writing",Cancelled,4.5
+M0255,42.0,Designer,Design,Daily,5,197.9,8,10,2.19,0,Dedicated Desk,"Marketing, Photography, Technology",Active,4.1
+M0256,23.0,Writer,Design,Premium,8,45.76,4,4,2.29,3,Hot Desk,Design,Active,4.0
+M0257,,Freelancer,Design,Daily,28,148.99,9,7,1.9,3,Dedicated Desk,"Photography, Startups",Active,3.2
+M0258,21.0,Writer,IT,Weekly,33,147.4,6,6,1.79,1,Hot Desk,Technology,Active,3.6
+M0259,24.0,Student,Media,Monthly,18,390.87,6,5,4.57,2,Hot Desk,,Active,4.3
+M0260,39.0,Analyst,IT,Daily,35,1353.46,9,8,1.82,3,Dedicated Desk,"Art, Business, Technology",Expired,4.2
+M0261,47.0,Student,Education,Daily,7,216.67,8,8,1.78,0,Hot Desk,"Marketing, Startups",Active,3.1
+M0262,24.0,Analyst,Education,Monthly,11,271.44,6,6,2.59,2,Hot Desk,Finance,Active,3.7
+M0263,29.0,Student,Education,Daily,33,169.7,8,7,2.06,3,Cabin,"Art, Business, Photography",Active,3.4
+M0264,52.0,Consultant,E-commerce,Monthly,7,134.9,8,7,1.32,2,Cabin,"Finance, Photography, Startups",Cancelled,
+M0265,54.0,Developer,Healthcare,Weekly,24,392.52,8,9,4.23,0,Dedicated Desk,"Art, Business, Writing",Active,4.3
+M0266,39.0,Student,Manufacturing,Weekly,8,208.4,8,7,3.05,2,Hot Desk,Writing,Active,4.4
+M0267,34.0,Writer,Design,Weekly,12,142.63,9,11,1.72,1,Dedicated Desk,"Business, Marketing",Active,4.1
+M0268,30.0,Freelancer,Manufacturing,Monthly,17,238.65,15,15,1.33,1,Cabin,"Ai, Art, Startups",Active,3.7
+M0269,40.0,Developer,IT,Premium,13,655.57,8,8,5.38,0,Hot Desk,"Art, Design",Cancelled,3.8
+M0270,39.0,Analyst,Healthcare,Daily,31,112.1,10,8,0.89,1,Hot Desk,"Art, Startups, Technology",Active,4.4
+M0271,28.0,Entrepreneur,E-commerce,Premium,35,586.02,10,12,3.85,3,Dedicated Desk,"Ai, Art",Active,3.9
+M0272,18.0,Entrepreneur,Healthcare,Monthly,18,0.0,6,7,0.5,0,Dedicated Desk,"Art, Finance, Marketing",Expired,4.5
+M0273,23.0,Designer,Manufacturing,Monthly,19,79.26,6,5,2.79,1,Hot Desk,"Design, Photography, Writing",Cancelled,4.2
+M0274,53.0,Marketer,Design,Monthly,2,411.9,16,18,2.85,2,Hot Desk,"Finance, Technology",Expired,4.3
+M0275,33.0,Developer,IT,Monthly,9,78.93,5,5,0.75,1,Dedicated Desk,"Business, Technology, Writing",Active,4.3
+M0276,35.0,Marketer,E-commerce,Premium,2,43.24,8,6,0.81,2,Dedicated Desk,Marketing,Active,3.7
+M0277,35.0,Designer,IT,Monthly,30,169.16,11,11,2.92,0,Dedicated Desk,"Marketing, Technology, Writing",Expired,3.9
+M0278,46.0,Student,E-commerce,Monthly,8,50.15,5,6,0.79,2,Meeting Room,Finance,Expired,4.7
+M0279,20.0,Entrepreneur,E-commerce,Weekly,12,748.12,11,11,6.16,1,Hot Desk,"Ai, Marketing",Active,5.0
+M0280,21.0,Writer,Consulting,Daily,30,127.76,10,12,1.74,3,Cabin,"Business, Photography",Active,4.7
+M0281,28.0,Freelancer,Marketing,Monthly,25,521.96,6,4,6.88,2,Hot Desk,"Ai, Startups",Active,2.1
+M0282,36.0,Entrepreneur,Consulting,Daily,22,388.89,5,6,5.91,1,Cabin,Technology,Active,3.6
+M0283,42.0,Entrepreneur,Finance,Weekly,2,387.95,13,16,2.36,2,Cabin,"Design, Startups",Active,4.2
+M0284,36.0,Freelancer,Marketing,Daily,20,240.81,9,7,2.99,2,Dedicated Desk,"Design, Startups, Technology",Expired,3.3
+M0285,34.0,Writer,Finance,Weekly,20,557.48,11,11,5.16,0,Dedicated Desk,"Art, Design, Writing",Cancelled,3.3
+M0286,52.0,Founder,E-commerce,Monthly,12,74.84,5,5,1.04,4,Dedicated Desk,"Design, Finance, Technology",Active,3.8
+M0287,23.0,Analyst,E-commerce,Monthly,27,124.94,7,8,1.87,1,Cabin,"Design, Finance, Writing",Active,4.3
+M0288,39.0,Founder,Consulting,Monthly,33,556.51,9,7,6.77,3,Hot Desk,"Photography, Startups, Writing",Expired,4.5
+M0289,,Analyst,E-commerce,Daily,10,568.17,8,7,4.76,0,Hot Desk,"Art, Writing",Active,3.8
+M0290,35.0,Marketer,Design,Monthly,12,218.78,7,8,2.14,1,Cabin,"Art, Business",Active,3.8
+M0291,47.0,Entrepreneur,IT,Monthly,12,148.31,7,7,3.01,1,Dedicated Desk,"Art, Business, Photography",Expired,3.5
+M0292,27.0,Entrepreneur,Manufacturing,Monthly,30,10.72,6,6,1.5,0,Hot Desk,"Art, Finance, Writing",Active,4.5
+M0293,53.0,Designer,Marketing,Monthly,3,75.14,5,5,2.0,1,Meeting Room,"Business, Marketing",Active,4.4
+M0294,30.0,Freelancer,IT,Monthly,32,399.39,7,9,3.8,2,Meeting Room,"Finance, Photography, Writing",Active,4.7
+M0295,38.0,Freelancer,Manufacturing,Monthly,28,71.57,8,6,2.01,3,Dedicated Desk,"Design, Marketing",Expired,4.2
+M0296,37.0,Founder,Manufacturing,Premium,17,415.56,9,11,4.24,0,Dedicated Desk,"Art, Finance, Writing",Active,3.2
+M0297,49.0,Developer,Marketing,Monthly,21,74.67,7,7,0.79,0,Hot Desk,Finance,Active,3.9
+M0298,34.0,Marketer,E-commerce,Monthly,32,533.72,11,13,3.77,4,Dedicated Desk,Finance,Active,4.7
+M0299,28.0,Designer,IT,Monthly,27,34.19,5,4,1.15,2,Meeting Room,"Art, Business, Finance",Active,2.9
+M0300,18.0,Founder,IT,Daily,10,176.92,5,5,2.31,1,Hot Desk,Design,Active,4.0
+M0301,31.0,Designer,Education,Premium,2,96.29,6,7,1.42,3,Hot Desk,"Art, Startups",Active,4.3
+M0302,48.0,Developer,Media,Weekly,24,40.14,2,2,3.78,3,Meeting Room,"Business, Finance, Marketing",Active,5.0
+M0303,18.0,Consultant,Finance,Weekly,6,0.0,5,4,0.87,3,Hot Desk,"Ai, Photography, Startups",Expired,3.7
+M0304,51.0,Founder,IT,Premium,4,8.64,2,2,4.27,0,Meeting Room,"Marketing, Writing",Expired,
+M0305,38.0,Analyst,Media,Monthly,35,,10,8,2.57,1,Hot Desk,"Finance, Technology",Active,5.0
+M0306,23.0,Student,E-commerce,Daily,17,296.45,8,7,2.16,3,Hot Desk,"Finance, Startups, Technology",Active,3.7
+M0307,29.0,Entrepreneur,E-commerce,Daily,23,189.65,6,6,1.59,1,Meeting Room,Marketing,Active,4.9
+M0308,38.0,Developer,E-commerce,Daily,8,295.14,11,14,1.84,0,Hot Desk,"Ai, Technology",Expired,4.4
+M0309,29.0,Entrepreneur,Consulting,Monthly,4,260.49,5,5,5.82,2,Dedicated Desk,"Finance, Writing",Active,3.9
+M0310,22.0,Consultant,Media,Daily,3,104.84,9,7,1.56,2,Hot Desk,Marketing,Active,4.4
+M0311,42.0,Designer,Healthcare,Premium,13,553.82,10,9,5.85,1,Cabin,Design,Expired,4.0
+M0312,42.0,Student,Consulting,Premium,1,1244.73,13,12,7.13,0,Hot Desk,"Marketing, Photography, Writing",Active,5.0
+M0313,22.0,Consultant,Design,Monthly,15,203.45,5,4,2.13,1,Cabin,"Business, Photography, Technology",Active,2.7
+M0314,28.0,Student,IT,Monthly,12,183.89,16,19,0.68,3,Meeting Room,,Active,3.9
+M0315,27.0,Designer,E-commerce,Weekly,19,603.71,11,9,4.91,4,Hot Desk,Technology,Active,3.9
+M0316,42.0,Student,Education,Daily,21,210.01,7,6,4.87,2,Hot Desk,"Art, Marketing",Expired,4.0
+M0317,45.0,Student,Manufacturing,Monthly,11,700.27,10,11,5.9,3,Cabin,"Startups, Writing",Expired,4.9
+M0318,44.0,Marketer,Marketing,Daily,16,250.04,8,6,2.44,0,Meeting Room,Photography,Active,3.8
+M0319,52.0,Founder,Consulting,Daily,3,214.04,6,6,3.23,0,Hot Desk,,Active,4.4
+M0320,46.0,Freelancer,IT,Weekly,11,75.29,6,6,1.83,4,Meeting Room,"Marketing, Writing",Active,4.3
+M0321,29.0,Student,Media,Daily,35,113.04,8,6,1.76,2,Meeting Room,Business,Active,4.7
+M0322,21.0,Student,Marketing,Monthly,35,108.54,5,5,3.12,2,Cabin,Art,Active,4.0
+M0323,40.0,Entrepreneur,Marketing,Monthly,18,485.68,8,8,5.19,1,Hot Desk,Finance,Active,4.3
+M0324,51.0,Writer,Education,Premium,33,617.54,9,10,4.44,2,Dedicated Desk,"Art, Marketing, Photography",Expired,4.0
+M0325,54.0,Freelancer,Manufacturing,Monthly,18,336.33,8,7,2.66,2,Cabin,,Active,3.4
+M0326,26.0,Founder,Design,Premium,5,311.67,6,5,5.49,0,Dedicated Desk,Ai,Active,5.0
+M0327,,Entrepreneur,Consulting,Monthly,31,51.58,11,12,0.89,0,Hot Desk,"Technology, Writing",Active,3.6
+M0328,19.0,Developer,Marketing,Premium,15,575.99,4,3,10.0,0,Dedicated Desk,,Expired,3.8
+M0329,23.0,Student,IT,Monthly,22,76.45,7,6,0.98,1,Cabin,"Business, Design",Active,3.5
+M0330,38.0,Developer,Consulting,Weekly,23,283.52,8,7,2.5,2,Dedicated Desk,"Business, Marketing",Expired,4.4
+M0331,38.0,Student,Finance,Premium,11,377.22,8,6,3.08,1,Dedicated Desk,"Design, Marketing, Photography",Active,3.8
+M0332,,Founder,Education,Weekly,26,231.29,7,5,3.17,1,Hot Desk,"Design, Finance, Startups",Active,5.0
+M0333,29.0,Designer,Consulting,Daily,18,554.22,10,12,5.12,0,Hot Desk,Marketing,Expired,4.5
+M0334,48.0,Founder,Consulting,Weekly,13,57.24,5,5,1.3,4,Hot Desk,Writing,Active,3.9
+M0335,35.0,Consultant,Manufacturing,Monthly,11,331.29,10,10,3.32,1,Dedicated Desk,"Photography, Startups",Active,3.5
+M0336,,Consultant,Marketing,Monthly,27,216.51,4,3,4.2,3,Dedicated Desk,,Active,4.0
+M0337,53.0,Marketer,E-commerce,Monthly,9,752.84,10,8,5.62,2,Cabin,Art,Active,4.5
+M0338,29.0,Founder,Design,Premium,5,163.96,9,10,2.11,1,Hot Desk,Design,Active,4.1
+M0339,25.0,Student,E-commerce,Weekly,31,1615.2400000000002,9,10,2.88,2,Hot Desk,Business,Active,4.0
+M0340,53.0,Student,Healthcare,Monthly,12,108.83,5,6,2.6,1,Cabin,"Marketing, Technology",Active,3.4
+M0341,41.0,Marketer,IT,Weekly,23,640.35,12,9,4.06,0,Hot Desk,"Photography, Technology",Expired,5.0
+M0342,,Entrepreneur,Marketing,Premium,26,693.76,11,9,4.08,4,Meeting Room,"Startups, Writing",Active,4.0
+M0343,41.0,Consultant,Marketing,Weekly,30,159.39,7,8,2.04,0,Dedicated Desk,"Ai, Business, Writing",Expired,3.1
+M0344,37.0,Freelancer,Education,Daily,22,72.5,5,4,2.56,2,Meeting Room,Startups,Expired,3.3
+M0345,51.0,Consultant,Design,Monthly,25,,7,5,2.71,1,Cabin,Finance,Cancelled,3.9
+M0346,27.0,Designer,Healthcare,Monthly,30,129.47,9,8,1.13,2,Meeting Room,"Finance, Marketing, Writing",Expired,5.0
+M0347,54.0,Entrepreneur,IT,Monthly,34,559.53,12,10,3.45,2,Dedicated Desk,Business,Expired,4.0
+M0348,52.0,Freelancer,Finance,Monthly,2,501.06,12,14,3.36,2,Hot Desk,Business,Cancelled,3.8
+M0349,24.0,Designer,E-commerce,Monthly,27,86.7,5,6,1.14,1,Cabin,Design,Expired,4.7
+M0350,24.0,Consultant,Design,Monthly,7,300.36,9,10,3.61,3,Hot Desk,,Expired,4.7
+M0351,37.0,Consultant,Media,Daily,32,644.2,7,6,10.0,1,Dedicated Desk,"Ai, Finance",Active,4.6
+M0352,19.0,Freelancer,Healthcare,Daily,2,76.41,10,11,1.43,1,Hot Desk,Marketing,Expired,4.2
+M0353,29.0,Freelancer,Healthcare,Daily,9,72.3,6,6,1.13,1,Cabin,"Photography, Technology, Writing",Active,3.3
+M0354,,Marketer,Marketing,Weekly,7,,8,9,4.16,0,Cabin,"Design, Marketing, Technology",Cancelled,3.6
+M0355,53.0,Entrepreneur,Marketing,Monthly,22,294.28,12,12,2.03,1,Meeting Room,"Ai, Startups, Writing",Expired,3.0
+M0356,54.0,Entrepreneur,Consulting,Monthly,1,368.65,7,8,5.14,3,Hot Desk,"Ai, Design, Photography",Active,3.9
+M0357,23.0,Marketer,Manufacturing,Monthly,1,251.73,7,6,2.48,1,Meeting Room,"Design, Technology",Active,3.8
+M0358,50.0,Designer,Education,Monthly,18,51.25,5,5,1.66,1,Cabin,"Ai, Design, Technology",Active,3.7
+M0359,21.0,Writer,Media,Monthly,35,240.93,9,10,2.45,0,Hot Desk,,Active,4.3
+M0360,45.0,Designer,Manufacturing,Monthly,19,490.82,10,12,4.08,2,Hot Desk,Startups,Active,3.6
+M0361,49.0,Writer,IT,Weekly,16,321.02,7,8,3.98,0,Hot Desk,Art,Active,3.9
+M0362,50.0,Freelancer,E-commerce,Weekly,24,,11,10,0.8,2,Hot Desk,"Art, Startups",Active,3.8
+M0363,26.0,Analyst,Marketing,Monthly,20,,10,11,4.07,1,Dedicated Desk,"Design, Writing",Active,4.1
+M0364,51.0,Developer,Manufacturing,Monthly,14,190.57,10,9,2.76,2,Hot Desk,Photography,Expired,
+M0365,22.0,Freelancer,Healthcare,Weekly,21,289.81,10,11,2.93,2,Dedicated Desk,Photography,Active,3.2
+M0366,37.0,Student,Consulting,Weekly,1,147.89,5,4,3.45,2,Dedicated Desk,"Business, Marketing",Active,4.4
+M0367,35.0,Entrepreneur,Finance,Monthly,9,0.0,7,7,1.11,1,Dedicated Desk,"Business, Startups",Active,4.3
+M0368,29.0,Developer,Finance,Monthly,24,146.4,7,8,0.77,2,Meeting Room,Design,Active,4.4
+M0369,18.0,Developer,Manufacturing,Daily,12,120.51,8,9,0.83,2,Hot Desk,"Art, Design",Active,4.2
+M0370,46.0,Developer,Healthcare,Monthly,2,457.66,7,7,4.92,2,Dedicated Desk,Writing,Expired,4.4
+M0371,30.0,Student,Healthcare,Premium,5,183.85,5,4,4.9,2,Meeting Room,Ai,Active,3.8
+M0372,,Founder,Finance,Daily,31,60.71,7,6,0.5,2,Hot Desk,"Marketing, Writing",Expired,4.4
+M0373,33.0,Student,Education,Premium,12,148.64,7,6,2.56,3,Dedicated Desk,Business,Active,4.9
+M0374,31.0,Entrepreneur,Consulting,Weekly,1,202.76,10,8,1.79,0,Meeting Room,"Marketing, Photography, Writing",Active,3.8
+M0375,50.0,Writer,Design,Monthly,26,163.61,13,16,1.23,0,Dedicated Desk,"Art, Design",Active,
+M0376,21.0,Analyst,Healthcare,Monthly,19,505.44,7,7,5.58,1,Meeting Room,"Ai, Art, Marketing",Active,4.5
+M0377,45.0,Founder,Design,Daily,16,551.02,7,5,6.33,4,Meeting Room,Art,Active,3.7
+M0378,45.0,Developer,Education,Premium,32,607.67,15,17,3.03,1,Hot Desk,"Ai, Business, Photography",Active,3.6
+M0379,32.0,Analyst,Finance,Monthly,11,183.81,9,7,1.7,0,Cabin,"Business, Design, Photography",Cancelled,4.4
+M0380,27.0,Writer,Manufacturing,Premium,21,73.99,6,5,1.95,2,Dedicated Desk,"Business, Finance",Active,3.8
+M0381,18.0,Developer,Manufacturing,Weekly,27,182.45,11,10,1.06,0,Meeting Room,"Art, Business, Finance",Cancelled,5.0
+M0382,52.0,Marketer,Finance,Premium,22,304.83,10,8,1.93,3,Dedicated Desk,Writing,Active,3.8
+M0383,53.0,Analyst,Design,Premium,8,157.38,9,9,1.37,1,Cabin,"Ai, Startups",Active,
+M0384,26.0,Entrepreneur,Healthcare,Monthly,24,361.03,6,6,6.05,2,Hot Desk,"Photography, Startups",Active,4.1
+M0385,19.0,Developer,Design,Weekly,27,0.1,7,7,0.53,1,Dedicated Desk,"Technology, Writing",Expired,4.4
+M0386,22.0,Founder,E-commerce,Monthly,5,254.81,4,4,4.55,1,Cabin,"Ai, Design",Cancelled,4.3
+M0387,20.0,Analyst,Education,Monthly,6,135.26,17,21,1.3,4,Meeting Room,Technology,Active,4.5
+M0388,48.0,Analyst,IT,Premium,24,155.39,4,4,4.04,2,Hot Desk,"Ai, Business, Photography",Active,3.7
+M0389,51.0,Analyst,Design,Monthly,5,186.09,9,11,2.37,0,Hot Desk,Ai,Active,4.9
+M0390,23.0,Founder,Healthcare,Weekly,31,591.91,9,11,4.6,0,Meeting Room,"Marketing, Technology",Active,2.9
+M0391,45.0,Marketer,Finance,Daily,4,137.7,6,7,0.86,0,Dedicated Desk,"Photography, Writing",Active,3.6
+M0392,24.0,Developer,Consulting,Monthly,35,104.62,10,9,1.64,1,Hot Desk,,Expired,4.1
+M0393,31.0,Writer,IT,Premium,24,215.54,11,9,2.04,3,Dedicated Desk,"Design, Marketing, Photography",Active,3.6
+M0394,40.0,Designer,IT,Daily,16,137.96,5,5,2.74,1,Meeting Room,,Expired,3.9
+M0395,44.0,Marketer,Healthcare,Monthly,10,263.41,7,8,2.71,2,Meeting Room,"Marketing, Technology",Expired,3.4
+M0396,50.0,Writer,Healthcare,Premium,13,89.79,7,8,1.05,0,Hot Desk,Marketing,Active,4.0
+M0397,19.0,Analyst,Education,Daily,27,28.39,6,6,0.81,3,Cabin,,Active,4.4
+M0398,25.0,Designer,Education,Daily,27,189.54,7,8,2.14,0,Dedicated Desk,Finance,Active,3.7
+M0399,28.0,Designer,IT,Monthly,8,325.25,9,10,2.49,2,Hot Desk,Art,Active,3.5
+M0400,29.0,Freelancer,Media,Monthly,20,249.87,9,10,2.05,2,Cabin,"Business, Finance, Startups",Active,3.8
+M0401,54.0,Student,Design,Daily,35,16.12,9,7,0.53,2,Hot Desk,Finance,Active,4.9
+M0402,46.0,Consultant,Finance,Premium,10,258.74,9,9,2.57,1,Dedicated Desk,"Ai, Startups, Writing",Active,4.9
+M0403,29.0,Freelancer,Design,Monthly,25,298.39,8,6,3.58,4,Hot Desk,Photography,Active,3.8
+M0404,53.0,Consultant,Manufacturing,Premium,7,450.02,10,8,3.03,1,Hot Desk,Ai,Active,4.5
+M0405,36.0,Entrepreneur,Education,Premium,30,,10,10,2.31,0,Hot Desk,,Active,4.1
+M0406,36.0,Founder,Consulting,Premium,6,427.1,12,9,2.86,1,Meeting Room,Startups,Expired,5.0
+M0407,34.0,Entrepreneur,Education,Monthly,11,42.63,10,12,1.41,0,Dedicated Desk,Writing,Active,4.2
+M0408,23.0,Freelancer,Finance,Weekly,17,89.98,3,3,5.58,1,Dedicated Desk,"Business, Technology",Active,4.0
+M0409,52.0,Marketer,Education,Monthly,13,185.01,7,8,1.76,1,Hot Desk,"Design, Photography, Technology",Active,5.0
+M0410,18.0,Student,Design,Daily,6,135.26,6,5,3.65,2,Meeting Room,"Art, Business, Startups",Active,3.5
+M0411,24.0,Consultant,Finance,Monthly,23,210.08,10,12,2.24,0,Dedicated Desk,Art,Active,4.3
+M0412,26.0,Student,Healthcare,Daily,1,148.6,4,4,4.74,2,Meeting Room,"Marketing, Technology",Active,5.0
+M0413,28.0,Analyst,Design,Monthly,35,70.63,5,5,1.73,1,Hot Desk,"Business, Startups, Technology",Expired,4.6
+M0414,22.0,Writer,E-commerce,Daily,2,723.62,10,11,4.77,2,Dedicated Desk,Technology,Active,3.6
+M0415,18.0,Entrepreneur,Marketing,Weekly,12,201.96,3,3,6.06,3,Hot Desk,Startups,Expired,3.5
+M0416,43.0,Marketer,Marketing,Weekly,33,270.61,15,16,1.32,2,Hot Desk,Photography,Active,3.1
+M0417,53.0,Writer,Marketing,Monthly,6,481.1,7,8,4.43,0,Dedicated Desk,"Ai, Finance",Active,5.0
+M0418,22.0,Designer,Finance,Monthly,3,444.8,8,9,6.96,2,Cabin,Business,Expired,3.3
+M0419,28.0,Designer,E-commerce,Daily,27,420.2,9,8,3.2,1,Hot Desk,"Marketing, Technology, Writing",Expired,4.6
+M0420,36.0,Marketer,Finance,Premium,3,660.77,9,11,5.34,0,Cabin,"Art, Photography, Writing",Active,3.1
+M0421,,Designer,E-commerce,Premium,32,193.3,2,1,6.15,1,Dedicated Desk,"Ai, Design",Active,5.0
+M0422,43.0,Freelancer,Manufacturing,Weekly,16,318.7,4,3,4.86,2,Dedicated Desk,"Art, Marketing, Technology",Active,3.2
+M0423,46.0,Developer,E-commerce,Monthly,31,85.89,8,7,1.44,3,Cabin,"Business, Startups, Technology",Expired,4.1
+M0424,39.0,Founder,Marketing,Monthly,9,246.79,7,6,3.51,0,Dedicated Desk,"Art, Finance",Active,4.9
+M0425,33.0,Entrepreneur,Design,Weekly,5,20.93,1,0,3.81,1,Meeting Room,"Ai, Art",Active,3.6
+M0426,25.0,Consultant,Consulting,Monthly,34,95.77,10,12,0.5,1,Cabin,"Business, Finance, Photography",Active,4.5
+M0427,49.0,Developer,Education,Daily,27,305.96,7,7,2.38,4,Meeting Room,"Business, Finance, Technology",Expired,3.9
+M0428,47.0,Entrepreneur,Marketing,Premium,32,276.3,10,12,2.87,2,Hot Desk,Startups,Active,4.4
+M0429,18.0,Freelancer,E-commerce,Premium,12,85.42,5,4,3.62,3,Cabin,Art,Active,4.9
+M0430,44.0,Designer,Manufacturing,Premium,15,153.92,6,6,1.15,1,Meeting Room,"Ai, Design, Finance",Expired,3.8
+M0431,21.0,Developer,Manufacturing,Monthly,21,187.35,5,4,2.24,1,Hot Desk,Business,Expired,5.0
+M0432,45.0,Consultant,IT,Monthly,16,198.61,7,7,3.03,1,Dedicated Desk,"Marketing, Writing",Active,4.3
+M0433,48.0,Developer,Consulting,Premium,9,,7,6,1.9,2,Meeting Room,"Art, Startups, Technology",Active,5.0
+M0434,22.0,Entrepreneur,Finance,Weekly,14,0.0,9,10,0.5,0,Hot Desk,"Art, Marketing, Writing",Active,3.5
+M0435,34.0,Marketer,Healthcare,Daily,22,712.6,15,17,5.76,1,Dedicated Desk,Ai,Active,3.7
+M0436,22.0,Consultant,Manufacturing,Monthly,2,,8,7,8.59,0,Cabin,Finance,Expired,3.9
+M0437,38.0,Writer,Media,Weekly,12,192.69,5,4,3.32,3,Cabin,"Art, Design, Writing",Active,3.3
+M0438,,Writer,Manufacturing,Weekly,11,212.0,6,6,3.36,3,Hot Desk,"Art, Finance, Writing",Active,4.7
+M0439,20.0,Founder,Design,Daily,3,191.4,10,9,2.51,0,Hot Desk,Writing,Expired,4.0
+M0440,32.0,Student,Design,Monthly,5,102.01,8,9,0.82,2,Hot Desk,Technology,Active,3.3
+M0441,54.0,Entrepreneur,Design,Weekly,18,66.72,11,11,0.59,0,Hot Desk,"Art, Startups",Cancelled,3.5
+M0442,29.0,Student,Design,Weekly,4,151.57,2,2,5.47,1,Hot Desk,"Art, Marketing, Writing",Active,3.5
+M0443,22.0,Student,Media,Daily,13,676.22,8,10,7.99,1,Cabin,"Ai, Business, Design",Active,4.7
+M0444,36.0,Designer,Marketing,Monthly,20,228.8,5,4,3.55,4,Meeting Room,"Business, Finance, Marketing",Active,4.4
+M0445,36.0,Consultant,E-commerce,Premium,31,211.73,8,10,1.88,1,Meeting Room,Photography,Active,4.0
+M0446,42.0,Founder,Marketing,Weekly,4,213.95,6,7,2.24,1,Meeting Room,Writing,Cancelled,3.8
+M0447,29.0,Freelancer,Design,Monthly,16,306.16,6,5,3.91,3,Meeting Room,"Marketing, Startups, Technology",Expired,3.9
+M0448,53.0,Writer,Finance,Monthly,4,460.5,8,9,5.28,2,Hot Desk,Finance,Active,5.0
+M0449,37.0,Freelancer,Healthcare,Weekly,16,288.69,7,7,2.54,1,Hot Desk,"Marketing, Writing",Active,
+M0450,28.0,Developer,Consulting,Premium,17,115.91,7,8,2.01,1,Hot Desk,"Business, Photography, Writing",Active,4.7
+M0451,53.0,Founder,Consulting,Monthly,28,119.89,11,12,1.13,2,Dedicated Desk,"Design, Photography, Technology",Expired,3.9
+M0452,52.0,Founder,Education,Monthly,16,211.74,9,11,1.72,0,Meeting Room,"Ai, Business",Active,5.0
+M0453,36.0,Student,Marketing,Daily,33,174.73,5,5,3.75,1,Hot Desk,"Ai, Art",Active,3.2
+M0454,18.0,Marketer,E-commerce,Daily,5,566.64,11,13,3.17,0,Dedicated Desk,"Ai, Art",Active,4.7
+M0455,40.0,Founder,Media,Premium,2,352.36,8,7,2.98,2,Dedicated Desk,"Ai, Design, Startups",Active,3.6
+M0456,38.0,Marketer,IT,Monthly,1,95.92,11,14,1.17,2,Hot Desk,"Art, Photography, Startups",Active,5.0
+M0457,23.0,Founder,Healthcare,Premium,13,240.97,6,6,2.15,2,Cabin,"Art, Finance, Startups",Cancelled,4.6
+M0458,41.0,Analyst,IT,Premium,7,752.4,12,14,4.47,2,Hot Desk,Finance,Expired,2.9
+M0459,49.0,Marketer,Finance,Daily,4,135.01,4,4,6.6,2,Dedicated Desk,"Finance, Marketing, Startups",Cancelled,3.4
+M0460,21.0,Student,Media,Monthly,9,443.96,7,6,4.32,2,Meeting Room,,Active,4.6
+M0461,44.0,Entrepreneur,Finance,Monthly,35,183.01,3,2,5.27,0,Hot Desk,Art,Active,4.6
+M0462,23.0,Designer,Design,Monthly,29,113.16,8,9,0.5,0,Hot Desk,"Ai, Technology",Cancelled,4.5
+M0463,45.0,Marketer,Healthcare,Daily,1,405.63,4,5,5.88,1,Cabin,"Art, Photography, Startups",Active,4.2
+M0464,33.0,Consultant,Media,Weekly,33,274.95,5,5,3.51,4,Dedicated Desk,"Business, Design, Technology",Cancelled,3.9
+M0465,18.0,Marketer,Marketing,Monthly,8,197.97,5,5,3.0,1,Dedicated Desk,"Design, Writing",Active,4.9
+M0466,53.0,Developer,IT,Monthly,15,314.91,8,7,3.22,1,Dedicated Desk,"Photography, Technology, Writing",Expired,3.5
+M0467,24.0,Entrepreneur,E-commerce,Monthly,12,816.99,9,9,7.46,0,Hot Desk,"Art, Business, Technology",Expired,4.1
+M0468,40.0,Writer,Manufacturing,Weekly,15,82.1,7,6,1.82,3,Hot Desk,Technology,Active,3.7
+M0469,24.0,Student,Consulting,Weekly,27,,4,4,3.23,2,Meeting Room,"Art, Design, Marketing",Expired,3.6
+M0470,52.0,Designer,E-commerce,Premium,25,255.27,6,6,2.35,2,Hot Desk,Business,Active,3.8
+M0471,45.0,Founder,Marketing,Monthly,21,,2,1,1.22,3,Meeting Room,"Marketing, Startups",Active,3.6
+M0472,47.0,Student,Consulting,Monthly,22,,12,12,0.68,5,Hot Desk,"Finance, Marketing, Startups",Active,4.5
+M0473,33.0,Marketer,Marketing,Monthly,26,29.22,4,5,1.21,2,Meeting Room,Writing,Cancelled,3.1
+M0474,35.0,Designer,Finance,Monthly,7,0.0,4,4,1.48,1,Meeting Room,Startups,Active,4.4
+M0475,,Developer,Consulting,Monthly,14,161.17,9,8,2.43,3,Hot Desk,"Ai, Art, Technology",Active,3.7
+M0476,47.0,Marketer,Design,Monthly,4,361.81,7,7,5.27,1,Dedicated Desk,"Art, Design, Startups",Active,4.1
+M0477,49.0,Consultant,Manufacturing,Premium,25,77.39,5,5,1.21,0,Cabin,"Startups, Technology, Writing",Expired,4.0
+M0478,18.0,Developer,Design,Premium,16,133.96,6,5,1.46,2,Dedicated Desk,"Finance, Startups",Expired,3.8
+M0479,42.0,Student,Consulting,Premium,23,1034.41,13,15,7.36,1,Meeting Room,Photography,Cancelled,4.9
+M0480,22.0,Developer,Healthcare,Monthly,20,244.51,9,8,1.87,2,Hot Desk,"Design, Finance, Startups",Active,3.8
+M0481,28.0,Writer,Marketing,Monthly,10,116.64,5,5,1.61,1,Meeting Room,Finance,Active,4.6
+M0482,48.0,Founder,Education,Monthly,5,84.76,11,11,1.66,3,Dedicated Desk,"Business, Writing",Active,4.6
+M0483,27.0,Developer,Consulting,Premium,35,287.16,10,10,2.83,3,Hot Desk,Photography,Expired,3.9
+M0484,47.0,Entrepreneur,IT,Monthly,11,216.43,8,8,2.45,3,Dedicated Desk,"Art, Marketing",Expired,3.2
+M0485,35.0,Entrepreneur,Marketing,Monthly,4,306.91,13,14,1.52,1,Hot Desk,Startups,Active,3.5
+M0486,26.0,Entrepreneur,Design,Monthly,11,88.58,2,1,1.96,2,Dedicated Desk,"Art, Business",Active,5.0
+M0487,30.0,Designer,Healthcare,Monthly,32,415.9,6,5,4.56,3,Hot Desk,"Art, Startups, Writing",Active,4.4
+M0488,37.0,Student,Education,Monthly,10,,11,13,3.11,2,Cabin,"Business, Startups, Technology",Active,4.2
+M0489,46.0,Consultant,Media,Weekly,35,918.01,14,17,6.2,2,Hot Desk,Writing,Active,3.7
+M0490,40.0,Entrepreneur,Design,Monthly,17,256.88,8,6,2.11,0,Dedicated Desk,"Art, Marketing",Active,5.0
+M0491,52.0,Entrepreneur,Finance,Monthly,31,,4,3,4.55,0,Meeting Room,"Design, Writing",Active,
+M0492,50.0,Designer,Finance,Daily,23,360.7,6,7,4.66,1,Meeting Room,"Ai, Marketing, Startups",Active,4.2
+M0493,45.0,Analyst,Media,Premium,2,182.9,11,9,1.44,0,Cabin,"Art, Photography",Active,4.5
+M0494,40.0,Writer,Education,Monthly,18,239.05,8,10,3.4,2,Hot Desk,Marketing,Active,3.2
+M0495,28.0,Marketer,Design,Daily,15,145.05,7,8,2.69,2,Meeting Room,Writing,Cancelled,3.6
+M0496,33.0,Designer,Media,Premium,8,13.47,6,5,0.5,0,Hot Desk,"Photography, Writing",Active,
+M0497,22.0,Founder,Design,Monthly,20,77.24,7,5,0.72,1,Dedicated Desk,"Ai, Finance, Technology",Active,4.7
+M0498,31.0,Founder,Design,Monthly,4,172.92,5,6,2.91,1,Meeting Room,Photography,Cancelled,3.8
+M0499,52.0,Student,Education,Monthly,25,119.6,12,11,0.53,1,Hot Desk,Art,Active,3.1
+M0500,33.0,Analyst,Design,Premium,29,57.88,6,6,0.5,0,Hot Desk,"Business, Writing",Expired,3.0
+M0501,22.0,Writer,Media,Monthly,4,205.43,9,8,2.64,4,Dedicated Desk,,Cancelled,3.6
+M0502,42.0,Student,Healthcare,Monthly,17,29.75,7,7,0.5,0,Dedicated Desk,"Business, Marketing",Expired,3.1
+M0503,53.0,Freelancer,Manufacturing,Daily,23,111.93,10,12,1.05,2,Hot Desk,Art,Active,4.6
+M0504,50.0,Developer,E-commerce,Monthly,3,304.76,8,9,2.63,2,Cabin,"Marketing, Startups",Active,4.7
+M0505,28.0,Student,IT,Monthly,14,410.04,11,9,2.31,2,Meeting Room,"Ai, Photography",Active,4.1
+M0506,,Developer,Design,Monthly,10,85.69,5,5,2.31,0,Meeting Room,Art,Active,3.9
+M0507,37.0,Marketer,Education,Monthly,2,194.48,7,7,3.86,1,Hot Desk,"Art, Photography, Technology",Active,4.6
+M0508,,Writer,Healthcare,Premium,29,445.45,11,9,5.01,4,Dedicated Desk,Photography,Active,4.6
+M0509,27.0,Marketer,Education,Monthly,16,332.84,6,7,5.37,2,Meeting Room,Business,Active,3.4
+M0510,26.0,Developer,Manufacturing,Weekly,27,957.21,13,14,7.79,1,Hot Desk,"Art, Business, Finance",Active,3.5
+M0511,54.0,Developer,Education,Premium,21,23.28,7,5,0.5,3,Dedicated Desk,Business,Active,4.6
+M0512,45.0,Founder,Healthcare,Monthly,31,230.54,10,12,1.36,0,Hot Desk,"Art, Finance",Active,4.3
+M0513,49.0,Analyst,Finance,Premium,35,121.83,10,10,0.99,3,Hot Desk,"Art, Technology",Active,4.5
+M0514,48.0,Freelancer,Manufacturing,Premium,22,,10,9,7.95,0,Hot Desk,"Ai, Business",Active,3.5
+M0515,53.0,Developer,Manufacturing,Premium,13,374.61,10,8,2.68,1,Cabin,"Design, Marketing, Technology",Active,3.6
+M0516,21.0,Founder,E-commerce,Monthly,15,187.46,10,9,2.4,1,Dedicated Desk,Art,Active,4.4
+M0517,50.0,Writer,Design,Monthly,29,206.08,11,10,1.79,1,Hot Desk,"Ai, Startups, Technology",Active,3.6
+M0518,20.0,Consultant,IT,Weekly,15,42.64,6,5,1.71,2,Dedicated Desk,,Active,3.0
+M0519,35.0,Developer,E-commerce,Monthly,19,217.19,14,16,1.7,0,Hot Desk,"Design, Finance, Marketing",Expired,3.6
+M0520,39.0,Analyst,Marketing,Monthly,7,206.51,8,8,1.82,5,Hot Desk,"Business, Writing",Active,4.0
+M0521,,Marketer,Manufacturing,Monthly,35,198.52,11,9,1.68,1,Meeting Room,"Ai, Business, Writing",Active,5.0
+M0522,23.0,Student,Media,Premium,23,645.53,8,9,6.74,2,Dedicated Desk,Photography,Cancelled,3.5
+M0523,25.0,Designer,Healthcare,Daily,12,2159.89,15,17,9.73,3,Cabin,Writing,Expired,4.1
+M0524,48.0,Marketer,Manufacturing,Monthly,21,790.95,9,9,9.35,2,Hot Desk,"Art, Finance, Startups",Active,5.0
+M0525,29.0,Student,Consulting,Monthly,15,84.91,11,14,0.5,3,Hot Desk,"Design, Finance",Expired,3.3
+M0526,29.0,Entrepreneur,Marketing,Monthly,6,6.06,5,4,1.5,3,Meeting Room,Marketing,Active,4.6
+M0527,52.0,Marketer,IT,Daily,31,56.24,9,7,0.5,4,Hot Desk,"Ai, Photography",Active,3.6
+M0528,23.0,Analyst,IT,Weekly,31,,7,5,9.57,2,Hot Desk,"Startups, Writing",Expired,4.4
+M0529,51.0,Student,Marketing,Premium,30,401.95,10,9,3.33,1,Cabin,Startups,Active,5.0
+M0530,52.0,Consultant,Healthcare,Monthly,13,298.63,10,10,4.47,0,Dedicated Desk,"Art, Technology",Active,4.7
+M0531,40.0,Analyst,IT,Daily,9,,9,7,2.25,0,Meeting Room,"Design, Technology",Active,
+M0532,,Founder,Finance,Daily,2,259.22,9,9,2.41,5,Meeting Room,"Ai, Design, Technology",Active,3.4
+M0533,23.0,Analyst,E-commerce,Monthly,26,466.22,7,8,5.76,2,Hot Desk,"Art, Photography",Active,4.0
+M0534,28.0,Developer,E-commerce,Weekly,12,285.2,8,9,2.66,0,Hot Desk,"Technology, Writing",Cancelled,3.7
+M0535,39.0,Founder,IT,Monthly,32,253.57,7,7,2.74,0,Dedicated Desk,Finance,Active,3.1
+M0536,23.0,Analyst,Healthcare,Monthly,31,300.51,8,9,4.21,1,Hot Desk,"Ai, Business",Expired,2.6
+M0537,34.0,Entrepreneur,IT,Weekly,5,219.35,7,8,3.86,3,Dedicated Desk,"Ai, Art, Technology",Active,3.5
+M0538,22.0,Marketer,E-commerce,Monthly,33,178.72,8,8,2.59,2,Hot Desk,Ai,Active,4.1
+M0539,37.0,Consultant,Consulting,Weekly,5,101.55,6,6,1.75,0,Meeting Room,Ai,Expired,4.9
+M0540,18.0,Marketer,Consulting,Weekly,18,302.32,10,9,1.64,4,Meeting Room,Marketing,Active,3.6
+M0541,44.0,Designer,Healthcare,Premium,17,3964.12,12,10,5.42,1,Hot Desk,"Finance, Marketing, Startups",Cancelled,4.2
+M0542,20.0,Analyst,Media,Monthly,34,174.21,4,4,2.78,1,Hot Desk,"Ai, Finance, Technology",Active,2.9
+M0543,25.0,Analyst,Manufacturing,Premium,24,72.08,10,10,1.34,4,Meeting Room,"Finance, Writing",Expired,3.5
+M0544,24.0,Entrepreneur,Media,Weekly,31,500.93,10,8,4.82,0,Hot Desk,"Marketing, Writing",Active,2.4
+M0545,48.0,Founder,Marketing,Weekly,21,272.07,8,7,2.55,1,Hot Desk,,Active,5.0
+M0546,19.0,Entrepreneur,E-commerce,Monthly,29,0.0,5,5,0.5,2,Hot Desk,Art,Active,4.2
+M0547,33.0,Freelancer,Healthcare,Monthly,30,82.84,7,6,1.41,1,Hot Desk,"Finance, Photography, Writing",Cancelled,4.2
+M0548,39.0,Consultant,Consulting,Premium,31,110.09,6,6,2.56,1,Hot Desk,Business,Active,4.5
+M0549,37.0,Marketer,Healthcare,Daily,15,91.18,10,8,0.56,2,Hot Desk,Finance,Expired,5.0
+M0550,43.0,Developer,Consulting,Premium,14,490.44,12,10,3.21,1,Hot Desk,"Ai, Photography",Active,3.8
+M0551,47.0,Writer,IT,Premium,35,708.63,17,20,3.62,1,Cabin,Writing,Expired,3.4
+M0552,32.0,Entrepreneur,IT,Monthly,27,890.75,13,10,5.13,0,Hot Desk,"Finance, Photography",Cancelled,5.0
+M0553,48.0,Designer,IT,Weekly,33,168.29,7,6,2.98,1,Cabin,"Finance, Startups, Writing",Expired,3.2
+M0554,29.0,Developer,Healthcare,Monthly,21,187.94,9,11,1.47,3,Dedicated Desk,"Art, Finance, Technology",Active,
+M0555,54.0,Analyst,E-commerce,Weekly,33,,11,11,0.5,2,Dedicated Desk,"Art, Technology",Expired,4.0
+M0556,36.0,Developer,Education,Monthly,26,83.15,12,13,0.5,4,Meeting Room,"Business, Startups, Writing",Active,4.4
+M0557,45.0,Freelancer,Finance,Monthly,26,168.26,9,10,2.21,3,Hot Desk,Startups,Active,3.1
+M0558,50.0,Founder,Consulting,Premium,7,238.56,14,12,2.21,1,Hot Desk,"Art, Writing",Active,5.0
+M0559,47.0,Student,E-commerce,Monthly,20,160.62,9,8,0.54,0,Dedicated Desk,Startups,Expired,3.8
+M0560,49.0,Consultant,Media,Monthly,26,263.56,7,7,3.15,3,Hot Desk,Business,Active,3.6
+M0561,37.0,Consultant,Marketing,Monthly,27,155.08,7,6,1.77,2,Hot Desk,"Ai, Art",Expired,4.5
+M0562,19.0,Entrepreneur,Marketing,Monthly,34,82.4,8,7,1.07,4,Meeting Room,"Finance, Marketing",Active,3.6
+M0563,36.0,Writer,IT,Premium,12,104.34,13,14,0.82,2,Meeting Room,Design,Active,4.4
+M0564,24.0,Marketer,Finance,Weekly,11,358.77,5,4,6.79,1,Dedicated Desk,"Art, Finance, Writing",Active,3.2
+M0565,50.0,Marketer,Consulting,Premium,34,38.98,9,7,0.5,0,Dedicated Desk,"Finance, Photography, Writing",Active,4.2
+M0566,26.0,Marketer,Design,Premium,35,743.0,7,7,8.05,3,Dedicated Desk,Writing,Cancelled,3.7
+M0567,26.0,Founder,E-commerce,Premium,7,167.59,9,9,1.13,2,Hot Desk,"Design, Technology",Expired,3.6
+M0568,27.0,Writer,E-commerce,Monthly,14,487.47,5,5,8.56,2,Hot Desk,"Marketing, Technology",Active,3.4
+M0569,41.0,Entrepreneur,Design,Premium,34,44.0,10,8,0.5,1,Dedicated Desk,"Ai, Photography, Technology",Active,4.7
+M0570,39.0,Analyst,Education,Weekly,7,157.86,4,4,3.37,1,Hot Desk,Business,Expired,3.9
+M0571,53.0,Founder,Media,Monthly,28,253.28,6,7,5.92,1,Hot Desk,"Ai, Design, Marketing",Active,4.0
+M0572,33.0,Analyst,IT,Daily,4,532.72,10,10,6.01,2,Dedicated Desk,"Business, Startups, Technology",Active,4.4
+M0573,28.0,Freelancer,Marketing,Weekly,7,562.62,13,15,3.35,2,Dedicated Desk,Technology,Expired,4.9
+M0574,,Entrepreneur,Consulting,Monthly,28,,4,3,3.01,0,Hot Desk,"Design, Finance",Active,3.5
+M0575,18.0,Freelancer,E-commerce,Weekly,22,0.0,9,7,0.63,0,Meeting Room,"Business, Writing",Active,4.3
+M0576,31.0,Entrepreneur,E-commerce,Monthly,20,89.8,3,2,4.84,0,Cabin,"Art, Marketing",Active,3.5
+M0577,52.0,Designer,IT,Premium,30,309.2,5,5,5.52,1,Dedicated Desk,Photography,Active,4.0
+M0578,37.0,Marketer,Finance,Weekly,11,145.07,8,9,2.6,1,Hot Desk,"Ai, Startups, Technology",Active,4.8
+M0579,51.0,Analyst,Education,Monthly,18,277.39,7,6,2.93,1,Dedicated Desk,"Design, Finance, Marketing",Active,2.5
+M0580,21.0,Consultant,Education,Daily,22,651.98,7,6,10.0,3,Dedicated Desk,"Art, Design, Finance",Cancelled,3.5
+M0581,21.0,Entrepreneur,Finance,Monthly,26,99.35,10,12,0.7,1,Dedicated Desk,"Design, Finance, Technology",Expired,3.9
+M0582,48.0,Marketer,Manufacturing,Monthly,12,468.9,10,9,3.43,1,Dedicated Desk,"Ai, Business",Cancelled,4.4
+M0583,21.0,Designer,Finance,Monthly,23,204.07,5,5,4.76,2,Hot Desk,"Art, Business, Startups",Expired,5.0
+M0584,19.0,Writer,E-commerce,Monthly,16,56.94,6,5,0.5,2,Hot Desk,"Ai, Business, Startups",Active,2.9
+M0585,32.0,Entrepreneur,Healthcare,Premium,19,19.37,7,8,0.5,0,Meeting Room,"Art, Finance, Startups",Active,5.0
+M0586,52.0,Consultant,Media,Premium,31,59.86,4,3,1.33,1,Hot Desk,"Design, Startups, Writing",Active,4.5
+M0587,43.0,Entrepreneur,Education,Monthly,14,103.7,6,6,1.43,1,Dedicated Desk,"Art, Photography, Technology",Active,3.9
+M0588,,Entrepreneur,Design,Monthly,24,249.15,13,13,1.25,0,Meeting Room,"Art, Technology",Active,3.1
+M0589,48.0,Analyst,Media,Monthly,33,460.06000000000006,9,11,1.48,2,Hot Desk,"Startups, Technology",Active,3.7
+M0590,49.0,Entrepreneur,Education,Weekly,27,108.7,6,7,1.52,1,Meeting Room,,Active,4.8
+M0591,47.0,Student,Media,Premium,35,68.81,4,4,2.57,0,Meeting Room,"Ai, Finance, Startups",Active,4.1
+M0592,51.0,Entrepreneur,IT,Weekly,21,120.77,8,6,1.1,0,Cabin,,Expired,4.0
+M0593,26.0,Consultant,IT,Premium,10,199.29,5,5,2.01,2,Cabin,Technology,Cancelled,3.4
+M0594,54.0,Student,E-commerce,Daily,35,158.83,7,8,2.47,1,Meeting Room,"Ai, Design",Active,4.6
+M0595,29.0,Entrepreneur,Media,Daily,23,211.96,6,6,1.79,1,Hot Desk,Startups,Active,4.0
+M0596,47.0,Developer,IT,Premium,9,165.08,4,4,3.42,1,Dedicated Desk,"Design, Writing",Active,3.9
+M0597,39.0,Consultant,Consulting,Premium,12,679.3,9,10,6.52,2,Hot Desk,"Business, Design, Finance",Expired,4.0
+M0598,46.0,Freelancer,IT,Premium,10,63.7,7,6,0.67,2,Meeting Room,"Art, Design",Active,3.6
+M0599,41.0,Analyst,Manufacturing,Premium,30,83.59,7,6,1.02,2,Dedicated Desk,"Finance, Photography, Technology",Active,3.5
+M0600,41.0,Entrepreneur,E-commerce,Monthly,4,391.67,6,5,4.32,2,Cabin,"Finance, Photography, Writing",Active,3.0
+M0601,40.0,Founder,Manufacturing,Weekly,26,298.49,12,13,3.1,2,Hot Desk,Photography,Expired,3.7
+M0602,46.0,Designer,Manufacturing,Daily,20,435.35,7,7,4.56,2,Hot Desk,"Business, Photography",Active,2.8
+M0603,45.0,Freelancer,Design,Monthly,3,672.26,12,9,4.12,1,Cabin,Marketing,Active,4.4
+M0604,22.0,Consultant,E-commerce,Weekly,22,160.73,6,7,1.47,1,Hot Desk,Startups,Cancelled,3.6
+M0605,48.0,Freelancer,Education,Premium,27,715.62,8,6,6.87,3,Dedicated Desk,"Business, Startups",Active,3.8
+M0606,37.0,Freelancer,Marketing,Daily,26,311.45,4,4,6.98,4,Cabin,"Art, Design, Finance",Active,4.1
+M0607,29.0,Consultant,Education,Daily,19,32.41,8,8,1.05,1,Hot Desk,"Art, Business, Writing",Active,
+M0608,37.0,Designer,Marketing,Weekly,12,172.7,3,3,6.24,2,Hot Desk,"Ai, Business, Startups",Active,3.3
+M0609,53.0,Consultant,Consulting,Weekly,6,311.97,5,4,6.69,2,Hot Desk,"Finance, Technology",Cancelled,4.3
+M0610,49.0,Founder,Marketing,Weekly,1,711.27,8,9,8.38,1,Meeting Room,Ai,Active,5.0
+M0611,48.0,Analyst,IT,Monthly,13,165.25,2,2,4.18,1,Hot Desk,"Business, Finance",Expired,4.7
+M0612,35.0,Analyst,Design,Weekly,23,1263.58,12,13,1.91,0,Hot Desk,"Design, Marketing, Photography",Expired,
+M0613,,Developer,E-commerce,Monthly,2,48.34,3,3,1.38,2,Meeting Room,Photography,Active,3.2
+M0614,32.0,Consultant,Healthcare,Premium,35,194.9,6,5,1.91,0,Cabin,"Ai, Art",Active,4.0
+M0615,43.0,Developer,Healthcare,Monthly,21,143.06,7,6,0.78,1,Dedicated Desk,"Technology, Writing",Active,4.0
+M0616,41.0,Writer,Marketing,Monthly,11,339.67,9,7,3.48,4,Dedicated Desk,"Finance, Startups, Writing",Expired,5.0
+M0617,27.0,Analyst,Education,Monthly,34,70.78,5,5,2.2,3,Cabin,"Business, Finance, Marketing",Active,4.7
+M0618,27.0,Student,Healthcare,Weekly,7,112.3,8,7,0.64,5,Meeting Room,Writing,Cancelled,4.0
+M0619,20.0,Writer,Media,Weekly,34,186.2,8,10,1.41,2,Meeting Room,"Art, Business, Marketing",Active,2.5
+M0620,23.0,Analyst,Consulting,Premium,10,,10,10,5.89,1,Dedicated Desk,Design,Active,3.3
+M0621,34.0,Founder,Media,Monthly,14,554.1,10,12,3.52,0,Cabin,"Photography, Startups",Cancelled,4.5
+M0622,35.0,Entrepreneur,Manufacturing,Weekly,15,166.5,11,11,1.27,2,Cabin,"Art, Design, Photography",Expired,3.9
+M0623,24.0,Developer,Consulting,Monthly,35,1348.97,11,12,8.23,1,Cabin,Art,Active,4.0
+M0624,33.0,Analyst,IT,Premium,9,247.21,7,7,3.18,2,Cabin,Marketing,Expired,4.5
+M0625,,Analyst,Design,Monthly,35,,6,6,0.86,0,Hot Desk,Photography,Active,4.9
+M0626,26.0,Consultant,Design,Monthly,13,132.86,6,7,1.92,1,Cabin,"Marketing, Startups",Active,3.6
+M0627,30.0,Analyst,IT,Premium,10,0.0,6,5,0.59,1,Hot Desk,Finance,Active,4.5
+M0628,31.0,Student,Finance,Monthly,23,595.86,8,9,6.86,0,Hot Desk,"Ai, Marketing",Cancelled,5.0
+M0629,36.0,Writer,E-commerce,Monthly,25,476.43,8,9,4.67,0,Hot Desk,"Art, Design",Cancelled,5.0
+M0630,31.0,Student,Design,Weekly,13,221.2,11,12,1.32,2,Hot Desk,"Business, Finance, Technology",Expired,3.7
+M0631,45.0,Analyst,Finance,Daily,5,20.76,9,8,0.5,1,Dedicated Desk,"Art, Design, Writing",Active,4.3
+M0632,30.0,Writer,Education,Premium,14,482.16,12,10,4.62,3,Hot Desk,Ai,Expired,4.6
+M0633,34.0,Analyst,Education,Monthly,19,219.95,5,4,3.1,3,Dedicated Desk,"Finance, Technology",Active,4.1
+M0634,32.0,Consultant,Finance,Monthly,2,921.19,11,12,6.16,1,Meeting Room,Business,Active,3.9
+M0635,24.0,Student,Finance,Monthly,3,43.89,9,7,0.5,3,Hot Desk,"Technology, Writing",Expired,2.9
+M0636,,Student,E-commerce,Daily,33,530.95,9,11,4.3,3,Hot Desk,"Ai, Design, Startups",Active,3.5
+M0637,26.0,Entrepreneur,Consulting,Premium,2,246.68,6,7,2.4,3,Hot Desk,Technology,Active,3.6
+M0638,28.0,Freelancer,Marketing,Weekly,15,1193.95,9,7,10.0,1,Cabin,Business,Active,3.2
+M0639,47.0,Developer,Media,Premium,27,24.75,8,9,0.8,3,Hot Desk,Technology,Expired,4.2
+M0640,53.0,Founder,Manufacturing,Monthly,12,762.8,13,12,4.98,0,Hot Desk,Writing,Active,4.7
+M0641,42.0,Designer,Consulting,Weekly,18,627.91,11,10,4.38,2,Hot Desk,"Ai, Photography",Active,3.8
+M0642,51.0,Marketer,IT,Daily,4,142.53,5,4,0.62,0,Hot Desk,Finance,Cancelled,2.6
+M0643,,Designer,Manufacturing,Premium,28,916.24,5,6,1.99,5,Cabin,"Art, Business, Marketing",Active,4.0
+M0644,35.0,Marketer,IT,Weekly,23,194.58,4,4,3.95,0,Cabin,Photography,Expired,4.3
+M0645,46.0,Marketer,IT,Daily,30,96.11,8,6,1.33,2,Hot Desk,"Technology, Writing",Active,4.2
+M0646,30.0,Student,Marketing,Monthly,31,153.11,11,10,1.36,2,Dedicated Desk,"Business, Startups",Active,3.6
+M0647,35.0,Consultant,E-commerce,Monthly,13,614.48,10,10,5.4,2,Dedicated Desk,"Art, Photography, Writing",Active,3.3
+M0648,,Freelancer,IT,Monthly,2,1223.52,11,11,9.01,1,Meeting Room,"Art, Marketing, Technology",Active,4.7
+M0649,53.0,Analyst,Education,Weekly,13,618.81,8,6,5.07,2,Cabin,Design,Expired,4.3
+M0650,49.0,Entrepreneur,Education,Premium,6,76.27,9,10,0.68,2,Cabin,"Art, Business",Active,3.6
+M0651,36.0,Founder,Design,Weekly,19,0.0,9,11,0.5,0,Meeting Room,"Finance, Technology",Active,3.0
+M0652,42.0,Founder,Manufacturing,Weekly,6,94.96,6,6,0.92,2,Hot Desk,"Ai, Writing",Active,
+M0653,25.0,Analyst,Design,Weekly,33,690.73,12,14,4.27,3,Hot Desk,"Finance, Startups",Expired,3.5
+M0654,47.0,Entrepreneur,Education,Weekly,22,108.66,3,3,4.65,0,Cabin,"Ai, Design",Active,4.4
+M0655,38.0,Founder,Finance,Weekly,9,41.68,4,4,1.83,2,Hot Desk,"Business, Technology",Active,4.2
+M0656,37.0,Consultant,Finance,Daily,33,48.36,10,12,0.9,1,Dedicated Desk,"Design, Photography",Cancelled,5.0
+M0657,46.0,Student,Finance,Weekly,27,142.57,5,5,1.98,0,Cabin,Business,Active,4.0
+M0658,41.0,Designer,Healthcare,Monthly,16,43.19,7,7,0.5,1,Dedicated Desk,"Marketing, Photography, Technology",Expired,5.0
+M0659,20.0,Writer,Marketing,Premium,6,928.67,18,16,3.27,3,Hot Desk,"Art, Finance",Active,4.2
+M0660,28.0,Developer,Marketing,Daily,13,265.89,11,12,2.99,1,Dedicated Desk,Finance,Active,3.6
+M0661,24.0,Marketer,Consulting,Weekly,21,,10,8,0.84,0,Hot Desk,,Active,3.4
+M0662,,Freelancer,Healthcare,Premium,27,491.06,9,8,5.14,2,Hot Desk,Photography,Expired,3.5
+M0663,19.0,Developer,Finance,Premium,10,296.06,7,7,2.66,0,Dedicated Desk,Writing,Expired,4.4
+M0664,25.0,Marketer,Design,Monthly,26,96.59,7,6,1.22,1,Hot Desk,"Art, Photography, Writing",Active,
+M0665,40.0,Designer,Design,Weekly,10,235.18,5,4,3.37,3,Meeting Room,"Business, Finance",Expired,2.8
+M0666,43.0,Consultant,Consulting,Monthly,9,709.64,7,6,10.0,5,Dedicated Desk,Photography,Expired,4.8
+M0667,36.0,Designer,Design,Weekly,16,0.0,8,9,0.5,0,Meeting Room,"Business, Marketing",Active,5.0
+M0668,49.0,Analyst,Finance,Daily,6,888.53,7,7,10.0,0,Meeting Room,"Art, Startups",Active,2.8
+M0669,52.0,Student,E-commerce,Monthly,15,160.98,8,7,2.63,1,Dedicated Desk,"Design, Finance, Writing",Active,4.8
+M0670,22.0,Analyst,Marketing,Monthly,13,388.24,7,8,3.99,1,Dedicated Desk,"Art, Business",Active,5.0
+M0671,53.0,Freelancer,IT,Monthly,10,220.65,6,7,4.22,2,Meeting Room,"Photography, Startups",Expired,
+M0672,40.0,Founder,Media,Monthly,28,159.33,8,6,1.26,2,Hot Desk,Startups,Expired,3.8
+M0673,,Founder,Education,Weekly,12,74.47,7,7,1.8,1,Dedicated Desk,"Design, Finance, Writing",Expired,3.5
+M0674,,Developer,Consulting,Weekly,25,770.02,8,7,6.61,3,Hot Desk,Finance,Expired,4.8
+M0675,41.0,Analyst,Consulting,Monthly,26,767.69,11,11,7.47,2,Cabin,"Ai, Marketing, Writing",Expired,3.8
+M0676,44.0,Consultant,Design,Premium,24,204.43,7,8,2.2,4,Cabin,Design,Expired,3.8
+M0677,39.0,Analyst,Healthcare,Weekly,10,921.66,9,7,9.26,4,Dedicated Desk,"Ai, Marketing, Photography",Cancelled,4.4
+M0678,21.0,Founder,Healthcare,Monthly,30,244.56,8,8,2.4,1,Dedicated Desk,Marketing,Active,5.0
+M0679,37.0,Consultant,Media,Weekly,9,373.92,8,7,4.77,0,Dedicated Desk,"Business, Marketing",Expired,4.1
+M0680,52.0,Entrepreneur,IT,Daily,10,125.3,8,8,1.36,1,Dedicated Desk,Art,Expired,3.8
+M0681,44.0,Developer,Design,Monthly,31,376.36,8,6,4.54,1,Dedicated Desk,"Ai, Technology",Active,3.9
+M0682,23.0,Developer,Finance,Weekly,12,259.77,9,10,2.06,3,Meeting Room,"Design, Marketing",Active,4.6
+M0683,53.0,Entrepreneur,Media,Monthly,25,1279.76,14,15,10.0,3,Hot Desk,"Business, Technology",Expired,3.2
+M0684,53.0,Founder,IT,Monthly,2,346.52,6,5,3.52,1,Hot Desk,"Marketing, Startups",Active,4.1
+M0685,24.0,Consultant,Healthcare,Weekly,22,772.16,9,10,8.54,1,Hot Desk,"Art, Finance, Marketing",Active,3.4
+M0686,47.0,Marketer,E-commerce,Daily,31,130.25,5,4,3.06,1,Dedicated Desk,"Art, Photography, Technology",Active,3.3
+M0687,33.0,Designer,Manufacturing,Weekly,25,399.51,12,13,2.67,2,Meeting Room,"Ai, Art",Active,2.7
+M0688,39.0,Consultant,Education,Premium,21,244.73,7,7,3.0,4,Hot Desk,"Finance, Marketing",Active,3.7
+M0689,34.0,Writer,IT,Monthly,30,429.51,4,3,10.0,1,Dedicated Desk,,Active,4.9
+M0690,46.0,Analyst,E-commerce,Monthly,11,84.88,5,4,1.73,2,Meeting Room,"Finance, Marketing",Expired,2.7
+M0691,,Freelancer,IT,Daily,14,1487.14,12,10,10.0,0,Hot Desk,Design,Active,4.5
+M0692,47.0,Writer,IT,Monthly,3,713.45,12,13,5.34,2,Meeting Room,"Ai, Business, Finance",Active,3.6
+M0693,52.0,Analyst,Manufacturing,Daily,25,684.72,7,8,9.68,3,Meeting Room,"Art, Design, Marketing",Active,3.4
+M0694,53.0,Marketer,Consulting,Monthly,26,117.61,12,10,0.91,1,Cabin,Finance,Active,4.3
+M0695,21.0,Analyst,E-commerce,Monthly,27,323.65,7,5,4.69,1,Hot Desk,Ai,Active,5.0
+M0696,27.0,Entrepreneur,Consulting,Monthly,27,260.74,3,3,6.81,0,Dedicated Desk,"Ai, Finance, Technology",Expired,5.0
+M0697,44.0,Developer,IT,Weekly,5,494.99,7,6,6.94,1,Hot Desk,"Art, Finance, Marketing",Active,
+M0698,39.0,Marketer,IT,Daily,24,325.69,5,4,4.68,1,Hot Desk,"Ai, Writing",Active,4.1
+M0699,19.0,Developer,Design,Daily,27,148.36,8,9,1.92,1,Hot Desk,"Ai, Startups, Writing",Active,4.4
+M0700,21.0,Developer,IT,Monthly,8,312.14,12,9,1.81,0,Hot Desk,Art,Cancelled,5.0
+M0701,37.0,Founder,Consulting,Premium,17,168.14,6,7,1.72,3,Meeting Room,"Marketing, Startups",Cancelled,3.9
+M0702,40.0,Freelancer,IT,Weekly,32,1298.5,11,8,3.36,1,Dedicated Desk,Finance,Expired,4.9
+M0703,24.0,Designer,Healthcare,Monthly,15,379.27,10,12,2.96,3,Hot Desk,"Art, Design, Writing",Active,3.7
+M0704,24.0,Founder,Consulting,Monthly,27,4.76,6,5,1.99,1,Dedicated Desk,"Business, Finance, Marketing",Active,
+M0705,22.0,Student,E-commerce,Daily,19,,6,5,2.27,2,Dedicated Desk,Design,Active,5.0
+M0706,38.0,Designer,Education,Weekly,24,204.97,9,8,2.7,1,Hot Desk,"Ai, Art, Finance",Active,4.1
+M0707,18.0,Freelancer,Marketing,Weekly,22,67.6,12,15,0.5,1,Hot Desk,"Design, Photography, Writing",Active,4.3
+M0708,39.0,Entrepreneur,Healthcare,Monthly,23,297.04,10,10,2.08,2,Dedicated Desk,"Ai, Startups, Writing",Active,4.5
+M0709,35.0,Freelancer,E-commerce,Monthly,28,144.92,3,2,1.61,1,Cabin,Writing,Cancelled,3.5
+M0710,35.0,Founder,Marketing,Monthly,32,33.14,9,11,0.87,1,Hot Desk,Technology,Expired,3.8
+M0711,43.0,Student,Education,Premium,11,20.86,8,6,0.93,1,Meeting Room,Business,Cancelled,3.7
+M0712,37.0,Student,E-commerce,Monthly,33,,8,6,2.05,1,Dedicated Desk,"Art, Design, Writing",Expired,4.3
+M0713,44.0,Analyst,Consulting,Premium,22,587.09,13,10,3.48,1,Dedicated Desk,"Finance, Technology",Active,4.4
+M0714,46.0,Consultant,Marketing,Monthly,21,231.83,5,6,3.64,1,Hot Desk,"Art, Finance, Photography",Active,3.7
+M0715,52.0,Consultant,IT,Premium,12,490.78,8,7,4.03,0,Dedicated Desk,"Marketing, Photography, Technology",Expired,5.0
+M0716,47.0,Marketer,Healthcare,Premium,15,323.54,6,5,3.65,3,Hot Desk,"Design, Photography, Writing",Active,4.1
+M0717,37.0,Marketer,Consulting,Monthly,23,312.78,10,12,1.78,2,Hot Desk,"Ai, Photography, Writing",Active,4.2
+M0718,36.0,Writer,Manufacturing,Premium,13,190.41,11,12,0.92,1,Meeting Room,"Marketing, Photography",Active,5.0
+M0719,26.0,Consultant,Marketing,Premium,11,53.21,6,5,1.15,1,Dedicated Desk,"Ai, Art",Active,3.5
+M0720,40.0,Developer,Finance,Monthly,29,132.33,6,6,2.45,4,Hot Desk,Ai,Active,3.7
+M0721,23.0,Writer,Healthcare,Monthly,15,224.41,10,9,2.99,1,Hot Desk,"Photography, Writing",Active,4.3
+M0722,52.0,Writer,Consulting,Monthly,23,161.47,2,2,4.96,1,Hot Desk,"Business, Design",Active,3.1
+M0723,49.0,Developer,Manufacturing,Premium,2,706.31,10,9,6.98,2,Meeting Room,"Startups, Writing",Active,3.9
+M0724,22.0,Entrepreneur,IT,Monthly,3,193.5,8,8,1.88,1,Hot Desk,"Marketing, Writing",Expired,5.0
+M0725,47.0,Freelancer,Education,Premium,30,305.89,7,8,3.07,1,Dedicated Desk,"Finance, Startups",Active,5.0
+M0726,22.0,Writer,Marketing,Monthly,5,338.51,8,7,4.17,3,Cabin,Technology,Expired,4.7
+M0727,44.0,Developer,IT,Premium,28,247.58,8,6,2.71,1,Hot Desk,Art,Cancelled,4.9
+M0728,21.0,Student,Consulting,Weekly,32,91.07,10,9,1.19,1,Dedicated Desk,Business,Active,4.4
+M0729,36.0,Consultant,Finance,Monthly,17,120.57,8,9,1.38,2,Dedicated Desk,Photography,Active,
+M0730,42.0,Marketer,Media,Monthly,31,591.68,8,9,5.25,3,Meeting Room,"Ai, Art, Photography",Active,5.0
+M0731,44.0,Analyst,Manufacturing,Premium,15,202.43,12,14,2.0,3,Dedicated Desk,"Design, Startups, Technology",Expired,3.4
+M0732,33.0,Consultant,Media,Premium,34,121.48,7,9,2.17,2,Hot Desk,"Startups, Writing",Expired,4.8
+M0733,52.0,Analyst,E-commerce,Monthly,9,145.31,16,19,0.5,3,Hot Desk,"Startups, Writing",Active,3.7
+M0734,46.0,Designer,Education,Monthly,15,845.42,9,11,6.22,1,Hot Desk,"Design, Finance, Startups",Expired,3.8
+M0735,25.0,Marketer,Consulting,Weekly,14,580.78,13,14,4.26,0,Hot Desk,"Ai, Business, Writing",Active,4.5
+M0736,42.0,Developer,Marketing,Premium,28,0.0,8,7,0.66,1,Meeting Room,Design,Expired,5.0
+M0737,45.0,Consultant,IT,Weekly,2,579.4,9,9,3.88,0,Hot Desk,"Finance, Writing",Active,5.0
+M0738,30.0,Developer,Design,Monthly,29,234.76,5,4,4.09,2,Hot Desk,"Business, Design, Startups",Active,4.3
+M0739,45.0,Marketer,Design,Monthly,1,1191.6,10,8,8.47,1,Dedicated Desk,"Business, Design",Cancelled,4.1
+M0740,51.0,Entrepreneur,Healthcare,Monthly,12,94.98,8,7,1.28,2,Hot Desk,"Art, Marketing",Active,4.6
+M0741,48.0,Developer,Education,Weekly,21,313.26,6,5,3.72,2,Dedicated Desk,Art,Active,5.0
+M0742,46.0,Student,Marketing,Weekly,6,57.44,4,4,1.66,1,Hot Desk,Design,Expired,2.9
+M0743,41.0,Consultant,Marketing,Premium,18,173.75,9,8,1.59,1,Cabin,"Startups, Technology",Active,4.0
+M0744,28.0,Analyst,Design,Monthly,35,1444.27,13,10,7.41,3,Hot Desk,Finance,Cancelled,3.4
+M0745,47.0,Developer,Media,Daily,29,374.45,7,8,5.28,3,Dedicated Desk,"Design, Technology",Active,3.9
+M0746,31.0,Marketer,Design,Monthly,2,100.69,5,5,0.67,2,Dedicated Desk,"Art, Finance",Active,3.2
+M0747,37.0,Designer,E-commerce,Weekly,21,61.83,8,7,0.57,2,Hot Desk,"Business, Writing",Active,2.8
+M0748,29.0,Founder,Education,Premium,21,606.31,11,10,3.99,3,Hot Desk,"Ai, Art",Active,3.2
+M0749,,Marketer,Consulting,Weekly,3,144.77,7,6,2.33,1,Dedicated Desk,"Finance, Photography, Technology",Active,3.7
+M0750,23.0,Analyst,Design,Weekly,23,218.67,9,11,1.13,3,Cabin,"Finance, Startups",Active,4.5
+M0751,53.0,Designer,IT,Daily,19,307.55,7,6,4.05,3,Dedicated Desk,Finance,Expired,3.5
+M0752,23.0,Student,Finance,Monthly,24,170.33,5,6,3.67,1,Dedicated Desk,"Startups, Writing",Active,3.5
+M0753,21.0,Consultant,Consulting,Monthly,11,170.06,4,3,2.66,0,Dedicated Desk,"Art, Business, Design",Expired,4.4
+M0754,52.0,Writer,Consulting,Monthly,9,285.2,11,13,2.86,1,Dedicated Desk,"Business, Finance",Active,4.3
+M0755,38.0,Analyst,Education,Monthly,26,0.0,2,1,1.21,2,Cabin,"Finance, Marketing",Expired,5.0
+M0756,34.0,Founder,Media,Weekly,26,153.03,7,7,3.65,1,Hot Desk,"Art, Startups",Expired,4.8
+M0757,45.0,Founder,Healthcare,Weekly,6,976.56,9,8,9.4,3,Dedicated Desk,Art,Expired,3.4
+M0758,32.0,Writer,Finance,Weekly,8,49.43,8,7,0.81,1,Meeting Room,Design,Active,3.6
+M0759,,Entrepreneur,Marketing,Premium,21,500.89,9,11,5.15,2,Dedicated Desk,Photography,Expired,4.6
+M0760,44.0,Marketer,Media,Weekly,30,38.69,8,9,0.99,1,Dedicated Desk,"Marketing, Writing",Active,3.5
+M0761,24.0,Developer,Manufacturing,Premium,8,403.98,6,5,4.5,0,Cabin,"Design, Marketing, Technology",Cancelled,3.9
+M0762,38.0,Marketer,Consulting,Weekly,8,157.87,8,9,2.28,2,Hot Desk,"Business, Design",Active,2.9
+M0763,53.0,Entrepreneur,IT,Daily,29,688.78,10,8,4.58,5,Dedicated Desk,"Startups, Writing",Expired,3.2
+M0764,52.0,Student,Education,Weekly,25,34.1,5,6,0.87,2,Hot Desk,"Ai, Design, Finance",Active,5.0
+M0765,31.0,Designer,Marketing,Daily,32,215.29,7,7,2.95,0,Hot Desk,Design,Cancelled,
+M0766,46.0,Consultant,Finance,Monthly,28,795.88,11,9,4.89,0,Hot Desk,Writing,Active,3.7
+M0767,40.0,Entrepreneur,Healthcare,Monthly,34,571.45,12,11,3.04,2,Cabin,"Marketing, Startups",Active,3.8
+M0768,35.0,Analyst,IT,Weekly,7,204.51,4,3,4.23,2,Dedicated Desk,Technology,Expired,5.0
+M0769,23.0,Marketer,Finance,Monthly,10,169.56,10,12,1.79,1,Meeting Room,"Ai, Design, Marketing",Active,3.6
+M0770,31.0,Analyst,IT,Monthly,9,179.37,4,3,4.31,1,Hot Desk,"Design, Startups",Expired,4.4
+M0771,42.0,Writer,Education,Premium,2,1166.49,12,10,7.36,1,Hot Desk,Finance,Active,4.7
+M0772,54.0,Student,E-commerce,Premium,28,285.95,9,10,1.77,1,Dedicated Desk,"Photography, Startups, Technology",Cancelled,5.0
+M0773,18.0,Designer,Finance,Monthly,24,445.23,9,8,4.18,4,Hot Desk,"Ai, Art, Technology",Active,3.5
+M0774,44.0,Freelancer,Manufacturing,Premium,4,124.19,8,6,1.38,0,Dedicated Desk,"Art, Business, Writing",Active,3.1
+M0775,49.0,Consultant,Education,Monthly,7,408.34,6,6,7.9,1,Hot Desk,Writing,Expired,3.3
+M0776,53.0,Entrepreneur,IT,Monthly,7,0.0,7,5,0.68,1,Hot Desk,"Art, Finance, Writing",Active,4.6
+M0777,33.0,Consultant,Design,Monthly,15,177.9,6,7,3.53,3,Dedicated Desk,"Art, Marketing",Active,5.0
+M0778,22.0,Analyst,E-commerce,Daily,16,409.21,12,12,2.71,2,Dedicated Desk,Finance,Expired,4.6
+M0779,28.0,Entrepreneur,Finance,Monthly,11,246.19,9,8,1.78,1,Hot Desk,"Art, Startups",Active,3.6
+M0780,49.0,Student,IT,Premium,33,178.06,8,8,1.73,1,Hot Desk,"Art, Design",Active,4.9
+M0781,50.0,Entrepreneur,Consulting,Daily,8,116.45,5,4,2.53,1,Hot Desk,"Finance, Marketing",Active,3.8
+M0782,41.0,Analyst,Healthcare,Premium,20,136.93,3,3,7.14,2,Hot Desk,"Business, Photography, Startups",Active,3.5
+M0783,,Freelancer,Design,Premium,16,493.65,14,15,3.2,1,Meeting Room,"Ai, Marketing, Photography",Cancelled,3.9
+M0784,22.0,Founder,E-commerce,Weekly,14,,6,7,0.5,2,Dedicated Desk,"Business, Finance",Expired,3.7
+M0785,35.0,Analyst,Consulting,Monthly,29,83.65,8,8,0.56,2,Hot Desk,"Ai, Finance, Photography",Expired,
+M0786,39.0,Developer,Design,Premium,35,299.78,7,8,3.19,2,Hot Desk,"Art, Startups, Writing",Expired,5.0
+M0787,,Designer,Healthcare,Premium,1,645.97,8,6,5.55,0,Hot Desk,"Business, Photography",Expired,3.7
+M0788,43.0,Student,IT,Daily,17,224.47,11,13,1.25,2,Hot Desk,"Design, Finance, Photography",Active,3.0
+M0789,,Student,Design,Weekly,5,181.43,5,4,3.05,0,Meeting Room,Art,Active,
+M0790,18.0,Founder,Healthcare,Monthly,16,,9,10,5.61,2,Hot Desk,Marketing,Cancelled,3.4
+M0791,21.0,Analyst,Finance,Weekly,22,,2,2,3.42,4,Meeting Room,"Art, Finance, Marketing",Active,3.5
+M0792,34.0,Developer,Manufacturing,Weekly,15,313.98,11,9,2.82,0,Cabin,"Art, Photography",Cancelled,4.6
+M0793,44.0,Freelancer,Manufacturing,Daily,11,169.99,8,7,2.01,2,Cabin,"Art, Startups",Expired,3.6
+M0794,48.0,Consultant,Education,Weekly,11,153.01,6,7,2.28,2,Dedicated Desk,"Photography, Startups, Writing",Active,3.8
+M0795,,Student,Design,Monthly,11,114.85,5,6,4.34,0,Hot Desk,"Design, Finance",Active,4.1
+M0796,,Analyst,Finance,Monthly,12,784.86,11,12,4.74,3,Cabin,"Finance, Photography, Technology",Active,3.9
+M0797,53.0,Founder,Healthcare,Monthly,14,110.48,4,3,4.68,0,Cabin,Business,Expired,
+M0798,34.0,Consultant,Finance,Monthly,25,171.84,8,8,1.43,4,Dedicated Desk,Finance,Cancelled,2.5
+M0799,29.0,Freelancer,Design,Monthly,4,60.17,6,5,0.5,0,Hot Desk,"Business, Photography, Technology",Active,4.0
+M0800,34.0,Entrepreneur,Healthcare,Weekly,2,0.0,6,6,1.82,1,Hot Desk,"Art, Photography",Active,5.0
+M0801,18.0,Freelancer,Media,Daily,19,514.34,7,6,5.07,2,Hot Desk,Ai,Active,4.5
+M0802,29.0,Marketer,Healthcare,Weekly,24,535.98,5,6,8.26,1,Hot Desk,"Design, Finance, Startups",Active,3.8
+M0803,37.0,Analyst,Education,Weekly,10,14.83,11,12,1.05,1,Dedicated Desk,"Art, Design, Photography",Active,4.4
+M0804,51.0,Student,E-commerce,Weekly,8,587.28,11,10,4.18,0,Meeting Room,"Design, Marketing, Technology",Cancelled,4.5
+M0805,45.0,Developer,Media,Daily,22,189.35,10,11,1.52,1,Dedicated Desk,"Ai, Business, Design",Active,3.5
+M0806,46.0,Analyst,E-commerce,Weekly,14,472.31,6,5,6.79,2,Dedicated Desk,"Business, Startups",Expired,5.0
+M0807,38.0,Designer,Marketing,Monthly,26,379.51,7,6,5.01,4,Cabin,"Art, Technology",Expired,4.2
+M0808,22.0,Entrepreneur,Consulting,Monthly,6,76.61,6,5,3.35,3,Dedicated Desk,"Art, Design, Technology",Expired,3.9
+M0809,32.0,Freelancer,Design,Premium,5,297.43,7,6,3.54,1,Dedicated Desk,Technology,Active,5.0
+M0810,54.0,Developer,Consulting,Monthly,20,879.01,12,10,6.3,0,Cabin,"Business, Photography",Active,2.7
+M0811,19.0,Consultant,Education,Monthly,14,0.0,3,3,0.5,1,Hot Desk,"Photography, Technology, Writing",Active,3.3
+M0812,,Designer,Education,Daily,26,292.66,10,11,2.44,0,Meeting Room,"Design, Marketing",Active,4.5
+M0813,43.0,Developer,Healthcare,Monthly,18,156.54,12,12,0.92,1,Hot Desk,"Startups, Writing",Active,4.6
+M0814,28.0,Analyst,Healthcare,Daily,13,171.88,4,5,3.49,2,Dedicated Desk,Design,Active,5.0
+M0815,46.0,Developer,E-commerce,Monthly,6,208.46,6,7,2.98,1,Dedicated Desk,Startups,Expired,
+M0816,48.0,Student,Education,Monthly,6,266.79,7,5,3.35,2,Dedicated Desk,"Finance, Photography",Active,4.7
+M0817,19.0,Writer,Consulting,Monthly,27,51.3,6,6,0.79,0,Dedicated Desk,"Technology, Writing",Active,3.2
+M0818,21.0,Founder,Design,Weekly,8,349.87,5,6,5.58,2,Hot Desk,"Ai, Business, Startups",Active,4.4
+M0819,42.0,Developer,Healthcare,Monthly,18,214.94,3,2,4.51,1,Cabin,Writing,Active,4.1
+M0820,54.0,Freelancer,Manufacturing,Premium,29,202.51,13,12,1.78,0,Hot Desk,"Business, Design, Photography",Active,4.7
+M0821,18.0,Consultant,Healthcare,Monthly,32,209.49,3,3,4.76,3,Dedicated Desk,"Art, Finance, Writing",Active,3.9
+M0822,42.0,Founder,Media,Monthly,10,,7,8,0.5,0,Cabin,Startups,Active,4.8
+M0823,23.0,Developer,Manufacturing,Monthly,4,130.87,9,10,0.95,2,Dedicated Desk,"Art, Design, Startups",Active,3.5
+M0824,42.0,Analyst,Manufacturing,Daily,28,121.7,5,6,2.51,2,Meeting Room,"Ai, Design, Finance",Active,4.0
+M0825,41.0,Writer,Marketing,Monthly,25,340.41,9,7,2.04,2,Hot Desk,"Design, Marketing, Writing",Active,4.2
+M0826,21.0,Founder,Marketing,Monthly,12,563.25,7,8,6.56,3,Hot Desk,"Ai, Photography",Active,5.0
+M0827,43.0,Entrepreneur,Finance,Weekly,21,200.26,6,7,4.29,0,Hot Desk,"Marketing, Photography, Startups",Active,4.7
+M0828,51.0,Analyst,Healthcare,Weekly,7,,8,7,7.54,2,Meeting Room,Startups,Expired,4.2
+M0829,49.0,Writer,Manufacturing,Premium,25,148.62,14,11,0.66,1,Cabin,Business,Active,4.5
+M0830,,Developer,Marketing,Monthly,26,146.37,5,4,2.03,1,Cabin,"Ai, Photography",Active,4.9
+M0831,27.0,Analyst,Design,Monthly,11,16.56,7,8,0.9,0,Dedicated Desk,"Photography, Startups, Writing",Active,4.4
+M0832,26.0,Freelancer,Finance,Monthly,17,268.79,9,10,3.36,1,Hot Desk,"Business, Startups",Active,3.4
+M0833,34.0,Entrepreneur,Design,Monthly,12,54.53,5,6,0.66,3,Hot Desk,Startups,Active,4.5
+M0834,23.0,Consultant,Education,Monthly,2,110.33,6,5,3.03,2,Dedicated Desk,"Business, Finance, Startups",Active,4.1
+M0835,49.0,Entrepreneur,Manufacturing,Weekly,5,48.84,9,9,1.35,1,Hot Desk,"Finance, Writing",Expired,3.9
+M0836,46.0,Consultant,Healthcare,Monthly,34,384.64,7,5,4.81,1,Dedicated Desk,"Art, Finance, Marketing",Expired,3.6
+M0837,47.0,Analyst,Finance,Monthly,16,359.84,10,12,2.54,3,Meeting Room,"Finance, Technology",Expired,4.5
+M0838,25.0,Founder,IT,Daily,6,,6,6,0.53,1,Hot Desk,"Art, Writing",Active,4.5
+M0839,18.0,Designer,Consulting,Monthly,2,382.67,8,9,5.36,4,Dedicated Desk,"Art, Business, Finance",Expired,3.4
+M0840,51.0,Analyst,Manufacturing,Weekly,13,643.39,8,7,5.42,2,Dedicated Desk,Writing,Expired,3.3
+M0841,28.0,Marketer,E-commerce,Monthly,35,467.58,7,5,4.62,1,Hot Desk,"Ai, Art, Startups",Cancelled,5.0
+M0842,42.0,Freelancer,Finance,Monthly,14,134.75,9,7,1.75,2,Hot Desk,Marketing,Active,4.7
+M0843,51.0,Freelancer,IT,Monthly,35,191.07,7,8,3.96,5,Dedicated Desk,Finance,Active,4.2
+M0844,19.0,Marketer,Finance,Monthly,18,555.93,8,7,5.76,4,Cabin,Writing,Active,4.5
+M0845,18.0,Marketer,E-commerce,Premium,27,236.15,9,10,2.34,2,Dedicated Desk,"Ai, Photography, Writing",Active,3.8
+M0846,18.0,Marketer,E-commerce,Monthly,28,427.6,14,13,2.42,2,Hot Desk,"Finance, Marketing",Active,4.0
+M0847,23.0,Founder,Consulting,Monthly,1,310.95,8,8,2.81,3,Hot Desk,"Business, Photography, Writing",Expired,4.1
+M0848,19.0,Entrepreneur,IT,Monthly,1,499.5,7,6,4.67,0,Cabin,Finance,Active,4.8
+M0849,48.0,Designer,Finance,Weekly,33,126.9,5,4,3.12,1,Hot Desk,Finance,Active,3.1
+M0850,40.0,Entrepreneur,Manufacturing,Weekly,33,297.53,8,8,4.16,3,Dedicated Desk,"Business, Photography, Technology",Active,
+M0851,54.0,Developer,Manufacturing,Monthly,5,138.86,11,10,2.24,1,Hot Desk,"Finance, Startups",Active,3.2
+M0852,47.0,Entrepreneur,E-commerce,Weekly,23,65.45,5,5,2.2,0,Cabin,Technology,Active,4.7
+M0853,53.0,Developer,Finance,Monthly,33,280.46,6,6,4.27,2,Hot Desk,"Art, Writing",Active,4.0
+M0854,26.0,Student,IT,Monthly,34,100.84,8,7,1.55,0,Hot Desk,"Business, Finance, Photography",Active,3.5
+M0855,28.0,Freelancer,IT,Monthly,11,179.1,8,8,1.07,1,Dedicated Desk,"Startups, Technology, Writing",Active,3.9
+M0856,49.0,Student,Media,Weekly,29,277.73,14,15,1.49,0,Cabin,Marketing,Cancelled,3.7
+M0857,27.0,Consultant,Consulting,Premium,23,116.49,4,3,2.12,1,Meeting Room,"Finance, Startups, Technology",Active,3.1
+M0858,20.0,Freelancer,Media,Monthly,33,220.96,5,4,2.66,2,Meeting Room,"Finance, Marketing, Startups",Active,5.0
+M0859,42.0,Freelancer,Education,Monthly,6,101.26,4,3,1.76,2,Dedicated Desk,Technology,Active,4.0
+M0860,47.0,Marketer,E-commerce,Daily,22,21.23,5,4,1.92,1,Dedicated Desk,"Ai, Art, Writing",Active,5.0
+M0861,53.0,Developer,IT,Monthly,1,136.14,5,4,3.47,2,Dedicated Desk,"Business, Photography, Startups",Active,3.1
+M0862,52.0,Analyst,Consulting,Daily,13,95.09,8,8,1.34,2,Dedicated Desk,Ai,Active,4.5
+M0863,22.0,Founder,Consulting,Monthly,1,420.85,7,5,4.56,2,Hot Desk,Art,Active,3.1
+M0864,46.0,Writer,E-commerce,Weekly,16,,10,12,1.19,3,Dedicated Desk,"Business, Finance, Technology",Cancelled,5.0
+M0865,49.0,Student,Consulting,Premium,29,250.23,15,17,2.61,1,Meeting Room,"Art, Business, Finance",Active,2.9
+M0866,43.0,Student,Healthcare,Weekly,24,240.06,9,7,2.48,2,Hot Desk,"Ai, Art, Finance",Active,
+M0867,48.0,Entrepreneur,Marketing,Monthly,12,755.97,9,9,6.53,1,Hot Desk,Startups,Cancelled,4.1
+M0868,49.0,Developer,Design,Weekly,15,234.43,11,8,2.27,1,Hot Desk,"Ai, Design, Technology",Active,4.0
+M0869,34.0,Founder,Manufacturing,Monthly,13,,7,5,5.02,3,Dedicated Desk,"Finance, Technology",Active,4.5
+M0870,19.0,Designer,Media,Monthly,26,307.35,7,9,4.27,1,Dedicated Desk,"Marketing, Technology",Active,3.4
+M0871,34.0,Designer,Finance,Monthly,10,132.13,8,8,1.66,1,Hot Desk,"Business, Photography, Writing",Expired,4.6
+M0872,25.0,Analyst,Manufacturing,Weekly,4,505.78,6,4,6.15,0,Dedicated Desk,"Ai, Business",Expired,4.7
+M0873,22.0,Founder,IT,Daily,18,216.51,13,15,1.74,0,Cabin,Technology,Active,4.1
+M0874,22.0,Designer,Healthcare,Daily,30,58.61,4,5,2.06,1,Hot Desk,"Design, Photography",Active,4.3
+M0875,43.0,Entrepreneur,Finance,Premium,17,576.27,13,13,3.68,2,Cabin,"Marketing, Photography",Active,5.0
+M0876,36.0,Consultant,Media,Monthly,8,247.15,8,9,1.9,1,Cabin,"Ai, Business, Technology",Active,4.6
+M0877,37.0,Writer,Marketing,Daily,2,53.39,10,11,0.68,3,Dedicated Desk,,Cancelled,3.6
+M0878,45.0,Analyst,Marketing,Premium,34,64.86,10,11,2.08,2,Hot Desk,"Finance, Marketing, Technology",Active,4.6
+M0879,38.0,Founder,Media,Daily,27,235.86,11,11,2.06,2,Meeting Room,Design,Active,3.7
+M0880,41.0,Analyst,E-commerce,Monthly,6,77.58,10,12,1.13,1,Hot Desk,"Technology, Writing",Active,3.6
+M0881,21.0,Student,Design,Monthly,3,,8,8,2.59,2,Hot Desk,Writing,Expired,4.5
+M0882,49.0,Designer,Manufacturing,Premium,5,147.09,4,3,2.63,0,Hot Desk,"Marketing, Photography, Startups",Expired,3.4
+M0883,34.0,Consultant,Marketing,Monthly,14,441.98,12,9,3.49,1,Meeting Room,Art,Active,4.1
+M0884,23.0,Student,Finance,Monthly,29,145.61,14,13,0.95,1,Hot Desk,Art,Expired,4.6
+M0885,48.0,Entrepreneur,IT,Premium,6,63.03,5,4,1.0,1,Dedicated Desk,Design,Expired,5.0
+M0886,45.0,Developer,Education,Daily,29,,13,10,4.67,1,Dedicated Desk,"Business, Finance, Marketing",Cancelled,4.5
+M0887,19.0,Analyst,Media,Premium,1,0.0,10,10,1.17,0,Dedicated Desk,"Photography, Technology",Active,3.1
+M0888,25.0,Student,Healthcare,Premium,26,377.72,13,16,3.18,0,Dedicated Desk,Ai,Active,3.2
+M0889,18.0,Developer,Design,Premium,10,55.11,4,3,2.2,2,Hot Desk,"Marketing, Writing",Cancelled,5.0
+M0890,28.0,Developer,Marketing,Weekly,34,,7,6,1.41,1,Dedicated Desk,"Photography, Technology",Active,3.7
+M0891,21.0,Developer,Consulting,Daily,17,1030.33,14,17,6.47,0,Hot Desk,Startups,Active,3.0
+M0892,44.0,Consultant,Healthcare,Monthly,10,320.94,10,10,2.66,0,Hot Desk,"Art, Design, Writing",Expired,3.4
+M0893,37.0,Entrepreneur,IT,Monthly,9,315.82,13,15,1.6,2,Hot Desk,"Business, Marketing, Technology",Cancelled,4.7
+M0894,54.0,Analyst,IT,Monthly,29,58.87,11,11,0.55,0,Dedicated Desk,"Marketing, Startups",Active,4.2
+M0895,45.0,Designer,Marketing,Premium,15,364.18,7,7,4.07,2,Hot Desk,"Ai, Startups",Active,4.6
+M0896,40.0,Consultant,Marketing,Monthly,13,144.41,12,10,1.16,3,Dedicated Desk,"Startups, Technology",Expired,
+M0897,36.0,Writer,Consulting,Weekly,26,600.67,8,7,6.1,1,Hot Desk,"Design, Marketing",Active,3.3
+M0898,20.0,Writer,Healthcare,Monthly,19,130.4,4,4,2.44,2,Dedicated Desk,"Art, Business, Technology",Active,2.8
+M0899,20.0,Freelancer,E-commerce,Daily,24,818.84,7,5,10.0,3,Hot Desk,Design,Active,3.5
+M0900,40.0,Designer,Healthcare,Weekly,16,160.02,10,8,2.05,2,Dedicated Desk,Finance,Active,4.2
+M0901,18.0,Consultant,Design,Daily,3,186.47,9,8,1.12,1,Cabin,Art,Active,3.3
+M0902,19.0,Founder,Media,Premium,1,175.21,6,6,2.7,1,Hot Desk,"Business, Photography, Startups",Active,4.8
+M0903,26.0,Founder,Media,Monthly,2,255.59,16,16,1.54,1,Cabin,Startups,Expired,3.4
+M0904,50.0,Writer,E-commerce,Monthly,21,93.2,13,15,0.5,2,Dedicated Desk,"Ai, Business",Active,2.9
+M0905,34.0,Writer,Finance,Monthly,18,,14,16,4.8,1,Hot Desk,"Finance, Technology",Active,
+M0906,,Founder,Media,Monthly,27,415.39,10,8,3.24,2,Hot Desk,"Ai, Finance, Marketing",Active,4.6
+M0907,33.0,Writer,Education,Premium,32,149.39,10,12,1.31,1,Hot Desk,Finance,Active,5.0
+M0908,,Analyst,E-commerce,Premium,7,246.5,15,18,0.94,4,Cabin,Writing,Cancelled,3.0
+M0909,31.0,Developer,E-commerce,Monthly,34,55.95,6,5,1.04,1,Hot Desk,"Ai, Startups, Technology",Active,5.0
+M0910,21.0,Entrepreneur,Media,Premium,33,202.1,6,6,2.6,1,Meeting Room,"Art, Marketing, Technology",Expired,4.2
+M0911,46.0,Developer,Manufacturing,Monthly,22,751.48,8,7,9.0,0,Dedicated Desk,"Business, Design, Writing",Active,3.7
+M0912,,Student,Healthcare,Monthly,19,206.37,9,11,2.18,0,Dedicated Desk,,Cancelled,4.6
+M0913,31.0,Marketer,IT,Premium,7,,4,3,0.52,2,Meeting Room,"Business, Design, Technology",Active,5.0
+M0914,54.0,Designer,Media,Monthly,7,109.5,4,3,1.15,0,Hot Desk,"Ai, Art",Cancelled,2.9
+M0915,39.0,Marketer,E-commerce,Monthly,1,280.92,6,7,2.84,1,Cabin,,Active,3.8
+M0916,34.0,Marketer,Finance,Weekly,23,166.05,9,9,1.34,1,Hot Desk,Business,Expired,3.7
+M0917,38.0,Writer,Finance,Monthly,16,41.87,14,12,0.78,1,Dedicated Desk,Design,Active,4.5
+M0918,47.0,Analyst,Education,Monthly,7,160.84,7,7,2.23,3,Hot Desk,Startups,Active,5.0
+M0919,27.0,Founder,Consulting,Monthly,5,138.5,9,10,1.14,1,Cabin,Technology,Active,4.2
+M0920,41.0,Entrepreneur,Healthcare,Monthly,3,439.98,10,9,2.97,2,Hot Desk,"Ai, Art, Business",Expired,3.9
+M0921,50.0,Entrepreneur,Manufacturing,Weekly,23,449.13,10,10,3.03,3,Dedicated Desk,Ai,Active,4.4
+M0922,39.0,Freelancer,Consulting,Premium,24,,8,8,3.73,2,Meeting Room,Design,Active,3.9
+M0923,34.0,Developer,Healthcare,Weekly,23,131.01,3,3,4.2,0,Hot Desk,"Ai, Finance",Active,2.6
+M0924,23.0,Consultant,Media,Premium,4,89.16,8,10,1.28,1,Meeting Room,Ai,Active,4.5
+M0925,27.0,Marketer,Design,Weekly,2,424.85,6,6,4.74,2,Dedicated Desk,"Business, Technology",Active,4.8
+M0926,53.0,Developer,IT,Monthly,4,88.72,8,8,1.88,1,Cabin,"Art, Design, Technology",Active,4.9
+M0927,38.0,Writer,Design,Monthly,27,162.26,13,15,0.5,0,Dedicated Desk,Photography,Active,3.3
+M0928,29.0,Entrepreneur,Healthcare,Premium,26,431.14,9,7,4.37,2,Cabin,"Art, Finance",Cancelled,4.5
+M0929,33.0,Developer,Finance,Daily,11,,5,4,6.41,3,Meeting Room,"Finance, Technology",Active,5.0
+M0930,39.0,Writer,Education,Premium,2,143.87,8,10,2.13,1,Hot Desk,Design,Active,5.0
+M0931,37.0,Developer,IT,Monthly,12,634.24,11,12,4.92,1,Cabin,"Business, Technology",Active,4.4
+M0932,43.0,Writer,E-commerce,Monthly,29,67.92,1,0,2.26,1,Meeting Room,"Art, Business, Writing",Active,4.8
+M0933,27.0,Developer,Consulting,Monthly,6,107.63,11,8,1.56,0,Cabin,"Marketing, Technology",Active,3.4
+M0934,42.0,Marketer,Consulting,Daily,28,186.05,7,6,2.29,1,Meeting Room,"Ai, Business, Finance",Expired,3.3
+M0935,34.0,Founder,Design,Monthly,17,79.12,7,5,2.48,1,Cabin,Marketing,Expired,4.8
+M0936,52.0,Designer,Healthcare,Weekly,5,452.16,11,10,2.85,0,Hot Desk,Design,Active,2.7
+M0937,23.0,Freelancer,Manufacturing,Weekly,33,85.28,10,10,1.96,2,Cabin,"Marketing, Photography",Active,4.2
+M0938,23.0,Freelancer,Healthcare,Monthly,19,301.09,7,6,4.24,1,Dedicated Desk,"Ai, Business",Active,5.0
+M0939,35.0,Analyst,Education,Monthly,24,243.83,6,6,3.59,2,Hot Desk,"Finance, Startups, Technology",Active,4.6
+M0940,36.0,Developer,Design,Daily,4,156.78,10,12,1.04,3,Hot Desk,"Marketing, Photography",Active,4.6
+M0941,43.0,Freelancer,E-commerce,Daily,14,270.2,13,16,1.66,0,Hot Desk,"Art, Finance, Marketing",Active,4.1
+M0942,32.0,Analyst,Marketing,Weekly,23,791.21,13,15,4.08,3,Cabin,"Design, Technology",Active,3.8
+M0943,,Freelancer,Consulting,Weekly,23,251.63,10,10,2.22,2,Cabin,"Design, Marketing",Active,5.0
+M0944,35.0,Developer,Consulting,Monthly,3,166.15,6,6,1.35,1,Cabin,"Design, Marketing",Active,5.0
+M0945,22.0,Founder,IT,Weekly,22,163.25,11,11,2.16,0,Hot Desk,"Business, Marketing",Cancelled,4.7
+M0946,22.0,Developer,E-commerce,Premium,34,87.86,3,2,0.64,3,Hot Desk,Startups,Cancelled,4.1
+M0947,54.0,Consultant,Design,Weekly,28,464.0,7,8,5.83,1,Hot Desk,Startups,Active,3.7
+M0948,22.0,Marketer,Healthcare,Daily,8,366.61,12,13,2.54,4,Dedicated Desk,Startups,Cancelled,4.9
+M0949,53.0,Consultant,Education,Premium,32,,5,5,1.54,4,Cabin,"Art, Finance",Expired,3.9
+M0950,28.0,Consultant,Design,Weekly,24,,10,9,0.61,2,Meeting Room,"Finance, Startups, Writing",Active,4.2
+M0951,21.0,Student,Design,Monthly,2,880.57,15,13,7.81,0,Hot Desk,"Art, Business, Writing",Active,4.5
+M0952,29.0,Consultant,IT,Premium,5,0.0,5,6,0.56,6,Cabin,Art,Active,4.2
+M0953,40.0,Analyst,E-commerce,Premium,33,302.92,7,6,3.33,0,Dedicated Desk,Technology,Expired,5.0
+M0954,,Marketer,Finance,Monthly,8,274.45,11,9,1.97,0,Meeting Room,"Business, Design",Expired,3.2
+M0955,47.0,Designer,Design,Daily,4,284.27,12,13,2.16,6,Cabin,Photography,Active,4.1
+M0956,40.0,Analyst,Finance,Monthly,16,163.54,9,10,2.36,3,Dedicated Desk,"Ai, Startups",Active,5.0
+M0957,32.0,Student,Finance,Premium,19,92.27,9,7,1.6,2,Cabin,Photography,Expired,4.7
+M0958,41.0,Marketer,Design,Premium,21,25.22,5,4,2.49,2,Hot Desk,"Ai, Startups",Active,4.0
+M0959,53.0,Consultant,Manufacturing,Daily,24,276.38,7,8,2.78,2,Cabin,"Marketing, Writing",Active,4.7
+M0960,33.0,Marketer,Manufacturing,Monthly,35,609.09,14,17,3.9,2,Cabin,"Design, Marketing",Active,4.1
+M0961,23.0,Analyst,Design,Weekly,27,420.55,9,9,3.6,1,Meeting Room,"Ai, Business, Photography",Expired,5.0
+M0962,33.0,Marketer,Healthcare,Daily,1,0.0,4,4,1.06,4,Hot Desk,"Art, Business",Active,4.7
+M0963,49.0,Analyst,Manufacturing,Monthly,4,152.75,7,6,1.25,1,Cabin,Writing,Active,3.5
+M0964,26.0,Student,Education,Weekly,1,,7,8,4.75,3,Hot Desk,"Business, Design, Technology",Active,4.3
+M0965,53.0,Freelancer,Manufacturing,Weekly,14,144.85,9,9,1.77,2,Cabin,"Ai, Design, Writing",Active,4.4
+M0966,39.0,Consultant,Finance,Daily,13,384.9,15,18,3.19,1,Meeting Room,"Photography, Startups",Active,4.4
+M0967,40.0,Designer,Education,Monthly,33,331.68,8,9,5.45,1,Hot Desk,Writing,Active,4.3
+M0968,29.0,Designer,Design,Weekly,13,154.36,6,5,2.6,2,Dedicated Desk,Ai,Active,4.5
+M0969,52.0,Freelancer,IT,Monthly,2,17.23,8,6,1.02,3,Dedicated Desk,"Design, Writing",Expired,4.4
+M0970,19.0,Writer,Consulting,Daily,31,56.33,6,7,1.04,1,Cabin,"Business, Startups",Expired,
+M0971,29.0,Writer,Consulting,Premium,10,343.09,14,11,1.96,1,Hot Desk,"Design, Marketing, Startups",Active,
+M0972,,Student,Design,Daily,32,125.85,6,6,1.96,2,Meeting Room,"Marketing, Writing",Expired,3.9
+M0973,,Consultant,Consulting,Monthly,28,91.85,4,4,0.88,2,Meeting Room,Photography,Active,4.2
+M0974,35.0,Analyst,E-commerce,Weekly,31,111.5,4,3,1.19,1,Dedicated Desk,Finance,Active,3.9
+M0975,23.0,Student,Consulting,Daily,29,421.62,9,10,3.64,3,Dedicated Desk,"Ai, Art, Startups",Active,4.9
+M0976,26.0,Marketer,Consulting,Weekly,6,541.72,11,11,4.81,2,Dedicated Desk,"Art, Business",Active,3.4
+M0977,21.0,Marketer,Healthcare,Daily,22,106.3,4,4,1.81,1,Hot Desk,Photography,Active,2.9
+M0978,39.0,Founder,Finance,Daily,15,33.92,4,3,0.5,1,Cabin,Writing,Active,5.0
+M0979,30.0,Designer,Manufacturing,Monthly,23,263.85,10,8,3.43,1,Hot Desk,"Ai, Business, Startups",Expired,3.5
+M0980,38.0,Marketer,Media,Monthly,27,16.16,6,5,0.5,0,Hot Desk,"Design, Startups",Active,4.9
+M0981,39.0,Freelancer,Manufacturing,Daily,18,0.0,2,1,0.68,2,Hot Desk,"Finance, Photography",Active,4.5
+M0982,43.0,Student,Manufacturing,Monthly,11,363.43,12,13,2.12,3,Cabin,"Design, Writing",Cancelled,3.6
+M0983,38.0,Founder,Finance,Monthly,33,782.89,10,9,5.64,0,Dedicated Desk,Photography,Active,4.0
+M0984,41.0,Founder,Marketing,Weekly,24,337.04,6,5,4.03,5,Dedicated Desk,"Art, Startups, Writing",Active,3.9
+M0985,39.0,Freelancer,Finance,Monthly,31,324.86,8,10,3.74,2,Hot Desk,"Art, Startups, Technology",Active,4.3
+M0986,42.0,Writer,IT,Daily,9,188.52,6,5,2.14,1,Hot Desk,,Active,3.6
+M0987,40.0,Freelancer,Manufacturing,Weekly,30,52.7,9,8,0.81,1,Dedicated Desk,Ai,Expired,4.0
+M0988,29.0,Freelancer,Manufacturing,Monthly,12,2410.06,8,9,5.08,2,Dedicated Desk,Writing,Active,4.1
+M0989,27.0,Analyst,Manufacturing,Premium,17,0.0,5,5,0.84,0,Hot Desk,"Art, Technology, Writing",Cancelled,4.9
+M0990,47.0,Marketer,Consulting,Premium,31,256.75,6,5,3.13,1,Dedicated Desk,Startups,Active,3.8
+M0991,30.0,Marketer,Media,Premium,13,,10,12,2.73,2,Hot Desk,"Business, Technology",Active,3.4
+M0992,38.0,Writer,Healthcare,Monthly,9,5.12,6,6,0.74,2,Meeting Room,"Ai, Photography, Startups",Active,3.7
+M0993,25.0,Developer,Manufacturing,Daily,33,162.99,14,11,0.5,1,Dedicated Desk,"Ai, Technology",Active,4.4
+M0994,33.0,Founder,Healthcare,Weekly,34,298.92,11,8,3.74,0,Hot Desk,"Design, Photography",Active,2.9
+M0995,37.0,Freelancer,Media,Weekly,11,264.67,8,10,2.45,1,Hot Desk,"Ai, Business, Technology",Active,4.9
+M0996,41.0,Writer,Education,Daily,11,442.31,7,6,5.06,2,Hot Desk,"Marketing, Startups, Technology",Active,4.1
+M0997,37.0,Entrepreneur,E-commerce,Daily,8,,9,10,3.03,2,Hot Desk,"Design, Photography",Expired,4.4
+M0998,31.0,Entrepreneur,Consulting,Monthly,1,530.59,13,10,2.76,0,Cabin,"Business, Finance",Expired,
+M0999,53.0,Marketer,Media,Weekly,20,72.77,4,3,0.5,2,Cabin,"Art, Startups, Technology",Active,3.6
+M1000,36.0,Writer,Marketing,Weekly,9,339.01,8,9,2.7,1,Hot Desk,"Business, Photography, Technology",Active,3.3
+M1001,47.0,Freelancer,Finance,Monthly,30,287.08,16,20,2.25,0,Meeting Room,"Business, Finance",Active,3.6
+M1002,45.0,Writer,IT,Monthly,6,,6,4,3.06,2,Hot Desk,"Finance, Writing",Active,3.0
+M1003,38.0,Analyst,Media,Premium,23,192.41,9,7,2.26,0,Cabin,"Art, Business, Photography",Active,4.3
+M1004,50.0,Analyst,Media,Weekly,18,241.09,9,10,2.21,2,Hot Desk,"Business, Writing",Cancelled,4.0
+M1005,22.0,Freelancer,E-commerce,Monthly,22,400.86,12,12,2.1,1,Hot Desk,"Ai, Startups",Active,3.0
+M1006,52.0,Entrepreneur,Manufacturing,Weekly,4,191.0,10,10,1.41,1,Cabin,,Active,3.7
+M1007,49.0,Consultant,Marketing,Monthly,17,243.35,7,6,3.7,0,Hot Desk,Startups,Active,4.6
+M1008,,Marketer,Consulting,Weekly,22,1263.27,8,10,10.0,0,Hot Desk,"Ai, Art, Marketing",Active,5.0
+M1009,45.0,Writer,E-commerce,Weekly,12,83.75,8,7,0.78,4,Cabin,Ai,Expired,3.2
+M1010,37.0,Founder,Education,Monthly,31,144.46,7,6,1.09,1,Dedicated Desk,"Design, Finance, Marketing",Active,5.0
+M1011,27.0,Entrepreneur,Consulting,Weekly,19,386.21,8,7,3.69,2,Meeting Room,"Finance, Marketing",Active,3.4
+M1012,47.0,Consultant,IT,Weekly,13,169.49,7,6,1.91,4,Dedicated Desk,"Art, Photography, Startups",Active,2.9
+M1013,27.0,Student,Healthcare,Premium,2,,8,8,1.62,6,Hot Desk,,Expired,5.0
+M1014,29.0,Freelancer,Manufacturing,Daily,6,102.39,8,7,0.5,3,Dedicated Desk,Ai,Active,3.4
+M1015,37.0,Marketer,Media,Monthly,17,0.0,6,6,1.15,3,Cabin,"Art, Finance",Active,5.0
+M1016,48.0,Marketer,Manufacturing,Monthly,15,111.55,7,6,0.98,2,Hot Desk,"Ai, Startups",Active,3.6
+M1017,32.0,Consultant,IT,Weekly,31,69.66,9,7,0.5,2,Hot Desk,"Art, Marketing, Photography",Active,3.9
+M1018,36.0,Designer,Healthcare,Monthly,28,599.74,9,11,4.62,1,Dedicated Desk,"Ai, Art, Startups",Cancelled,3.2
+M1019,,Consultant,E-commerce,Daily,6,253.23,9,9,2.61,1,Cabin,,Active,5.0
+M1020,22.0,Freelancer,Media,Monthly,21,859.31,10,9,10.0,3,Hot Desk,Finance,Active,4.9
+M1021,20.0,Entrepreneur,Consulting,Weekly,16,1631.92,11,8,2.82,2,Cabin,"Business, Finance, Marketing",Cancelled,3.6
+M1022,20.0,Developer,Marketing,Weekly,4,52.34,5,5,0.85,1,Hot Desk,Marketing,Cancelled,4.0
+M1023,50.0,Entrepreneur,Media,Weekly,24,178.34,6,7,3.02,2,Dedicated Desk,Marketing,Active,4.6
+M1024,49.0,Developer,Marketing,Premium,19,185.22,3,3,3.49,3,Cabin,"Business, Design, Marketing",Active,3.8
+M1025,,Entrepreneur,Consulting,Monthly,4,185.61,7,8,1.51,1,Hot Desk,"Business, Finance, Writing",Cancelled,5.0
+M1026,20.0,Writer,Finance,Premium,17,364.13,10,8,3.41,2,Hot Desk,Ai,Active,4.0
+M1027,20.0,Developer,Education,Monthly,26,340.15,8,10,3.35,0,Dedicated Desk,,Active,3.7
+M1028,28.0,Freelancer,IT,Monthly,12,,5,4,1.21,1,Hot Desk,"Art, Startups",Active,3.0
+M1029,38.0,Designer,E-commerce,Monthly,13,540.41,10,9,3.87,0,Meeting Room,"Ai, Finance, Writing",Expired,3.2
+M1030,30.0,Founder,Education,Premium,4,212.1,6,6,2.92,1,Meeting Room,Startups,Active,4.5
+M1031,36.0,Freelancer,Design,Monthly,8,255.37,6,4,2.43,2,Dedicated Desk,"Design, Technology, Writing",Active,4.3
+M1032,24.0,Designer,Consulting,Monthly,35,176.63,5,5,2.61,1,Cabin,"Design, Marketing, Writing",Expired,4.7
+M1033,45.0,Consultant,Design,Monthly,22,81.07,5,4,0.84,1,Meeting Room,Startups,Expired,
+M1034,29.0,Developer,Finance,Monthly,7,719.29,9,10,5.97,3,Cabin,"Ai, Finance, Technology",Active,3.0
+M1035,20.0,Student,IT,Daily,17,181.74,6,7,1.89,0,Cabin,Photography,Active,3.8
+M1036,45.0,Analyst,Education,Monthly,7,294.32,13,14,1.74,3,Hot Desk,"Art, Finance, Startups",Active,5.0
+M1037,51.0,Founder,Manufacturing,Weekly,16,177.11,6,6,3.1,1,Cabin,Finance,Active,3.4
+M1038,18.0,Developer,Healthcare,Premium,6,763.85,8,7,9.94,2,Hot Desk,"Art, Marketing",Active,4.1
+M1039,34.0,Designer,Manufacturing,Monthly,22,,7,8,3.98,2,Hot Desk,Photography,Active,2.4
+M1040,48.0,Developer,Education,Premium,20,236.49,10,10,1.91,0,Dedicated Desk,"Business, Finance",Expired,3.7
+M1041,44.0,Entrepreneur,Design,Monthly,23,196.36,8,8,3.07,2,Hot Desk,"Finance, Photography",Active,3.8
+M1042,49.0,Designer,Finance,Monthly,16,73.97,4,3,3.06,1,Hot Desk,"Design, Finance, Marketing",Active,4.3
+M1043,33.0,Entrepreneur,Design,Daily,11,1055.68,5,4,2.41,1,Dedicated Desk,"Ai, Design",Active,3.9
+M1044,31.0,Consultant,Healthcare,Premium,9,110.89,10,9,0.88,1,Hot Desk,"Art, Business, Technology",Active,3.0
+M1045,44.0,Developer,Consulting,Monthly,8,720.45,12,13,4.07,0,Meeting Room,Design,Active,3.6
+M1046,23.0,Founder,Design,Weekly,16,249.81,9,11,1.65,1,Meeting Room,"Business, Design, Technology",Active,4.0
+M1047,26.0,Freelancer,E-commerce,Weekly,16,0.0,7,9,1.3,0,Cabin,"Business, Startups, Writing",Expired,3.4
+M1048,40.0,Freelancer,Media,Weekly,24,271.53,8,8,1.79,1,Hot Desk,"Design, Writing",Active,3.5
+M1049,42.0,Developer,Education,Monthly,2,235.53,5,5,4.84,0,Dedicated Desk,Writing,Active,4.8
+M1050,22.0,Freelancer,Manufacturing,Monthly,10,73.0,5,5,1.62,3,Hot Desk,,Expired,3.7
+M1051,36.0,Founder,Marketing,Premium,30,304.17,9,8,2.23,3,Dedicated Desk,Art,Active,4.4
+M1052,31.0,Developer,Finance,Monthly,33,887.9,10,10,8.34,1,Hot Desk,"Art, Finance, Startups",Expired,4.0
+M1053,36.0,Freelancer,Manufacturing,Monthly,33,171.8,7,7,1.71,2,Dedicated Desk,"Ai, Writing",Active,3.2
+M1054,53.0,Entrepreneur,Manufacturing,Monthly,11,181.5,6,5,2.17,4,Hot Desk,"Ai, Photography, Writing",Active,3.9
+M1055,20.0,Freelancer,IT,Premium,5,401.68,10,9,2.38,1,Meeting Room,"Business, Technology",Active,4.3
+M1056,54.0,Marketer,Manufacturing,Premium,7,180.39,7,6,1.69,0,Hot Desk,Art,Cancelled,5.0
+M1057,34.0,Founder,Manufacturing,Weekly,5,1899.88,13,14,2.15,2,Dedicated Desk,Startups,Active,3.6
+M1058,46.0,Developer,Consulting,Premium,34,250.1,9,8,2.6,1,Hot Desk,"Photography, Startups, Writing",Active,4.0
+M1059,33.0,Entrepreneur,Education,Monthly,31,0.0,2,1,1.63,3,Dedicated Desk,"Design, Finance, Photography",Active,4.7
+M1060,29.0,Designer,Media,Premium,29,54.49,9,7,0.5,2,Meeting Room,"Art, Design, Photography",Active,5.0
+M1061,46.0,Designer,Healthcare,Premium,26,52.81,6,7,0.65,3,Hot Desk,"Ai, Technology, Writing",Active,3.6
+M1062,43.0,Entrepreneur,Media,Monthly,13,70.55,3,3,2.32,3,Hot Desk,Business,Active,4.0
+M1063,23.0,Entrepreneur,Media,Weekly,17,276.87,4,5,6.55,1,Hot Desk,"Art, Startups, Technology",Active,4.9
+M1064,44.0,Developer,Media,Monthly,30,148.53,6,7,1.89,2,Dedicated Desk,"Business, Marketing",Expired,4.5
+M1065,45.0,Freelancer,Healthcare,Daily,29,,7,6,2.88,5,Dedicated Desk,Technology,Active,4.8
+M1066,32.0,Consultant,Media,Monthly,19,332.28,6,5,5.08,0,Cabin,"Finance, Marketing, Photography",Active,4.9
+M1067,52.0,Founder,Healthcare,Weekly,30,244.18,7,7,3.38,3,Cabin,"Ai, Design, Finance",Active,4.5
+M1068,41.0,Freelancer,IT,Monthly,13,330.68,11,11,2.37,0,Hot Desk,,Active,4.2
+M1069,30.0,Developer,IT,Premium,15,161.62,4,4,2.17,0,Meeting Room,Art,Active,3.6
+M1070,18.0,Student,Manufacturing,Weekly,30,170.71,10,9,1.37,1,Cabin,Startups,Active,3.9
+M1071,42.0,Marketer,Manufacturing,Monthly,14,800.97,14,17,3.99,2,Dedicated Desk,Marketing,Active,4.0
+M1072,25.0,Marketer,Healthcare,Monthly,27,416.81,7,6,4.88,0,Hot Desk,"Photography, Startups",Active,4.9
+M1073,45.0,Designer,Finance,Monthly,16,51.03,7,7,0.5,1,Cabin,Ai,Active,4.2
+M1074,37.0,Freelancer,E-commerce,Weekly,11,376.88,8,9,4.01,2,Dedicated Desk,Finance,Active,4.2
+M1075,35.0,Consultant,Finance,Daily,8,268.15,7,7,3.53,2,Hot Desk,"Art, Technology",Active,3.4
+M1076,,Freelancer,Design,Monthly,22,50.71,6,7,1.79,1,Hot Desk,"Art, Design",Active,
+M1077,44.0,Developer,Design,Monthly,17,109.68,11,12,1.38,1,Dedicated Desk,"Ai, Business, Finance",Active,3.6
+M1078,24.0,Founder,IT,Monthly,13,,14,16,3.21,3,Dedicated Desk,"Startups, Writing",Active,3.9
+M1079,33.0,Designer,Consulting,Weekly,27,0.0,8,9,0.65,0,Hot Desk,"Business, Writing",Active,5.0
+M1080,48.0,Marketer,Healthcare,Monthly,1,201.78,9,8,1.83,2,Meeting Room,"Art, Design, Startups",Active,4.7
+M1081,52.0,Marketer,Design,Monthly,4,184.55,7,6,2.88,1,Hot Desk,,Active,3.5
+M1082,,Founder,Healthcare,Weekly,34,309.62,4,4,5.55,4,Hot Desk,Art,Active,3.3
+M1083,53.0,Designer,IT,Monthly,24,324.49,4,4,7.03,0,Hot Desk,Startups,Cancelled,4.0
+M1084,38.0,Designer,Marketing,Weekly,20,10.29,6,6,0.96,0,Dedicated Desk,Art,Expired,3.7
+M1085,25.0,Entrepreneur,Healthcare,Monthly,1,266.97,6,6,3.05,0,Hot Desk,"Ai, Design, Marketing",Cancelled,3.1
+M1086,49.0,Entrepreneur,Design,Premium,21,252.34,10,9,2.38,1,Cabin,"Marketing, Writing",Active,3.6
+M1087,47.0,Developer,Consulting,Monthly,16,459.53,9,9,3.66,1,Dedicated Desk,"Ai, Design",Cancelled,2.2
+M1088,54.0,Developer,Education,Monthly,21,218.31,9,11,2.11,0,Hot Desk,"Finance, Technology",Active,4.7
+M1089,42.0,Designer,Finance,Daily,2,432.36,11,10,3.81,2,Hot Desk,Photography,Active,4.7
+M1090,23.0,Marketer,Healthcare,Weekly,20,230.9,8,7,2.83,5,Dedicated Desk,Technology,Expired,5.0
+M1091,36.0,Entrepreneur,Consulting,Daily,21,,7,6,1.51,1,Dedicated Desk,"Art, Business, Startups",Active,4.3
+M1092,34.0,Entrepreneur,Design,Monthly,11,635.69,14,14,3.83,0,Hot Desk,"Ai, Art",Active,3.8
+M1093,49.0,Freelancer,IT,Premium,2,223.16,7,6,2.15,2,Dedicated Desk,"Art, Business, Photography",Active,4.8
+M1094,32.0,Designer,Manufacturing,Weekly,35,286.72,10,11,2.51,0,Dedicated Desk,"Finance, Technology",Cancelled,3.6
+M1095,30.0,Analyst,Marketing,Weekly,25,165.08,8,6,1.13,3,Meeting Room,,Active,3.2
+M1096,20.0,Freelancer,Finance,Weekly,22,207.64,7,6,1.94,0,Cabin,"Ai, Art, Finance",Active,4.0
+M1097,48.0,Developer,Media,Monthly,27,477.93,6,4,5.48,0,Hot Desk,Photography,Active,4.4
+M1098,45.0,Entrepreneur,Design,Monthly,24,251.66,9,7,1.55,3,Dedicated Desk,,Active,3.5
+M1099,19.0,Developer,Manufacturing,Monthly,5,451.44,4,4,7.05,0,Hot Desk,Writing,Expired,3.4
+M1100,34.0,Designer,Education,Premium,16,308.35,10,12,2.58,1,Dedicated Desk,"Finance, Photography",Active,3.8
+M1101,35.0,Entrepreneur,Healthcare,Weekly,32,195.08,3,3,2.94,3,Hot Desk,Startups,Active,4.4
+M1102,35.0,Developer,Healthcare,Monthly,11,60.73,9,11,1.32,1,Meeting Room,"Finance, Startups",Expired,4.0
+M1103,52.0,Student,Education,Monthly,35,,5,4,4.0,1,Dedicated Desk,"Ai, Finance, Writing",Active,5.0
+M1104,23.0,Marketer,Marketing,Weekly,3,179.16,10,12,0.6,1,Cabin,"Business, Marketing",Expired,4.0
+M1105,29.0,Freelancer,Finance,Premium,12,211.19,8,8,1.98,0,Dedicated Desk,"Ai, Business, Technology",Expired,4.6
+M1106,24.0,Entrepreneur,Media,Daily,13,56.81,8,9,1.33,4,Hot Desk,"Finance, Photography, Startups",Expired,3.1
+M1107,27.0,Founder,E-commerce,Monthly,22,0.0,6,6,0.72,1,Hot Desk,"Design, Technology",Cancelled,4.5
+M1108,51.0,Entrepreneur,Manufacturing,Monthly,7,263.99,6,5,3.66,2,Hot Desk,"Business, Photography, Startups",Expired,3.8
+M1109,52.0,Analyst,Design,Premium,9,166.45,8,7,2.05,1,Cabin,Marketing,Active,4.1
+M1110,19.0,Designer,Education,Monthly,24,151.65,9,7,2.5,0,Meeting Room,"Design, Startups",Active,5.0
+M1111,41.0,Consultant,Healthcare,Weekly,10,135.47,3,3,1.38,3,Hot Desk,"Art, Design",Cancelled,3.8
+M1112,26.0,Freelancer,Media,Premium,31,989.76,16,16,4.21,1,Dedicated Desk,"Business, Startups",Active,3.2
+M1113,25.0,Student,Manufacturing,Monthly,31,198.71,7,9,2.82,1,Hot Desk,"Design, Marketing, Startups",Active,3.3
+M1114,28.0,Analyst,IT,Monthly,11,901.75,16,13,6.16,2,Dedicated Desk,Design,Expired,4.2
+M1115,25.0,Entrepreneur,Education,Monthly,20,145.15,8,8,1.45,0,Meeting Room,"Marketing, Technology",Active,4.2
+M1116,36.0,Marketer,Education,Weekly,12,13.28,3,3,1.44,0,Hot Desk,Design,Active,4.2
+M1117,54.0,Writer,Education,Monthly,13,54.77,5,4,3.41,1,Hot Desk,Startups,Active,3.2
+M1118,39.0,Writer,Marketing,Premium,24,408.75,8,7,6.58,2,Dedicated Desk,Photography,Expired,5.0
+M1119,44.0,Student,Consulting,Weekly,11,114.32,5,5,1.62,0,Hot Desk,Ai,Expired,5.0
+M1120,36.0,Founder,IT,Monthly,6,100.4,9,9,0.5,0,Hot Desk,Finance,Cancelled,4.2
+M1121,18.0,Writer,Consulting,Premium,10,107.48,10,9,0.83,6,Hot Desk,"Design, Photography, Writing",Expired,
+M1122,21.0,Analyst,Media,Monthly,33,431.96,8,6,5.48,5,Dedicated Desk,"Art, Technology, Writing",Active,5.0
+M1123,27.0,Marketer,Media,Premium,10,189.09,8,7,1.92,2,Meeting Room,"Ai, Design, Finance",Active,
+M1124,27.0,Writer,Media,Monthly,13,6212.26,9,10,7.51,1,Meeting Room,Business,Active,4.2
+M1125,49.0,Marketer,Finance,Premium,23,80.97,6,7,0.96,2,Dedicated Desk,Design,Active,4.9
+M1126,49.0,Founder,E-commerce,Weekly,4,482.59,10,8,3.43,1,Cabin,"Business, Design, Technology",Expired,3.8
+M1127,49.0,Founder,Education,Monthly,10,144.35,4,4,3.48,4,Dedicated Desk,,Active,3.4
+M1128,41.0,Analyst,Healthcare,Monthly,7,41.86,7,8,0.65,2,Dedicated Desk,"Ai, Startups, Writing",Active,4.2
+M1129,38.0,Consultant,Media,Monthly,33,0.0,10,8,0.66,0,Hot Desk,"Business, Design, Startups",Expired,3.0
+M1130,42.0,Freelancer,Media,Premium,33,,6,5,1.97,1,Hot Desk,Marketing,Expired,3.3
+M1131,33.0,Entrepreneur,Design,Monthly,27,433.27,9,7,3.65,2,Dedicated Desk,Photography,Active,4.5
+M1132,42.0,Marketer,Design,Monthly,9,203.69,7,6,3.12,0,Meeting Room,Startups,Active,4.3
+M1133,47.0,Freelancer,Marketing,Monthly,22,44.25,3,3,2.11,0,Dedicated Desk,Writing,Active,3.1
+M1134,46.0,Student,IT,Monthly,24,189.3,14,16,2.05,0,Meeting Room,Technology,Active,3.8
+M1135,40.0,Freelancer,E-commerce,Monthly,31,45.6,8,8,0.5,2,Hot Desk,Startups,Expired,3.2
+M1136,20.0,Student,IT,Daily,6,120.86,6,5,1.17,4,Hot Desk,Ai,Active,3.8
+M1137,44.0,Consultant,Marketing,Monthly,26,5.07,7,8,0.53,1,Meeting Room,Finance,Active,3.7
+M1138,31.0,Marketer,Media,Premium,7,234.79,4,3,3.08,1,Hot Desk,"Design, Finance",Active,4.8
+M1139,45.0,Marketer,IT,Monthly,20,54.81,9,7,0.83,2,Dedicated Desk,Technology,Active,4.0
+M1140,37.0,Marketer,Manufacturing,Monthly,31,535.24,8,6,5.42,1,Hot Desk,"Photography, Startups",Expired,3.9
+M1141,50.0,Marketer,Design,Monthly,3,427.52,11,13,2.5,3,Meeting Room,"Technology, Writing",Active,3.8
+M1142,30.0,Marketer,IT,Monthly,6,124.55,7,8,1.13,0,Hot Desk,"Ai, Finance, Startups",Active,2.9
+M1143,52.0,Marketer,Media,Daily,29,745.11,11,12,4.84,3,Meeting Room,"Business, Writing",Active,4.0
+M1144,49.0,Consultant,Healthcare,Monthly,1,157.61,13,15,0.76,3,Hot Desk,Ai,Active,4.4
+M1145,30.0,Freelancer,Media,Monthly,24,3.03,6,5,0.77,3,Hot Desk,"Startups, Writing",Active,
+M1146,35.0,Consultant,E-commerce,Weekly,18,110.58,9,8,1.1,1,Cabin,"Design, Finance, Marketing",Active,4.6
+M1147,37.0,Writer,Marketing,Daily,13,389.06,5,6,4.86,1,Hot Desk,"Ai, Marketing",Expired,4.6
+M1148,46.0,Founder,Consulting,Monthly,31,732.43,7,8,7.55,0,Hot Desk,"Art, Writing",Active,5.0
+M1149,43.0,Analyst,Design,Monthly,30,,10,10,0.53,2,Dedicated Desk,"Art, Marketing, Technology",Active,3.3
+M1150,49.0,Developer,Healthcare,Monthly,12,530.64,5,4,10.0,0,Hot Desk,Ai,Active,4.3
+M1151,31.0,Freelancer,Finance,Weekly,1,368.45,8,10,3.73,0,Hot Desk,Technology,Active,4.3
+M1152,36.0,Designer,Media,Monthly,5,66.28,7,6,1.67,0,Hot Desk,"Art, Finance, Marketing",Active,3.9
+M1153,33.0,Developer,Education,Monthly,4,456.61,10,9,3.5,3,Dedicated Desk,"Business, Startups",Active,3.7
+M1154,,Freelancer,Media,Monthly,35,666.49,11,9,4.93,5,Hot Desk,,Active,4.4
+M1155,29.0,Student,Consulting,Monthly,21,217.23,14,11,1.15,2,Cabin,"Art, Marketing, Writing",Cancelled,4.4
+M1156,39.0,Founder,Consulting,Daily,24,129.99,3,3,4.95,2,Cabin,"Art, Finance, Marketing",Active,3.4
+M1157,22.0,Freelancer,Manufacturing,Premium,9,252.31,11,12,2.37,0,Hot Desk,"Finance, Technology, Writing",Expired,2.8
+M1158,49.0,Analyst,Finance,Daily,30,0.0,6,5,0.52,2,Dedicated Desk,"Business, Finance",Expired,3.8
+M1159,32.0,Writer,Finance,Monthly,26,346.13,10,8,3.7,2,Dedicated Desk,"Business, Technology",Active,3.6
+M1160,30.0,Founder,Manufacturing,Weekly,27,352.43,6,6,6.35,1,Dedicated Desk,Business,Active,
+M1161,,Developer,Design,Monthly,17,524.56,12,12,3.23,2,Dedicated Desk,"Business, Finance",Active,3.5
+M1162,36.0,Founder,IT,Weekly,25,95.55,11,10,0.93,1,Dedicated Desk,"Ai, Art, Design",Active,4.0
+M1163,49.0,Developer,Education,Premium,20,,9,8,3.27,4,Hot Desk,"Art, Business, Technology",Active,2.9
+M1164,37.0,Entrepreneur,Consulting,Monthly,14,204.37,7,8,2.88,1,Dedicated Desk,"Design, Marketing",Active,3.0
+M1165,37.0,Developer,Design,Monthly,21,376.62,7,9,3.48,1,Hot Desk,"Design, Finance, Startups",Active,3.6
+M1166,21.0,Marketer,IT,Weekly,12,0.0,8,7,0.5,1,Meeting Room,Technology,Active,3.9
+M1167,18.0,Freelancer,E-commerce,Daily,34,27.21,2,2,0.56,1,Dedicated Desk,"Photography, Writing",Active,3.5
+M1168,32.0,Designer,Finance,Monthly,26,138.28,9,11,1.52,1,Dedicated Desk,"Business, Finance, Technology",Active,4.2
+M1169,54.0,Founder,Design,Monthly,26,690.25,10,8,4.32,5,Dedicated Desk,,Active,2.9
+M1170,51.0,Writer,IT,Monthly,26,,8,10,3.87,2,Hot Desk,"Business, Technology",Expired,3.9
+M1171,41.0,Writer,Media,Premium,16,390.24,9,9,4.67,0,Hot Desk,Writing,Active,4.0
+M1172,41.0,Analyst,Marketing,Monthly,34,210.0,7,7,3.53,3,Hot Desk,"Photography, Startups",Active,3.1
+M1173,32.0,Marketer,Consulting,Premium,8,168.3,4,4,4.11,1,Dedicated Desk,,Expired,
+M1174,24.0,Entrepreneur,Design,Weekly,20,259.37,10,9,2.87,1,Dedicated Desk,"Finance, Marketing, Startups",Active,2.6
+M1175,,Analyst,Education,Monthly,3,186.48,8,9,2.12,0,Hot Desk,"Business, Finance, Writing",Active,3.6
+M1176,30.0,Consultant,Finance,Monthly,11,250.91,5,5,3.78,3,Dedicated Desk,Ai,Active,4.7
+M1177,29.0,Writer,Education,Monthly,21,64.45,12,10,0.84,3,Hot Desk,"Design, Writing",Active,2.5
+M1178,25.0,Designer,Marketing,Premium,18,16.47,5,5,1.06,1,Dedicated Desk,"Design, Photography, Startups",Active,4.6
+M1179,27.0,Designer,IT,Monthly,33,0.0,2,2,0.76,2,Hot Desk,"Ai, Business",Active,3.3
+M1180,18.0,Developer,Marketing,Premium,22,76.5,3,3,2.72,1,Meeting Room,Writing,Active,3.7
+M1181,40.0,Designer,Consulting,Monthly,15,57.53,10,11,0.85,2,Dedicated Desk,"Design, Marketing, Startups",Active,5.0
+M1182,52.0,Developer,E-commerce,Daily,15,67.98,11,9,0.5,1,Dedicated Desk,Art,Cancelled,3.7
+M1183,43.0,Freelancer,Media,Monthly,22,41.9,7,6,0.64,1,Cabin,"Ai, Marketing, Technology",Cancelled,5.0
+M1184,34.0,Student,Consulting,Monthly,28,733.82,13,11,6.36,4,Cabin,"Startups, Technology",Active,3.9
+M1185,33.0,Writer,E-commerce,Premium,10,240.37,10,12,2.74,2,Dedicated Desk,"Business, Photography, Writing",Expired,4.0
+M1186,29.0,Analyst,Media,Premium,21,486.79,9,10,4.84,0,Hot Desk,"Design, Startups, Writing",Active,4.7
+M1187,23.0,Freelancer,Consulting,Daily,21,5.58,5,6,0.54,0,Hot Desk,"Ai, Technology",Expired,4.5
+M1188,40.0,Marketer,Finance,Daily,1,222.52,8,6,3.41,2,Hot Desk,"Business, Finance, Writing",Expired,4.2
+M1189,38.0,Student,Consulting,Daily,32,86.02,7,8,0.78,0,Cabin,Art,Active,3.8
+M1190,18.0,Founder,Education,Monthly,20,538.07,10,12,3.34,2,Dedicated Desk,"Ai, Art, Photography",Active,3.0
+M1191,33.0,Student,E-commerce,Daily,9,826.53,13,14,4.66,1,Hot Desk,"Ai, Technology",Active,
+M1192,28.0,Writer,Manufacturing,Monthly,23,474.37,9,11,3.72,0,Hot Desk,Ai,Active,5.0
+M1193,24.0,Writer,Marketing,Monthly,24,1828.0,9,9,2.52,1,Dedicated Desk,"Photography, Startups, Technology",Active,5.0
+M1194,44.0,Developer,IT,Premium,33,781.77,10,9,6.13,0,Dedicated Desk,Ai,Expired,4.2
+M1195,37.0,Freelancer,Design,Weekly,2,191.68,3,2,4.32,0,Cabin,"Design, Finance",Active,2.9
+M1196,41.0,Developer,Marketing,Monthly,15,99.44,6,4,1.26,0,Dedicated Desk,Startups,Active,3.6
+M1197,44.0,Designer,Manufacturing,Daily,7,104.38,11,9,0.81,2,Hot Desk,"Design, Marketing",Active,3.5
+M1198,54.0,Founder,Manufacturing,Premium,21,1274.96,10,11,10.0,1,Cabin,"Ai, Design, Writing",Active,3.7
+M1199,47.0,Analyst,Healthcare,Weekly,18,129.53,10,9,1.33,2,Dedicated Desk,"Business, Photography, Technology",Active,3.5
+M1200,40.0,Designer,Manufacturing,Daily,17,220.42,7,5,2.18,1,Dedicated Desk,"Design, Finance, Writing",Active,4.5
+M1201,50.0,Analyst,Marketing,Weekly,35,164.8,12,10,1.02,0,Hot Desk,"Design, Photography",Active,4.3
+M1202,35.0,Analyst,Marketing,Premium,19,351.67,6,6,4.15,2,Cabin,"Ai, Business, Finance",Active,5.0
+M1203,54.0,Freelancer,Consulting,Daily,15,77.4,9,11,1.12,2,Hot Desk,,Active,3.8
+M1204,46.0,Developer,Media,Monthly,3,207.18,8,8,2.44,0,Hot Desk,"Business, Finance, Photography",Active,4.2
+M1205,42.0,Designer,Healthcare,Monthly,11,1224.46,6,7,3.25,1,Hot Desk,Finance,Expired,4.6
+M1206,51.0,Writer,Marketing,Monthly,32,92.88,6,7,1.42,1,Cabin,Technology,Expired,4.8
+M1207,37.0,Analyst,E-commerce,Weekly,16,309.72,7,8,3.22,0,Cabin,"Ai, Finance, Marketing",Expired,
+M1208,44.0,Founder,E-commerce,Daily,32,554.21,7,8,7.14,3,Hot Desk,"Marketing, Technology",Expired,4.4
+M1209,28.0,Marketer,Marketing,Monthly,19,398.44,10,11,2.86,4,Hot Desk,"Art, Technology",Active,4.2
+M1210,53.0,Designer,IT,Weekly,20,192.96,5,6,3.91,1,Hot Desk,"Technology, Writing",Expired,4.3
+M1211,41.0,Analyst,Finance,Monthly,16,178.13,9,8,1.77,6,Dedicated Desk,,Expired,4.1
+M1212,46.0,Designer,Finance,Monthly,20,214.58,10,11,1.65,3,Dedicated Desk,"Art, Startups",Expired,5.0
+M1213,35.0,Entrepreneur,Marketing,Monthly,3,187.81,15,15,0.77,1,Cabin,"Ai, Art, Marketing",Expired,3.5
+M1214,50.0,Analyst,Media,Daily,3,287.45,10,8,2.68,3,Cabin,"Marketing, Startups, Technology",Active,3.4
+M1215,20.0,Consultant,Consulting,Monthly,17,402.26,6,7,4.88,1,Cabin,Art,Active,3.5
+M1216,22.0,Designer,Education,Weekly,21,264.63,8,9,3.77,3,Dedicated Desk,Business,Expired,3.9
+M1217,36.0,Student,E-commerce,Monthly,20,52.37,7,8,1.64,1,Cabin,"Design, Finance, Writing",Active,4.3
+M1218,45.0,Marketer,Media,Daily,16,81.36,7,8,1.91,2,Dedicated Desk,"Marketing, Writing",Active,3.8
+M1219,47.0,Analyst,IT,Premium,11,834.25,8,9,7.2,2,Cabin,"Ai, Technology",Cancelled,4.8
+M1220,34.0,Marketer,Design,Monthly,25,135.23,7,7,3.45,3,Dedicated Desk,"Ai, Business",Cancelled,4.1
+M1221,42.0,Writer,Design,Weekly,22,251.17,6,7,4.22,3,Meeting Room,"Design, Finance, Photography",Active,4.0
+M1222,38.0,Designer,Consulting,Daily,2,180.88,5,4,4.59,0,Hot Desk,"Finance, Marketing",Active,3.2
+M1223,53.0,Freelancer,Manufacturing,Weekly,16,329.92,8,6,1.7,2,Dedicated Desk,Design,Active,5.0
+M1224,42.0,Freelancer,Consulting,Weekly,25,110.49,5,5,1.54,2,Dedicated Desk,"Marketing, Startups, Writing",Active,4.1
+M1225,33.0,Writer,Healthcare,Weekly,28,177.42,6,6,1.68,0,Meeting Room,"Ai, Startups",Active,5.0
+M1226,53.0,Freelancer,Marketing,Premium,11,98.53,10,11,1.51,0,Hot Desk,"Ai, Finance, Photography",Active,3.7
+M1227,21.0,Consultant,Design,Monthly,33,2463.4,6,7,6.25,0,Dedicated Desk,Technology,Expired,4.7
+M1228,54.0,Entrepreneur,E-commerce,Weekly,23,1.0,4,3,2.1,1,Hot Desk,"Design, Finance, Technology",Active,3.7
+M1229,23.0,Freelancer,IT,Monthly,16,519.35,8,9,5.65,2,Meeting Room,"Art, Design",Active,5.0
+M1230,28.0,Founder,Education,Weekly,22,198.59,10,11,2.16,3,Cabin,Business,Active,4.9
+M1231,48.0,Founder,Finance,Premium,31,368.4,13,16,2.26,2,Dedicated Desk,"Ai, Technology",Active,4.7
+M1232,45.0,Designer,Marketing,Daily,8,68.77,9,8,0.5,1,Dedicated Desk,"Startups, Writing",Expired,3.6
+M1233,53.0,Writer,Education,Monthly,6,242.15,11,12,1.6,2,Dedicated Desk,"Design, Finance, Photography",Active,5.0
+M1234,45.0,Student,Finance,Monthly,16,479.05,8,9,6.36,3,Dedicated Desk,"Art, Business, Startups",Active,5.0
+M1235,41.0,Consultant,Design,Daily,3,200.62,4,4,6.2,1,Hot Desk,Photography,Active,3.8
+M1236,30.0,Consultant,Consulting,Weekly,30,139.11,8,7,1.57,1,Cabin,"Photography, Writing",Active,4.2
+M1237,18.0,Entrepreneur,Healthcare,Monthly,34,62.5,12,9,0.5,2,Dedicated Desk,"Ai, Finance",Active,4.7
+M1238,22.0,Analyst,Consulting,Premium,22,76.06,7,5,1.05,3,Hot Desk,"Startups, Writing",Cancelled,2.7
+M1239,29.0,Founder,Manufacturing,Monthly,35,189.98,8,8,1.55,2,Dedicated Desk,"Photography, Startups",Expired,4.9
+M1240,19.0,Student,Manufacturing,Monthly,3,59.65,6,6,1.56,1,Hot Desk,"Photography, Startups",Cancelled,4.8
+M1241,,Designer,Design,Monthly,23,261.55,8,8,1.56,3,Cabin,Startups,Active,3.7
+M1242,46.0,Designer,Consulting,Premium,16,300.72,8,9,2.47,0,Dedicated Desk,"Art, Marketing, Startups",Active,2.6
+M1243,53.0,Founder,Manufacturing,Monthly,10,158.96,11,9,0.95,1,Dedicated Desk,"Art, Design, Startups",Cancelled,4.3
+M1244,36.0,Consultant,Manufacturing,Monthly,11,272.12,10,8,2.2,2,Hot Desk,"Ai, Photography, Writing",Expired,3.3
+M1245,50.0,Freelancer,Design,Monthly,20,213.37,8,9,3.0,2,Cabin,"Business, Design",Active,3.0
+M1246,54.0,Founder,Education,Weekly,23,135.21,6,7,1.66,2,Cabin,,Expired,4.4
+M1247,49.0,Freelancer,Healthcare,Premium,6,404.09,10,11,2.57,3,Cabin,Technology,Active,5.0
+M1248,35.0,Student,Manufacturing,Daily,22,457.11,8,9,7.07,1,Dedicated Desk,"Finance, Marketing, Technology",Active,3.9
+M1249,30.0,Developer,Manufacturing,Weekly,33,236.74,6,7,3.89,1,Dedicated Desk,"Art, Business",Expired,4.9
+M1250,54.0,Entrepreneur,Healthcare,Premium,1,233.65,5,6,3.5,2,Dedicated Desk,Photography,Cancelled,4.6
+M1251,26.0,Entrepreneur,Finance,Weekly,31,58.88,3,3,1.78,0,Hot Desk,"Design, Marketing",Expired,3.1
+M1252,33.0,Freelancer,Marketing,Daily,22,109.44,9,8,1.5,2,Hot Desk,"Ai, Business, Design",Expired,3.7
+M1253,20.0,Developer,E-commerce,Weekly,12,157.92,5,4,2.3,2,Dedicated Desk,"Technology, Writing",Active,4.9
+M1254,47.0,Entrepreneur,Healthcare,Monthly,26,564.76,12,13,3.44,1,Cabin,"Finance, Marketing",Active,3.7
+M1255,42.0,Designer,Design,Premium,22,229.68,8,8,2.84,2,Hot Desk,Business,Active,4.7
+M1256,21.0,Developer,Design,Daily,27,270.25,7,6,2.64,4,Cabin,"Art, Design",Active,3.8
+M1257,26.0,Developer,IT,Daily,3,235.23,7,6,4.33,3,Dedicated Desk,Finance,Active,4.6
+M1258,38.0,Developer,Education,Monthly,3,153.28,6,7,3.3,3,Hot Desk,Ai,Active,4.4
+M1259,37.0,Consultant,Media,Premium,23,195.28,4,3,4.15,0,Hot Desk,,Active,3.9
+M1260,47.0,Marketer,Education,Weekly,11,116.51,11,13,1.12,0,Dedicated Desk,Design,Active,4.6
+M1261,27.0,Marketer,Manufacturing,Premium,9,,5,6,0.81,4,Hot Desk,Art,Expired,2.6
+M1262,52.0,Marketer,IT,Premium,15,1034.85,16,18,6.67,1,Hot Desk,"Ai, Marketing, Photography",Expired,3.3
+M1263,34.0,Freelancer,Healthcare,Weekly,26,3.52,8,6,0.5,2,Cabin,"Ai, Business, Marketing",Active,
+M1264,48.0,Founder,Marketing,Premium,7,115.55,5,6,0.9,0,Meeting Room,Art,Expired,4.9
+M1265,26.0,Consultant,Consulting,Monthly,35,229.17,12,13,1.77,1,Hot Desk,"Finance, Marketing, Photography",Active,3.1
+M1266,19.0,Writer,Consulting,Monthly,15,446.63,5,4,5.61,2,Hot Desk,"Marketing, Photography",Active,4.1
+M1267,20.0,Freelancer,Healthcare,Monthly,6,87.7,8,8,0.78,0,Dedicated Desk,Finance,Expired,4.3
+M1268,,Writer,Media,Premium,3,71.85,6,5,0.5,3,Meeting Room,"Ai, Finance, Writing",Cancelled,4.3
+M1269,53.0,Developer,Media,Monthly,31,,6,6,1.17,3,Meeting Room,"Business, Startups, Writing",Active,4.0
+M1270,19.0,Analyst,Healthcare,Monthly,4,219.99,9,11,1.6,2,Meeting Room,"Art, Design, Marketing",Expired,3.7
+M1271,31.0,Developer,Finance,Premium,15,286.48,8,8,2.54,2,Dedicated Desk,"Finance, Writing",Expired,3.9
+M1272,22.0,Marketer,Marketing,Monthly,24,351.81,8,10,3.55,1,Meeting Room,,Active,4.8
+M1273,52.0,Writer,Education,Premium,18,439.29,11,11,4.43,1,Hot Desk,Ai,Active,3.6
+M1274,42.0,Marketer,Marketing,Premium,10,87.52,5,6,0.62,2,Hot Desk,Business,Expired,2.6
+M1275,46.0,Designer,Media,Weekly,4,0.0,10,11,0.5,0,Cabin,Startups,Active,4.4
+M1276,44.0,Analyst,Education,Daily,25,249.22,8,6,2.48,2,Dedicated Desk,"Design, Marketing, Startups",Active,5.0
+M1277,42.0,Student,Education,Monthly,18,102.71,8,10,0.76,1,Cabin,Art,Active,
+M1278,46.0,Designer,Consulting,Premium,2,61.85,6,7,1.47,1,Dedicated Desk,"Art, Marketing",Active,5.0
+M1279,18.0,Analyst,Design,Weekly,7,200.6,10,9,1.85,1,Cabin,"Ai, Design, Writing",Active,4.5
+M1280,50.0,Freelancer,Finance,Monthly,20,307.27,10,11,1.56,2,Hot Desk,"Startups, Writing",Active,3.3
+M1281,45.0,Student,E-commerce,Daily,6,79.21,6,5,0.5,2,Hot Desk,"Finance, Marketing",Active,3.6
+M1282,45.0,Freelancer,E-commerce,Monthly,14,253.3,5,4,2.68,0,Cabin,Finance,Expired,3.6
+M1283,32.0,Analyst,Consulting,Monthly,5,989.44,9,8,8.33,2,Dedicated Desk,"Art, Design, Photography",Active,4.2
+M1284,47.0,Student,E-commerce,Daily,28,268.75,8,8,2.21,4,Hot Desk,Startups,Active,4.0
+M1285,32.0,Marketer,Manufacturing,Premium,23,747.33,9,7,9.23,2,Hot Desk,"Ai, Writing",Expired,4.9
+M1286,19.0,Marketer,Healthcare,Weekly,28,49.64,8,7,0.5,1,Cabin,Business,Active,4.7
+M1287,51.0,Developer,Education,Premium,2,62.33,6,7,1.15,2,Meeting Room,Technology,Active,3.0
+M1288,26.0,Designer,Consulting,Weekly,14,676.32,6,6,7.44,1,Cabin,"Ai, Photography",Active,3.1
+M1289,21.0,Developer,Education,Premium,10,162.71,9,10,1.12,1,Cabin,"Design, Startups, Writing",Active,4.5
+M1290,41.0,Developer,Education,Monthly,22,373.93,15,13,2.82,2,Cabin,Startups,Active,3.7
+M1291,26.0,Marketer,Consulting,Daily,29,164.01,10,8,2.25,2,Hot Desk,,Expired,4.0
+M1292,49.0,Marketer,Consulting,Daily,8,224.35,6,7,1.8,0,Dedicated Desk,"Ai, Art, Finance",Cancelled,4.5
+M1293,34.0,Designer,Design,Daily,27,,6,5,4.47,2,Dedicated Desk,"Ai, Photography, Writing",Active,4.7
+M1294,18.0,Designer,E-commerce,Monthly,21,224.82,7,7,2.31,1,Meeting Room,Technology,Active,3.2
+M1295,53.0,Developer,Manufacturing,Premium,29,707.16,12,15,3.93,4,Hot Desk,Startups,Active,2.5
+M1296,37.0,Freelancer,E-commerce,Monthly,3,547.79,7,6,7.57,0,Meeting Room,"Ai, Business, Design",Expired,4.0
+M1297,27.0,Designer,IT,Monthly,35,699.93,11,11,4.57,2,Cabin,"Photography, Writing",Active,3.5
+M1298,43.0,Analyst,Media,Monthly,16,12.54,8,8,0.9,2,Hot Desk,"Ai, Design, Technology",Expired,4.1
+M1299,37.0,Consultant,Finance,Monthly,10,7375.299999999999,9,7,10.0,1,Dedicated Desk,"Marketing, Photography",Cancelled,4.0
+M1300,19.0,Founder,Consulting,Monthly,7,419.21,9,10,3.46,2,Hot Desk,"Business, Design",Active,3.4
+M1301,46.0,Writer,IT,Monthly,35,162.21,9,9,1.95,1,Dedicated Desk,"Ai, Technology",Active,5.0
+M1302,32.0,Designer,Manufacturing,Monthly,31,56.87,11,9,0.75,3,Dedicated Desk,"Ai, Art",Expired,4.1
+M1303,43.0,Writer,Finance,Premium,5,211.64,7,7,2.43,0,Cabin,"Finance, Startups",Active,3.7
+M1304,51.0,Designer,Marketing,Monthly,16,205.65,9,9,1.24,0,Dedicated Desk,"Business, Design",Active,4.2
+M1305,40.0,Developer,Education,Daily,26,23.35,7,7,0.57,1,Cabin,"Marketing, Writing",Expired,4.5
+M1306,42.0,Designer,Consulting,Daily,21,56.08,8,10,0.82,1,Hot Desk,"Ai, Finance, Startups",Active,3.7
+M1307,27.0,Designer,Design,Monthly,7,5.48,4,4,0.5,5,Meeting Room,"Art, Finance, Startups",Active,5.0
+M1308,26.0,Developer,E-commerce,Weekly,13,222.35,10,9,1.71,1,Meeting Room,"Art, Finance",Active,3.0
+M1309,33.0,Student,IT,Premium,13,291.68,12,15,2.09,1,Dedicated Desk,"Art, Technology, Writing",Active,3.1
+M1310,49.0,Analyst,Marketing,Monthly,11,397.85,10,11,3.13,3,Hot Desk,"Business, Design, Photography",Expired,3.0
+M1311,37.0,Consultant,Manufacturing,Monthly,34,303.57,7,5,3.39,1,Meeting Room,"Design, Startups",Expired,4.1
+M1312,30.0,Marketer,Manufacturing,Monthly,8,343.19,10,8,1.48,0,Cabin,"Ai, Art, Startups",Expired,4.4
+M1313,46.0,Analyst,Education,Weekly,25,145.58,7,6,1.65,0,Meeting Room,Finance,Active,3.9
+M1314,49.0,Designer,Design,Premium,32,236.83,6,5,2.7,3,Hot Desk,"Design, Writing",Expired,4.4
+M1315,51.0,Marketer,Marketing,Daily,28,51.14,11,11,0.86,3,Cabin,Writing,Expired,4.4
+M1316,29.0,Founder,Healthcare,Monthly,28,283.09,5,4,3.82,0,Hot Desk,Ai,Active,3.8
+M1317,44.0,Writer,Healthcare,Premium,6,64.59,3,3,1.77,0,Dedicated Desk,"Ai, Art, Photography",Active,4.4
+M1318,39.0,Entrepreneur,Finance,Monthly,5,512.05,9,9,4.29,1,Cabin,"Finance, Writing",Active,4.0
+M1319,34.0,Designer,E-commerce,Premium,28,213.02,10,9,2.51,3,Dedicated Desk,Design,Active,3.8
+M1320,32.0,Student,Education,Monthly,27,354.47,13,16,1.94,2,Hot Desk,"Art, Startups",Active,3.8
+M1321,22.0,Student,Design,Premium,26,698.62,12,12,5.15,0,Dedicated Desk,"Ai, Finance",Active,4.3
+M1322,28.0,Developer,Consulting,Monthly,15,147.02,8,6,0.54,2,Hot Desk,"Design, Finance, Startups",Active,5.0
+M1323,38.0,Freelancer,Media,Monthly,19,288.42,5,4,3.02,2,Dedicated Desk,"Startups, Writing",Active,
+M1324,50.0,Writer,Design,Daily,1,972.22,12,13,6.67,2,Hot Desk,"Art, Business, Finance",Active,3.8
+M1325,50.0,Marketer,Manufacturing,Weekly,11,319.01,11,11,2.59,1,Dedicated Desk,"Ai, Art, Writing",Active,4.2
+M1326,24.0,Freelancer,Design,Monthly,19,261.65,13,14,2.21,2,Dedicated Desk,"Design, Marketing, Writing",Active,5.0
+M1327,43.0,Developer,Healthcare,Daily,5,244.98,4,4,4.36,3,Meeting Room,"Art, Marketing",Expired,4.4
+M1328,21.0,Designer,Education,Monthly,5,64.68,7,7,1.47,1,Dedicated Desk,"Ai, Art, Marketing",Active,3.5
+M1329,,Entrepreneur,Finance,Premium,2,161.41,9,11,1.84,0,Dedicated Desk,"Photography, Technology",Expired,3.5
+M1330,30.0,Analyst,Marketing,Premium,8,139.55,7,8,0.75,0,Meeting Room,"Finance, Marketing",Expired,4.8
+M1331,34.0,Writer,Healthcare,Daily,35,213.78,12,13,1.4,0,Meeting Room,"Design, Technology",Expired,3.9
+M1332,44.0,Founder,Consulting,Premium,25,174.88,4,3,3.63,1,Dedicated Desk,Finance,Expired,3.2
+M1333,,Designer,Design,Daily,34,215.44,9,9,1.88,1,Dedicated Desk,Business,Active,4.8
+M1334,47.0,Founder,Consulting,Monthly,9,84.61,7,7,1.05,0,Hot Desk,"Marketing, Writing",Active,4.3
+M1335,37.0,Student,Media,Premium,21,342.54,7,7,5.31,1,Dedicated Desk,"Design, Technology, Writing",Expired,3.3
+M1336,,Designer,IT,Daily,32,549.46,12,11,4.83,0,Cabin,"Ai, Marketing",Active,
+M1337,41.0,Consultant,E-commerce,Daily,13,,13,14,1.17,1,Meeting Room,Design,Active,
+M1338,28.0,Student,Healthcare,Daily,24,343.11,7,6,4.8,1,Hot Desk,"Business, Photography",Active,3.7
+M1339,46.0,Founder,Design,Monthly,25,437.57,9,9,3.56,1,Hot Desk,"Ai, Art, Writing",Active,4.3
+M1340,33.0,Founder,Marketing,Premium,30,228.91,9,8,2.71,3,Meeting Room,"Design, Photography, Technology",Cancelled,4.8
+M1341,37.0,Consultant,Design,Daily,34,554.81,8,10,6.97,2,Meeting Room,"Design, Photography",Expired,4.4
+M1342,23.0,Entrepreneur,Media,Daily,22,198.0,5,4,3.01,2,Cabin,"Design, Finance",Active,3.2
+M1343,22.0,Student,Healthcare,Monthly,21,139.32,8,9,1.26,1,Hot Desk,,Active,3.9
+M1344,39.0,Writer,Marketing,Weekly,31,337.63,11,12,1.73,4,Cabin,"Business, Design, Marketing",Expired,5.0
+M1345,24.0,Consultant,Education,Monthly,24,35.3,12,11,0.5,2,Dedicated Desk,"Art, Photography, Writing",Active,3.7
+M1346,54.0,Freelancer,Design,Premium,13,319.11,10,12,3.48,3,Hot Desk,Design,Active,4.6
+M1347,49.0,Writer,Marketing,Monthly,23,683.15,10,12,6.89,1,Hot Desk,"Photography, Technology",Active,4.6
+M1348,43.0,Developer,Marketing,Premium,20,317.64,8,9,3.03,3,Hot Desk,"Business, Design, Startups",Cancelled,4.6
+M1349,45.0,Developer,Design,Monthly,9,185.5,6,7,2.71,2,Dedicated Desk,"Business, Design, Photography",Active,4.4
+M1350,40.0,Freelancer,Healthcare,Premium,19,164.54,4,4,4.27,3,Hot Desk,"Startups, Writing",Active,4.6
+M1351,20.0,Developer,Education,Weekly,22,,4,5,3.8,1,Dedicated Desk,"Finance, Photography, Startups",Active,3.1
+M1352,32.0,Analyst,Healthcare,Daily,32,608.49,10,12,5.4,0,Hot Desk,Startups,Expired,5.0
+M1353,36.0,Developer,Finance,Monthly,21,74.95,3,3,2.3,2,Dedicated Desk,"Design, Writing",Active,2.8
+M1354,51.0,Freelancer,Marketing,Daily,6,269.03,10,12,3.24,1,Meeting Room,"Business, Writing",Active,4.3
+M1355,26.0,Analyst,E-commerce,Premium,35,164.08,7,8,2.21,1,Cabin,"Ai, Marketing, Technology",Active,4.1
+M1356,36.0,Marketer,Consulting,Monthly,21,0.0,8,8,0.74,0,Hot Desk,"Photography, Writing",Cancelled,3.7
+M1357,30.0,Student,Media,Premium,11,59.33,11,11,0.9,0,Dedicated Desk,Finance,Active,3.4
+M1358,22.0,Founder,E-commerce,Weekly,27,167.99,6,6,1.34,2,Hot Desk,"Art, Design, Technology",Active,4.5
+M1359,21.0,Developer,IT,Monthly,14,117.54,7,7,0.71,0,Dedicated Desk,"Art, Marketing",Active,4.7
+M1360,31.0,Consultant,Design,Monthly,13,168.9,9,8,2.64,3,Hot Desk,"Ai, Art, Finance",Active,4.0
+M1361,21.0,Analyst,Media,Weekly,30,348.02,8,9,4.47,3,Meeting Room,"Art, Marketing",Cancelled,3.9
+M1362,20.0,Freelancer,Consulting,Monthly,31,68.65,9,9,1.49,0,Hot Desk,"Ai, Finance, Photography",Active,5.0
+M1363,30.0,Student,Healthcare,Monthly,19,0.0,3,2,0.5,0,Meeting Room,"Business, Marketing, Startups",Active,3.8
+M1364,25.0,Founder,Consulting,Premium,14,105.81,7,6,1.22,3,Cabin,"Design, Writing",Active,4.1
+M1365,38.0,Developer,Education,Monthly,31,155.49,7,6,1.89,0,Hot Desk,"Business, Finance",Active,4.0
+M1366,18.0,Freelancer,Finance,Daily,7,292.88,10,11,4.25,1,Meeting Room,Startups,Active,5.0
+M1367,29.0,Writer,IT,Monthly,27,405.11,9,8,2.46,0,Dedicated Desk,"Ai, Art, Startups",Cancelled,3.5
+M1368,34.0,Designer,Healthcare,Monthly,21,68.0,2,1,2.45,1,Dedicated Desk,Ai,Active,4.7
+M1369,53.0,Marketer,Media,Daily,30,138.93,5,4,3.35,1,Cabin,"Finance, Photography, Technology",Active,2.9
+M1370,41.0,Developer,Education,Monthly,15,404.32,6,5,4.73,3,Hot Desk,"Design, Marketing",Active,3.4
+M1371,50.0,Analyst,E-commerce,Weekly,30,605.65,7,6,6.71,2,Hot Desk,"Photography, Technology, Writing",Cancelled,3.9
+M1372,30.0,Designer,E-commerce,Daily,1,130.58,7,6,1.49,2,Meeting Room,Startups,Cancelled,
+M1373,34.0,Entrepreneur,Design,Monthly,27,202.56,8,9,2.3,2,Hot Desk,Design,Cancelled,3.9
+M1374,33.0,Consultant,Education,Weekly,3,120.8,8,9,1.49,1,Meeting Room,Business,Active,
+M1375,50.0,Writer,E-commerce,Monthly,23,380.62,9,11,3.23,3,Hot Desk,"Finance, Technology",Expired,3.6
+M1376,53.0,Consultant,Media,Weekly,7,0.0,5,4,0.5,0,Dedicated Desk,"Marketing, Startups, Writing",Active,5.0
+M1377,53.0,Consultant,Finance,Monthly,34,735.65,8,7,7.96,1,Dedicated Desk,Finance,Active,3.4
+M1378,45.0,Consultant,Education,Weekly,27,414.49,10,8,3.49,0,Dedicated Desk,"Art, Technology",Active,4.6
+M1379,36.0,Founder,Marketing,Premium,4,207.63,6,6,3.1,1,Meeting Room,Startups,Active,4.6
+M1380,,Entrepreneur,Healthcare,Daily,32,181.39,10,8,1.25,2,Hot Desk,Finance,Active,3.4
+M1381,54.0,Founder,Finance,Monthly,9,105.35,9,8,1.69,2,Dedicated Desk,Technology,Active,3.8
+M1382,28.0,Freelancer,Manufacturing,Weekly,20,67.46,12,13,0.71,2,Hot Desk,Finance,Active,4.1
+M1383,30.0,Analyst,Design,Weekly,3,72.72,9,8,1.19,4,Hot Desk,"Art, Startups, Writing",Active,5.0
+M1384,51.0,Analyst,Design,Monthly,4,284.69,5,5,4.73,1,Hot Desk,Finance,Active,3.8
+M1385,32.0,Freelancer,IT,Premium,9,87.98,11,12,0.5,5,Dedicated Desk,,Active,5.0
+M1386,26.0,Designer,Consulting,Premium,19,1023.7,12,14,9.08,1,Dedicated Desk,"Art, Technology, Writing",Active,4.6
+M1387,38.0,Freelancer,Education,Weekly,20,454.7,7,6,5.39,2,Hot Desk,"Art, Startups, Technology",Active,4.3
+M1388,30.0,Freelancer,Manufacturing,Weekly,30,328.14,8,7,3.05,6,Meeting Room,,Active,4.7
+M1389,50.0,Designer,Marketing,Monthly,6,87.54,12,12,1.11,1,Hot Desk,"Ai, Business, Startups",Active,2.9
+M1390,51.0,Writer,Consulting,Monthly,27,524.72,10,8,3.93,1,Cabin,Ai,Active,4.9
+M1391,29.0,Designer,Finance,Weekly,1,257.78,5,4,3.66,0,Hot Desk,"Ai, Business, Technology",Active,3.2
+M1392,37.0,Consultant,Finance,Monthly,11,139.51,10,10,1.47,1,Dedicated Desk,Photography,Expired,4.7
+M1393,54.0,Freelancer,Consulting,Monthly,7,297.25,6,5,3.43,2,Hot Desk,"Photography, Startups, Writing",Expired,3.7
+M1394,45.0,Developer,Consulting,Monthly,5,68.28,2,1,1.89,0,Dedicated Desk,"Finance, Photography, Technology",Active,3.5
+M1395,25.0,Entrepreneur,Healthcare,Monthly,21,0.0,5,5,0.5,1,Cabin,"Marketing, Photography, Startups",Active,5.0
+M1396,39.0,Freelancer,IT,Monthly,32,34.92,6,7,0.76,3,Cabin,Marketing,Active,4.0
+M1397,40.0,Marketer,Manufacturing,Weekly,24,615.4,12,10,5.26,3,Hot Desk,Ai,Active,3.0
+M1398,42.0,Analyst,Design,Monthly,30,165.38,6,6,1.63,2,Cabin,"Business, Finance, Photography",Expired,4.8
+M1399,18.0,Student,Manufacturing,Weekly,21,135.15,7,9,1.31,1,Dedicated Desk,"Ai, Art, Finance",Cancelled,3.2
+M1400,29.0,Freelancer,Consulting,Monthly,2,295.53,10,9,2.63,2,Hot Desk,"Startups, Writing",Active,5.0
+M1401,49.0,Founder,Consulting,Monthly,13,40.96,8,9,0.5,0,Dedicated Desk,"Art, Photography",Expired,4.1
+M1402,26.0,Analyst,Media,Monthly,29,164.7,10,8,2.42,1,Meeting Room,Design,Active,3.2
+M1403,29.0,Developer,Media,Daily,2,379.68,13,16,2.77,3,Hot Desk,"Ai, Photography, Writing",Expired,4.7
+M1404,29.0,Analyst,Healthcare,Weekly,4,302.91,7,5,3.85,1,Dedicated Desk,Startups,Active,4.5
+M1405,24.0,Entrepreneur,IT,Monthly,30,103.03,5,4,0.91,1,Cabin,"Art, Marketing, Photography",Active,2.6
+M1406,23.0,Entrepreneur,Design,Monthly,3,95.22,9,11,1.44,2,Dedicated Desk,,Expired,4.1
+M1407,30.0,Entrepreneur,E-commerce,Premium,34,193.51,10,11,2.72,3,Dedicated Desk,Photography,Active,4.3
+M1408,50.0,Writer,Consulting,Monthly,27,54.77,7,6,0.99,2,Hot Desk,"Startups, Writing",Cancelled,4.3
+M1409,18.0,Writer,Healthcare,Premium,24,241.11,10,11,2.89,2,Hot Desk,"Art, Photography",Active,4.0
+M1410,28.0,Marketer,E-commerce,Weekly,19,126.15,6,7,2.63,1,Hot Desk,"Ai, Finance, Photography",Cancelled,4.6
+M1411,20.0,Student,IT,Monthly,4,,4,4,0.5,0,Dedicated Desk,"Marketing, Photography",Expired,4.5
+M1412,38.0,Analyst,Marketing,Daily,15,515.5,8,7,4.66,1,Hot Desk,"Ai, Startups",Active,4.1
+M1413,27.0,Designer,Healthcare,Monthly,29,47.07,6,5,1.02,1,Dedicated Desk,"Photography, Technology",Active,3.9
+M1414,47.0,Student,Consulting,Weekly,32,165.59,5,6,2.47,3,Dedicated Desk,"Marketing, Technology, Writing",Cancelled,4.2
+M1415,39.0,Consultant,Design,Weekly,16,858.63,11,9,8.04,0,Hot Desk,"Design, Marketing, Writing",Active,3.7
+M1416,47.0,Marketer,Education,Monthly,30,0.0,3,2,1.13,0,Cabin,"Marketing, Photography, Technology",Active,3.4
+M1417,41.0,Writer,Design,Monthly,28,197.26,5,4,3.37,1,Dedicated Desk,"Art, Photography, Technology",Active,3.3
+M1418,34.0,Founder,Finance,Daily,3,731.55,8,6,9.41,2,Dedicated Desk,"Art, Startups",Active,4.0
+M1419,49.0,Student,Healthcare,Daily,22,235.25,6,6,3.75,4,Dedicated Desk,Finance,Active,3.5
+M1420,35.0,Designer,Media,Monthly,22,484.3,5,4,5.36,1,Hot Desk,Startups,Active,4.0
+M1421,53.0,Consultant,Consulting,Weekly,20,66.83,12,9,0.82,3,Dedicated Desk,Finance,Active,5.0
+M1422,54.0,Freelancer,Manufacturing,Weekly,28,839.37,13,11,6.68,0,Cabin,"Ai, Finance",Active,4.0
+M1423,39.0,Writer,IT,Monthly,32,18.77,6,4,0.5,1,Cabin,"Art, Writing",Active,4.2
+M1424,42.0,Entrepreneur,Education,Weekly,20,,8,6,3.56,2,Cabin,"Ai, Business, Technology",Active,3.9
+M1425,27.0,Writer,Design,Monthly,12,476.39,14,12,2.39,1,Hot Desk,,Active,5.0
+M1426,48.0,Analyst,Education,Monthly,35,170.4,5,5,1.84,1,Cabin,"Art, Finance",Active,5.0
+M1427,,Marketer,Consulting,Weekly,34,0.0,5,4,1.58,1,Hot Desk,,Active,3.8
+M1428,51.0,Founder,Finance,Daily,25,320.26,9,8,3.81,4,Hot Desk,Marketing,Cancelled,4.6
+M1429,27.0,Freelancer,IT,Weekly,23,130.49,11,11,1.26,2,Hot Desk,Writing,Active,5.0
+M1430,47.0,Entrepreneur,Consulting,Daily,4,94.74,7,8,1.66,3,Cabin,Art,Expired,3.3
+M1431,35.0,Designer,Manufacturing,Weekly,15,134.02,7,7,3.58,1,Dedicated Desk,"Ai, Business, Startups",Active,4.8
+M1432,24.0,Freelancer,Education,Premium,7,319.98,5,6,5.21,2,Cabin,"Business, Finance, Writing",Expired,
+M1433,24.0,Designer,Design,Premium,19,106.86,10,9,2.18,0,Dedicated Desk,"Design, Finance",Expired,4.1
+M1434,38.0,Entrepreneur,Healthcare,Monthly,29,809.82,9,7,6.86,2,Meeting Room,Design,Cancelled,4.0
+M1435,29.0,Designer,Healthcare,Monthly,8,264.62,10,8,2.75,1,Dedicated Desk,"Art, Marketing, Writing",Active,2.9
+M1436,21.0,Writer,Manufacturing,Monthly,35,172.45,6,5,2.55,0,Dedicated Desk,"Finance, Photography, Startups",Cancelled,4.9
+M1437,33.0,Designer,Marketing,Premium,5,892.14,9,11,10.0,3,Hot Desk,"Design, Photography, Writing",Expired,
+M1438,42.0,Writer,IT,Weekly,4,217.66,4,4,3.21,1,Dedicated Desk,Startups,Cancelled,3.5
+M1439,29.0,Analyst,Marketing,Weekly,35,682.23,6,7,8.63,0,Dedicated Desk,"Art, Business",Active,4.3
+M1440,53.0,Founder,Healthcare,Weekly,4,42.29,0,0,10.0,2,Hot Desk,Marketing,Active,4.7
+M1441,46.0,Analyst,Healthcare,Daily,26,51.33,7,8,0.85,1,Hot Desk,"Art, Finance",Active,2.9
+M1442,36.0,Student,Healthcare,Weekly,27,179.86,8,8,1.24,1,Hot Desk,"Startups, Writing",Cancelled,1.9
+M1443,52.0,Marketer,Manufacturing,Premium,12,37.72,9,11,0.5,2,Hot Desk,"Design, Photography, Startups",Cancelled,4.1
+M1444,34.0,Designer,Consulting,Premium,3,530.01,8,8,4.02,0,Dedicated Desk,"Finance, Startups",Cancelled,3.6
+M1445,23.0,Analyst,Education,Daily,11,493.87,8,6,4.06,2,Dedicated Desk,"Ai, Design, Startups",Active,5.0
+M1446,19.0,Freelancer,Design,Monthly,3,165.47,12,12,1.5,1,Meeting Room,"Business, Marketing, Writing",Expired,3.8
+M1447,52.0,Entrepreneur,Media,Monthly,24,58.91,9,11,0.5,2,Dedicated Desk,"Finance, Startups",Active,4.3
+M1448,53.0,Consultant,Marketing,Monthly,32,66.5,2,2,3.33,2,Cabin,"Art, Design, Technology",Active,
+M1449,45.0,Writer,Marketing,Monthly,35,18.48,11,11,0.52,0,Dedicated Desk,"Art, Finance, Technology",Active,3.0
+M1450,21.0,Marketer,Finance,Daily,29,229.42,8,9,2.05,0,Dedicated Desk,Startups,Active,4.1
+M1451,28.0,Marketer,Education,Premium,28,306.17,7,7,4.18,3,Hot Desk,Startups,Active,3.2
+M1452,19.0,Student,E-commerce,Premium,31,236.92,8,9,2.7,1,Dedicated Desk,"Ai, Art, Marketing",Active,3.1
+M1453,19.0,Marketer,Consulting,Monthly,27,355.92,6,5,5.18,1,Hot Desk,Design,Active,3.3
+M1454,27.0,Entrepreneur,E-commerce,Monthly,23,172.64,5,4,1.95,0,Dedicated Desk,"Finance, Marketing, Technology",Active,3.3
+M1455,39.0,Founder,Design,Monthly,35,164.93,8,7,1.29,2,Hot Desk,Art,Active,4.0
+M1456,20.0,Founder,Finance,Weekly,12,693.0999999999999,6,7,1.07,2,Dedicated Desk,Art,Active,3.8
+M1457,54.0,Freelancer,Finance,Daily,15,154.66,4,5,4.1,1,Meeting Room,Marketing,Active,4.3
+M1458,34.0,Student,Design,Monthly,32,150.16,11,10,2.26,1,Dedicated Desk,"Business, Marketing",Active,3.0
+M1459,27.0,Founder,Healthcare,Daily,11,171.06,13,11,1.23,1,Hot Desk,Photography,Active,3.9
+M1460,37.0,Entrepreneur,Consulting,Premium,11,382.19,10,8,3.21,1,Dedicated Desk,Finance,Active,3.8
+M1461,47.0,Marketer,Consulting,Monthly,6,43.41,13,15,0.5,0,Dedicated Desk,"Art, Marketing, Technology",Expired,4.2
+M1462,29.0,Analyst,IT,Monthly,10,536.69,14,14,2.52,1,Meeting Room,"Design, Startups, Writing",Expired,4.3
+M1463,19.0,Founder,E-commerce,Weekly,21,389.43,11,11,2.98,1,Cabin,"Ai, Finance, Writing",Active,4.2
+M1464,19.0,Student,Education,Premium,32,288.81,6,4,3.29,3,Hot Desk,"Ai, Marketing, Photography",Expired,3.4
+M1465,49.0,Entrepreneur,Finance,Weekly,5,540.96,9,7,6.89,0,Meeting Room,"Ai, Finance, Startups",Active,4.1
+M1466,22.0,Freelancer,Healthcare,Weekly,24,170.35,7,8,1.86,2,Hot Desk,Marketing,Expired,
+M1467,41.0,Consultant,IT,Weekly,27,313.59,10,10,3.01,0,Hot Desk,Writing,Active,
+M1468,32.0,Designer,Design,Monthly,32,273.51,7,6,3.39,2,Hot Desk,"Design, Finance",Active,4.2
+M1469,46.0,Consultant,Healthcare,Premium,27,157.31,6,5,2.28,1,Hot Desk,Design,Expired,4.2
+M1470,20.0,Founder,Education,Weekly,6,0.0,8,7,0.76,0,Dedicated Desk,,Active,3.2
+M1471,51.0,Designer,Healthcare,Premium,18,98.7,5,4,4.39,2,Hot Desk,Technology,Cancelled,3.7
+M1472,43.0,Freelancer,Marketing,Weekly,34,23.4,4,3,0.5,1,Hot Desk,Technology,Expired,4.3
+M1473,34.0,Freelancer,E-commerce,Monthly,32,22.97,7,8,0.81,4,Hot Desk,"Ai, Finance, Photography",Active,4.0
+M1474,25.0,Founder,Finance,Daily,22,126.56,6,5,1.82,4,Meeting Room,Marketing,Cancelled,4.0
+M1475,54.0,Designer,IT,Monthly,34,21.12,5,4,0.81,0,Cabin,"Art, Startups, Technology",Active,2.9
+M1476,29.0,Designer,Healthcare,Monthly,24,522.24,13,13,2.52,0,Dedicated Desk,"Design, Startups",Active,
+M1477,36.0,Consultant,Education,Monthly,3,395.96,9,8,5.55,1,Cabin,"Ai, Business, Marketing",Active,3.9
+M1478,32.0,Consultant,E-commerce,Weekly,32,614.01,6,6,8.84,1,Dedicated Desk,"Finance, Technology",Expired,4.9
+M1479,26.0,Marketer,IT,Premium,6,260.21,14,17,2.31,0,Hot Desk,"Business, Writing",Active,2.8
+M1480,33.0,Freelancer,Healthcare,Premium,14,190.03,8,7,3.19,1,Meeting Room,"Photography, Technology",Active,3.4
+M1481,23.0,Freelancer,Manufacturing,Monthly,9,59.17,4,4,2.5,0,Dedicated Desk,,Active,2.8
+M1482,18.0,Designer,IT,Monthly,26,163.47,7,6,2.21,0,Dedicated Desk,Photography,Active,4.3
+M1483,28.0,Freelancer,Design,Monthly,2,383.55,15,13,2.22,2,Meeting Room,"Ai, Design, Photography",Active,4.9
+M1484,22.0,Designer,Consulting,Weekly,23,900.78,8,6,7.75,0,Hot Desk,"Finance, Photography",Active,4.4
+M1485,33.0,Marketer,Healthcare,Premium,31,32.43,7,7,0.5,2,Hot Desk,"Business, Writing",Active,4.5
+M1486,49.0,Student,Finance,Weekly,28,4088.92,14,14,4.67,1,Meeting Room,,Active,3.4
+M1487,24.0,Entrepreneur,Education,Monthly,11,151.38,12,14,1.12,0,Dedicated Desk,Art,Active,4.4
+M1488,18.0,Analyst,E-commerce,Daily,32,170.73,11,9,1.98,1,Dedicated Desk,"Ai, Art, Photography",Active,3.6
+M1489,22.0,Marketer,Consulting,Weekly,13,52.74,3,3,0.77,1,Meeting Room,Technology,Expired,4.1
+M1490,36.0,Freelancer,Design,Monthly,24,18.51,9,7,0.7,0,Meeting Room,"Photography, Writing",Expired,4.5
+M1491,28.0,Developer,Marketing,Monthly,18,401.33,10,9,5.2,2,Meeting Room,"Finance, Writing",Active,3.9
+M1492,36.0,Writer,E-commerce,Premium,3,28.16,7,7,1.35,4,Hot Desk,"Ai, Art",Active,4.7
+M1493,19.0,Entrepreneur,Finance,Premium,1,229.82,8,6,2.44,3,Cabin,"Finance, Marketing",Active,
+M1494,30.0,Freelancer,Education,Daily,7,349.36,11,10,3.51,3,Dedicated Desk,Writing,Active,4.3
+M1495,33.0,Analyst,E-commerce,Weekly,33,859.52,9,9,6.88,1,Dedicated Desk,Art,Expired,5.0
+M1496,,Consultant,Finance,Monthly,34,26.92,12,13,0.73,3,Hot Desk,"Business, Writing",Active,4.4
+M1497,38.0,Developer,E-commerce,Monthly,15,120.45,2,2,7.19,1,Dedicated Desk,"Art, Marketing, Startups",Active,
+M1498,46.0,Marketer,Marketing,Monthly,34,213.23,8,6,2.92,2,Hot Desk,"Ai, Art, Marketing",Active,3.8
+M1499,35.0,Developer,Manufacturing,Premium,2,365.08,11,9,2.82,3,Meeting Room,"Design, Technology",Expired,4.7
+M1500,49.0,Marketer,IT,Monthly,34,168.73,8,7,1.85,1,Dedicated Desk,"Finance, Photography, Startups",Active,4.8
+M1501,37.0,Student,Manufacturing,Daily,9,168.67,5,4,1.62,2,Dedicated Desk,Business,Active,
+M1502,27.0,Writer,Education,Monthly,2,54.19,5,4,0.5,1,Hot Desk,"Design, Photography",Cancelled,3.0
+M1503,26.0,Entrepreneur,IT,Monthly,27,104.88,2,1,5.85,0,Dedicated Desk,"Startups, Technology",Expired,3.4
+M1504,29.0,Designer,E-commerce,Monthly,14,71.51,12,11,0.67,1,Dedicated Desk,,Active,4.2
+M1505,40.0,Student,Healthcare,Daily,11,161.81,6,6,1.44,6,Cabin,Marketing,Active,4.5
+M1506,26.0,Founder,Consulting,Monthly,27,514.51,6,4,5.21,3,Dedicated Desk,"Technology, Writing",Active,4.8
+M1507,51.0,Founder,Finance,Monthly,12,220.92,7,6,2.18,1,Hot Desk,"Ai, Design, Marketing",Cancelled,2.7
+M1508,35.0,Founder,IT,Weekly,27,134.22,11,10,0.86,2,Dedicated Desk,"Business, Technology",Active,4.7
+M1509,49.0,Student,Healthcare,Monthly,7,543.7,8,7,4.44,0,Hot Desk,"Finance, Photography, Startups",Cancelled,5.0
+M1510,43.0,Entrepreneur,Consulting,Weekly,4,110.85,5,5,1.63,1,Dedicated Desk,"Photography, Technology, Writing",Active,2.4
+M1511,30.0,Analyst,Marketing,Monthly,12,131.54,10,9,1.42,2,Dedicated Desk,Technology,Active,4.1
+M1512,26.0,Consultant,E-commerce,Monthly,22,158.56,8,7,0.7,0,Hot Desk,"Business, Technology",Active,4.6
+M1513,45.0,Developer,Manufacturing,Premium,8,35.74,4,4,1.53,0,Hot Desk,"Art, Startups",Cancelled,3.1
+M1514,30.0,Developer,Consulting,Daily,6,162.9,9,8,1.8,1,Dedicated Desk,"Ai, Art, Finance",Active,3.8
+M1515,27.0,Designer,Healthcare,Daily,27,,9,8,3.45,4,Dedicated Desk,"Design, Finance, Writing",Active,4.5
+M1516,52.0,Analyst,Media,Weekly,18,45.09,8,9,1.21,0,Hot Desk,"Art, Finance, Technology",Active,3.7
+M1517,35.0,Developer,Healthcare,Monthly,16,450.68,6,6,5.97,3,Dedicated Desk,,Active,3.8
+M1518,19.0,Analyst,Media,Weekly,9,514.81,11,13,5.31,0,Dedicated Desk,Startups,Active,4.3
+M1519,36.0,Writer,Healthcare,Monthly,1,273.78,5,6,5.31,3,Hot Desk,"Design, Photography, Writing",Active,3.3
+M1520,,Analyst,Healthcare,Weekly,2,190.17,7,8,2.76,1,Hot Desk,"Art, Technology, Writing",Cancelled,3.4
+M1521,49.0,Founder,Marketing,Daily,24,421.93,10,8,4.23,3,Hot Desk,"Business, Design, Finance",Active,4.4
+M1522,44.0,Entrepreneur,Media,Monthly,3,200.13,5,5,3.95,2,Cabin,Business,Expired,4.8
+M1523,,Founder,E-commerce,Monthly,9,388.69,11,9,4.91,1,Hot Desk,"Art, Finance, Startups",Active,4.4
+M1524,23.0,Developer,Manufacturing,Premium,32,341.66,7,7,5.24,3,Meeting Room,"Finance, Technology",Active,5.0
+M1525,40.0,Designer,Media,Monthly,13,318.77,7,8,4.08,4,Dedicated Desk,Ai,Active,4.4
+M1526,19.0,Designer,Finance,Monthly,27,588.68,12,9,4.14,3,Cabin,"Marketing, Startups",Active,5.0
+M1527,29.0,Developer,Healthcare,Monthly,13,292.39,4,4,3.87,1,Meeting Room,"Art, Technology",Active,4.1
+M1528,23.0,Student,Design,Monthly,33,172.94,4,4,4.15,2,Hot Desk,"Finance, Photography",Active,4.3
+M1529,18.0,Developer,IT,Weekly,29,86.73,9,7,2.57,2,Dedicated Desk,"Ai, Art, Technology",Active,4.4
+M1530,51.0,Developer,IT,Monthly,17,178.81,7,8,1.45,2,Hot Desk,"Art, Technology",Expired,3.7
+M1531,21.0,Entrepreneur,Healthcare,Monthly,24,45.15,8,8,0.89,2,Hot Desk,"Ai, Writing",Active,3.6
+M1532,18.0,Student,Manufacturing,Weekly,15,64.85,8,8,0.69,1,Cabin,"Design, Photography, Startups",Cancelled,3.5
+M1533,52.0,Student,Healthcare,Monthly,34,103.57,8,8,0.97,2,Hot Desk,"Technology, Writing",Expired,3.7
+M1534,24.0,Analyst,Marketing,Monthly,13,913.81,14,12,5.02,1,Meeting Room,Design,Active,5.0
+M1535,48.0,Student,IT,Monthly,30,821.64,15,12,6.57,2,Cabin,Technology,Active,5.0
+M1536,19.0,Student,Media,Daily,22,484.15,11,12,4.0,0,Dedicated Desk,"Ai, Art",Cancelled,3.9
+M1537,23.0,Student,IT,Monthly,23,372.76,10,12,2.97,4,Dedicated Desk,Business,Active,3.8
+M1538,22.0,Developer,Consulting,Premium,13,154.16,5,5,0.5,1,Cabin,"Ai, Business, Startups",Active,2.6
+M1539,44.0,Consultant,Consulting,Daily,30,189.21,6,7,2.23,4,Hot Desk,"Photography, Technology",Active,3.4
+M1540,40.0,Founder,Manufacturing,Monthly,27,148.71,9,11,1.38,0,Cabin,"Business, Marketing",Active,3.5
+M1541,35.0,Freelancer,Education,Daily,29,200.55,8,6,1.38,2,Hot Desk,Marketing,Expired,3.8
+M1542,,Consultant,Finance,Daily,29,199.76,7,8,2.69,2,Hot Desk,"Ai, Photography, Technology",Active,3.7
+M1543,21.0,Student,Education,Premium,6,298.96,8,9,3.98,3,Hot Desk,Art,Active,4.3
+M1544,39.0,Freelancer,E-commerce,Monthly,31,187.1,9,8,2.49,0,Hot Desk,"Business, Photography, Writing",Expired,4.6
+M1545,26.0,Student,Education,Monthly,30,743.88,6,6,9.93,1,Hot Desk,"Art, Finance, Marketing",Expired,3.6
+M1546,39.0,Writer,Consulting,Weekly,9,481.25,11,12,2.9,1,Cabin,Startups,Cancelled,5.0
+M1547,43.0,Marketer,Finance,Premium,35,0.0,7,9,0.5,0,Dedicated Desk,"Art, Technology, Writing",Active,4.3
+M1548,49.0,Founder,IT,Weekly,19,308.76,4,5,7.79,3,Meeting Room,"Photography, Technology",Active,4.7
+M1549,36.0,Entrepreneur,Education,Monthly,12,,10,10,2.38,2,Cabin,Ai,Active,3.8
+M1550,18.0,Writer,E-commerce,Weekly,8,795.72,10,11,6.54,3,Cabin,"Art, Finance, Startups",Active,4.5
+M1551,28.0,Marketer,Media,Daily,13,172.98,10,10,0.67,1,Meeting Room,"Business, Marketing, Writing",Active,4.4
+M1552,49.0,Consultant,Design,Monthly,2,184.75,9,11,1.2,2,Cabin,"Finance, Marketing, Technology",Expired,5.0
+M1553,37.0,Analyst,Media,Daily,25,59.89,5,5,0.96,3,Hot Desk,"Design, Photography",Expired,4.6
+M1554,40.0,Freelancer,Media,Monthly,25,425.46,7,8,4.93,2,Hot Desk,"Finance, Marketing, Writing",Active,4.7
+M1555,34.0,Marketer,Healthcare,Weekly,24,518.92,8,10,5.82,0,Dedicated Desk,"Finance, Writing",Active,3.7
+M1556,24.0,Marketer,Healthcare,Monthly,20,484.78,7,6,3.62,0,Hot Desk,"Ai, Business, Marketing",Cancelled,4.9
+M1557,51.0,Freelancer,Finance,Monthly,13,256.35,9,11,3.07,1,Meeting Room,"Art, Design",Active,3.2
+M1558,46.0,Entrepreneur,Education,Monthly,26,128.11,8,9,0.5,3,Dedicated Desk,Marketing,Active,3.7
+M1559,54.0,Developer,Healthcare,Daily,31,152.58,6,5,1.32,1,Meeting Room,"Photography, Startups, Writing",Active,4.3
+M1560,49.0,Marketer,Finance,Monthly,4,226.39,8,6,1.49,1,Hot Desk,"Design, Finance, Technology",Active,3.3
+M1561,28.0,Student,Marketing,Premium,14,57.51,9,10,0.54,0,Meeting Room,Startups,Active,3.5
+M1562,27.0,Developer,Finance,Weekly,35,113.76,5,4,2.29,2,Hot Desk,"Ai, Design, Photography",Expired,3.5
+M1563,27.0,Marketer,E-commerce,Weekly,31,175.72,5,4,3.69,0,Dedicated Desk,Technology,Active,4.4
+M1564,51.0,Freelancer,Finance,Premium,35,338.07,8,8,4.56,2,Meeting Room,Startups,Active,
+M1565,,Freelancer,IT,Weekly,7,486.97,7,5,3.88,0,Dedicated Desk,"Design, Finance, Writing",Active,4.8
+M1566,34.0,Designer,Media,Monthly,17,189.96,10,10,1.94,2,Cabin,"Photography, Technology",Active,5.0
+M1567,,Marketer,Education,Monthly,5,49.27,7,8,1.59,0,Hot Desk,"Design, Startups, Writing",Active,4.3
+M1568,40.0,Developer,Design,Daily,31,151.41,4,3,2.04,3,Cabin,Business,Active,3.7
+M1569,51.0,Freelancer,Design,Monthly,19,122.38,7,7,2.24,4,Dedicated Desk,Startups,Active,4.4
+M1570,54.0,Designer,Education,Monthly,9,107.21,11,9,0.92,0,Cabin,Photography,Active,3.5
+M1571,20.0,Freelancer,E-commerce,Weekly,4,223.99,7,8,1.66,2,Dedicated Desk,"Business, Design, Writing",Cancelled,4.1
+M1572,31.0,Founder,Media,Premium,26,151.11,14,13,1.42,0,Dedicated Desk,"Art, Technology",Active,5.0
+M1573,,Writer,Education,Weekly,29,1018.01,11,13,7.16,0,Dedicated Desk,"Ai, Writing",Expired,4.0
+M1574,48.0,Entrepreneur,Media,Monthly,31,,10,11,4.85,2,Dedicated Desk,Finance,Cancelled,
+M1575,23.0,Analyst,E-commerce,Premium,34,525.96,12,14,3.66,1,Dedicated Desk,Art,Active,4.0
+M1576,29.0,Writer,Healthcare,Weekly,29,48.39,13,13,1.08,1,Hot Desk,"Art, Design, Finance",Active,3.8
+M1577,38.0,Writer,Healthcare,Premium,28,439.41,10,10,4.21,0,Cabin,Business,Active,4.4
+M1578,47.0,Founder,Manufacturing,Daily,29,75.03,7,5,1.28,1,Hot Desk,"Design, Finance",Expired,3.2
+M1579,22.0,Founder,Marketing,Monthly,35,212.16,3,3,4.24,3,Hot Desk,"Ai, Business, Photography",Active,4.0
+M1580,40.0,Student,Design,Daily,17,195.64,8,8,1.99,2,Dedicated Desk,"Business, Photography, Technology",Active,3.1
+M1581,28.0,Founder,Healthcare,Monthly,27,316.09,5,5,5.45,2,Dedicated Desk,"Art, Design, Writing",Active,5.0
+M1582,26.0,Freelancer,Consulting,Monthly,29,0.0,5,4,0.64,2,Cabin,Finance,Active,4.8
+M1583,37.0,Designer,E-commerce,Premium,5,350.66,6,6,4.1,3,Meeting Room,"Photography, Writing",Active,3.6
+M1584,33.0,Entrepreneur,IT,Premium,25,546.61,8,8,5.78,2,Dedicated Desk,"Marketing, Startups, Writing",Expired,2.8
+M1585,41.0,Freelancer,Marketing,Monthly,12,157.81,11,12,2.08,1,Meeting Room,"Design, Technology",Active,4.4
+M1586,29.0,Designer,E-commerce,Monthly,5,11.94,5,5,1.96,2,Dedicated Desk,"Photography, Writing",Active,4.1
+M1587,48.0,Marketer,Education,Monthly,6,299.65,13,12,2.46,0,Hot Desk,"Art, Design, Startups",Expired,5.0
+M1588,20.0,Writer,Manufacturing,Premium,4,350.83,7,7,3.63,0,Dedicated Desk,Marketing,Expired,5.0
+M1589,49.0,Writer,Consulting,Monthly,32,164.36,8,7,1.53,0,Hot Desk,"Startups, Writing",Active,4.5
+M1590,19.0,Analyst,Consulting,Premium,28,224.17,9,10,1.34,1,Meeting Room,Art,Expired,3.7
+M1591,45.0,Developer,IT,Weekly,4,292.11,4,4,7.89,0,Dedicated Desk,"Design, Photography, Startups",Expired,3.9
+M1592,30.0,Designer,Healthcare,Monthly,22,161.59,5,4,1.88,0,Hot Desk,"Business, Startups",Active,4.3
+M1593,32.0,Analyst,Healthcare,Monthly,24,241.97,6,5,2.35,2,Dedicated Desk,"Marketing, Photography, Technology",Active,4.3
+M1594,18.0,Consultant,Media,Weekly,19,232.5,10,11,1.7,0,Hot Desk,"Art, Business, Marketing",Active,3.6
+M1595,43.0,Designer,Consulting,Weekly,22,462.92,9,10,3.85,2,Hot Desk,,Active,3.1
+M1596,24.0,Designer,Design,Premium,32,85.96,7,5,1.42,2,Hot Desk,"Design, Technology",Active,5.0
+M1597,42.0,Entrepreneur,Healthcare,Monthly,19,218.51,8,8,2.2,1,Meeting Room,"Business, Finance, Marketing",Expired,
+M1598,44.0,Consultant,Media,Weekly,24,277.29,4,3,5.04,1,Hot Desk,Marketing,Expired,4.4
+M1599,49.0,Designer,E-commerce,Weekly,20,879.57,14,16,4.59,1,Dedicated Desk,Art,Active,3.5
+M1600,44.0,Writer,E-commerce,Monthly,14,167.75,9,7,1.85,1,Dedicated Desk,"Design, Finance",Expired,5.0
+M1601,29.0,Marketer,Design,Monthly,32,275.94,9,10,2.51,2,Meeting Room,Technology,Cancelled,4.8
+M1602,45.0,Writer,Manufacturing,Premium,15,918.28,11,12,1.13,5,Meeting Room,"Ai, Art, Finance",Active,4.1
+M1603,48.0,Developer,IT,Premium,28,141.3,7,8,2.51,0,Meeting Room,Art,Cancelled,4.2
+M1604,29.0,Writer,Marketing,Monthly,22,903.5,12,15,8.89,1,Dedicated Desk,Finance,Cancelled,4.3
+M1605,22.0,Analyst,Media,Monthly,24,552.45,11,11,4.37,1,Dedicated Desk,"Design, Writing",Active,4.2
+M1606,50.0,Developer,IT,Weekly,27,75.97,7,8,1.12,1,Cabin,Photography,Cancelled,4.5
+M1607,23.0,Entrepreneur,Marketing,Premium,26,57.98,8,9,0.55,2,Hot Desk,Finance,Cancelled,4.4
+M1608,39.0,Writer,Healthcare,Weekly,20,67.6,10,12,1.15,3,Hot Desk,"Finance, Marketing, Technology",Active,4.0
+M1609,26.0,Writer,Media,Daily,22,86.76,4,4,0.8,1,Meeting Room,,Active,3.3
+M1610,22.0,Writer,Finance,Premium,18,390.41,10,8,2.21,1,Hot Desk,"Art, Business, Startups",Active,4.1
+M1611,46.0,Consultant,Education,Premium,12,236.8,5,6,5.35,4,Hot Desk,"Art, Business",Active,4.6
+M1612,23.0,Writer,Education,Weekly,26,240.28,9,7,2.23,1,Hot Desk,"Finance, Photography",Active,4.6
+M1613,42.0,Writer,Media,Monthly,31,836.74,10,12,1.43,1,Hot Desk,"Ai, Finance, Marketing",Active,5.0
+M1614,43.0,Student,Design,Monthly,25,159.23,9,8,1.89,3,Meeting Room,Business,Active,5.0
+M1615,20.0,Freelancer,Healthcare,Weekly,28,244.95,6,6,3.57,0,Hot Desk,"Business, Design, Finance",Active,4.6
+M1616,24.0,Marketer,E-commerce,Weekly,30,173.95,5,6,2.8,1,Dedicated Desk,Ai,Active,4.2
+M1617,47.0,Student,E-commerce,Daily,13,87.04,8,9,1.17,2,Hot Desk,"Business, Photography",Active,4.3
+M1618,36.0,Marketer,Finance,Monthly,3,243.44,4,4,4.39,2,Dedicated Desk,Marketing,Cancelled,3.7
+M1619,22.0,Marketer,Manufacturing,Monthly,12,114.46,9,8,0.97,0,Cabin,"Design, Finance",Active,4.7
+M1620,54.0,Student,Finance,Monthly,27,273.44,11,10,2.66,0,Dedicated Desk,"Ai, Photography, Writing",Active,5.0
+M1621,27.0,Analyst,IT,Weekly,29,113.68,6,4,1.68,3,Dedicated Desk,"Photography, Technology",Active,4.8
+M1622,18.0,Designer,IT,Premium,18,254.68,6,6,2.09,1,Dedicated Desk,"Ai, Finance, Writing",Active,4.5
+M1623,52.0,Entrepreneur,Education,Monthly,28,653.26,10,10,1.01,1,Hot Desk,,Active,3.9
+M1624,18.0,Marketer,Consulting,Premium,3,353.42,8,7,2.53,0,Dedicated Desk,"Design, Photography, Startups",Active,3.9
+M1625,38.0,Founder,Education,Daily,23,75.05,12,11,0.91,0,Meeting Room,Technology,Active,4.0
+M1626,54.0,Freelancer,Media,Monthly,24,175.38,8,10,1.58,1,Cabin,Design,Active,3.6
+M1627,39.0,Freelancer,Marketing,Premium,18,292.95,10,12,1.98,4,Hot Desk,Design,Expired,4.3
+M1628,39.0,Designer,IT,Weekly,26,346.39,15,15,1.19,3,Cabin,"Design, Writing",Active,2.1
+M1629,32.0,Founder,Marketing,Weekly,18,823.94,11,14,6.01,1,Cabin,"Photography, Technology",Cancelled,3.7
+M1630,22.0,Founder,IT,Weekly,19,83.4,5,5,1.57,1,Cabin,Marketing,Active,4.1
+M1631,39.0,Marketer,Marketing,Weekly,22,240.74,13,12,1.88,2,Cabin,Ai,Active,5.0
+M1632,51.0,Consultant,Healthcare,Monthly,28,65.97,6,5,2.46,3,Meeting Room,"Design, Startups",Active,4.1
+M1633,21.0,Student,Healthcare,Weekly,9,0.0,8,9,0.68,0,Hot Desk,Ai,Active,4.1
+M1634,50.0,Freelancer,Education,Weekly,11,0.0,6,5,0.5,4,Hot Desk,"Ai, Finance",Cancelled,3.5
+M1635,33.0,Analyst,E-commerce,Monthly,15,213.06,7,6,1.99,1,Meeting Room,,Active,5.0
+M1636,37.0,Marketer,Healthcare,Daily,8,149.61,15,19,0.52,0,Dedicated Desk,"Design, Photography, Startups",Active,3.5
+M1637,24.0,Consultant,Education,Weekly,12,309.63,10,11,3.11,2,Dedicated Desk,"Business, Marketing",Expired,5.0
+M1638,41.0,Marketer,Marketing,Monthly,13,289.01,10,11,3.22,1,Hot Desk,Art,Active,3.6
+M1639,24.0,Student,Finance,Weekly,11,513.54,12,14,3.1,3,Hot Desk,"Finance, Photography, Writing",Active,4.8
+M1640,28.0,Writer,Manufacturing,Weekly,15,412.75,10,11,4.15,1,Meeting Room,Startups,Active,4.1
+M1641,44.0,Freelancer,E-commerce,Weekly,18,133.38,9,7,1.98,3,Hot Desk,Marketing,Expired,3.7
+M1642,19.0,Analyst,Education,Daily,25,633.15,11,12,6.13,3,Dedicated Desk,"Ai, Technology",Expired,4.8
+M1643,34.0,Analyst,Media,Monthly,11,233.49,4,3,2.88,3,Hot Desk,"Startups, Writing",Active,5.0
+M1644,39.0,Marketer,Media,Daily,30,401.28,5,4,5.8,1,Meeting Room,"Design, Photography",Active,4.0
+M1645,22.0,Analyst,Media,Weekly,17,115.49,4,5,4.02,0,Hot Desk,"Ai, Photography, Startups",Expired,4.1
+M1646,28.0,Consultant,IT,Premium,26,201.61,9,7,2.04,1,Meeting Room,"Art, Startups, Technology",Active,3.8
+M1647,30.0,Writer,Consulting,Premium,5,260.19,6,4,2.87,1,Hot Desk,Finance,Active,4.3
+M1648,42.0,Writer,Manufacturing,Weekly,7,365.47,8,7,3.55,2,Meeting Room,"Design, Marketing",Active,3.3
+M1649,54.0,Analyst,Manufacturing,Weekly,16,0.0,5,6,0.5,0,Hot Desk,"Marketing, Startups",Active,2.2
+M1650,48.0,Freelancer,Manufacturing,Monthly,13,27.36,7,9,0.69,1,Meeting Room,"Design, Finance",Expired,2.8
+M1651,25.0,Developer,Manufacturing,Premium,18,550.12,7,6,6.94,3,Dedicated Desk,"Art, Design, Writing",Active,3.9
+M1652,18.0,Student,E-commerce,Premium,6,276.18,4,3,3.52,1,Hot Desk,"Art, Writing",Active,3.4
+M1653,19.0,Marketer,IT,Daily,17,658.13,12,14,4.94,0,Hot Desk,"Design, Finance, Technology",Active,4.0
+M1654,40.0,Consultant,Marketing,Daily,25,187.43,12,13,1.96,2,Cabin,"Art, Business, Design",Active,3.7
+M1655,23.0,Writer,Education,Monthly,26,634.1,8,7,5.87,1,Dedicated Desk,"Ai, Design",Expired,3.6
+M1656,26.0,Marketer,Education,Premium,9,226.8,9,8,2.06,3,Hot Desk,Finance,Active,3.6
+M1657,49.0,Consultant,Consulting,Premium,13,415.52,8,8,3.5,2,Hot Desk,"Design, Finance, Technology",Active,4.8
+M1658,50.0,Analyst,Consulting,Daily,19,923.61,11,8,6.44,1,Cabin,Art,Expired,4.3
+M1659,49.0,Entrepreneur,Healthcare,Monthly,19,361.37,10,11,3.83,2,Dedicated Desk,"Design, Startups",Active,5.0
+M1660,27.0,Marketer,E-commerce,Weekly,28,179.93,14,13,0.98,1,Dedicated Desk,Photography,Expired,4.2
+M1661,40.0,Consultant,Finance,Monthly,14,347.01,11,13,2.17,3,Dedicated Desk,"Business, Design, Photography",Expired,2.8
+M1662,40.0,Marketer,Education,Premium,24,319.24,10,11,2.95,3,Hot Desk,Design,Active,3.4
+M1663,24.0,Analyst,Consulting,Monthly,31,458.91,9,10,3.68,0,Hot Desk,Art,Active,4.2
+M1664,38.0,Analyst,Marketing,Daily,11,502.74,6,7,5.41,2,Hot Desk,"Ai, Photography, Startups",Active,4.3
+M1665,37.0,Consultant,Healthcare,Monthly,29,328.05,10,8,3.7,2,Meeting Room,"Business, Startups, Technology",Active,3.7
+M1666,32.0,Marketer,Marketing,Monthly,12,126.13,7,6,2.25,2,Hot Desk,"Business, Technology",Active,3.5
+M1667,45.0,Consultant,Education,Premium,12,172.24,7,7,1.89,0,Dedicated Desk,"Ai, Design, Technology",Active,3.7
+M1668,43.0,Developer,Consulting,Weekly,23,325.13,12,14,1.97,2,Hot Desk,Marketing,Active,4.0
+M1669,37.0,Marketer,E-commerce,Premium,22,46.84,8,9,1.6,2,Hot Desk,"Business, Writing",Active,4.1
+M1670,44.0,Designer,Media,Weekly,20,73.82,5,4,1.54,3,Dedicated Desk,Marketing,Active,3.3
+M1671,46.0,Developer,Design,Weekly,9,397.85,9,10,4.87,0,Dedicated Desk,"Ai, Design",Active,4.3
+M1672,38.0,Student,Media,Weekly,4,195.68,8,7,2.65,0,Cabin,"Marketing, Writing",Active,
+M1673,27.0,Consultant,Manufacturing,Daily,32,169.11,10,8,1.63,1,Hot Desk,"Ai, Business, Design",Expired,4.0
+M1674,46.0,Student,Media,Weekly,31,254.64,8,7,2.41,0,Meeting Room,Technology,Cancelled,3.6
+M1675,44.0,Writer,Marketing,Monthly,32,99.83,10,12,1.72,2,Meeting Room,Writing,Active,4.6
+M1676,54.0,Marketer,Education,Daily,18,71.39,5,5,0.5,0,Meeting Room,"Finance, Photography, Technology",Cancelled,5.0
+M1677,23.0,Entrepreneur,Healthcare,Daily,31,306.9,9,9,3.73,4,Hot Desk,Photography,Active,3.8
+M1678,33.0,Freelancer,Design,Daily,17,228.67,4,4,5.08,0,Dedicated Desk,"Design, Startups, Technology",Expired,3.7
+M1679,52.0,Consultant,Media,Daily,3,399.0,11,8,4.48,0,Meeting Room,"Photography, Writing",Active,4.4
+M1680,37.0,Freelancer,IT,Premium,7,265.54,7,6,4.29,3,Cabin,Finance,Active,3.3
+M1681,52.0,Freelancer,Finance,Premium,10,149.44,9,7,0.92,2,Hot Desk,"Marketing, Photography, Writing",Active,3.2
+M1682,18.0,Student,E-commerce,Daily,14,526.96,7,6,5.85,1,Meeting Room,"Art, Photography",Expired,3.6
+M1683,19.0,Designer,Design,Monthly,33,58.98,5,5,1.48,0,Cabin,Technology,Active,4.3
+M1684,47.0,Consultant,Marketing,Monthly,12,0.6,4,3,0.78,0,Cabin,"Ai, Art, Design",Active,3.5
+M1685,31.0,Analyst,Healthcare,Premium,22,69.31,9,10,0.5,4,Dedicated Desk,Business,Expired,4.1
+M1686,37.0,Developer,Marketing,Weekly,10,343.81,10,12,2.91,0,Dedicated Desk,,Active,2.7
+M1687,33.0,Developer,E-commerce,Weekly,23,410.06,6,7,5.95,0,Cabin,"Design, Startups",Active,4.5
+M1688,33.0,Analyst,Education,Monthly,20,253.38,6,5,5.4,0,Hot Desk,Writing,Active,5.0
+M1689,52.0,Analyst,E-commerce,Premium,6,212.69,10,10,2.48,1,Cabin,"Business, Design",Active,3.5
+M1690,21.0,Developer,Education,Monthly,17,416.06,9,7,4.77,2,Hot Desk,"Ai, Business",Active,4.4
+M1691,46.0,Marketer,Design,Monthly,4,683.07,5,4,9.1,3,Hot Desk,,Active,4.0
+M1692,50.0,Writer,Healthcare,Weekly,32,148.83,7,7,1.81,1,Meeting Room,"Ai, Art, Photography",Active,4.2
+M1693,42.0,Developer,Consulting,Monthly,25,620.37,12,12,3.41,1,Hot Desk,"Art, Design",Expired,3.9
+M1694,32.0,Entrepreneur,Education,Premium,33,1037.14,14,16,6.03,1,Hot Desk,Startups,Expired,3.9
+M1695,23.0,Entrepreneur,Healthcare,Monthly,31,150.0,12,14,0.81,1,Cabin,"Ai, Art",Active,3.5
+M1696,43.0,Writer,IT,Monthly,8,139.36,11,9,0.88,1,Cabin,"Business, Marketing",Active,3.3
+M1697,35.0,Entrepreneur,IT,Monthly,25,355.44,4,5,6.69,2,Cabin,"Ai, Art, Photography",Expired,4.9
+M1698,23.0,Marketer,E-commerce,Monthly,4,320.5,8,6,4.86,0,Hot Desk,"Design, Marketing, Photography",Cancelled,2.9
+M1699,31.0,Designer,E-commerce,Monthly,34,202.95,10,12,1.37,4,Dedicated Desk,Technology,Cancelled,4.1
+M1700,53.0,Freelancer,Design,Monthly,28,248.33,10,11,1.01,2,Hot Desk,"Art, Writing",Active,4.1
+M1701,27.0,Developer,Media,Premium,24,131.41,6,4,0.9,0,Hot Desk,Photography,Cancelled,4.1
+M1702,24.0,Designer,Design,Monthly,35,238.37,7,6,2.84,4,Hot Desk,Startups,Active,4.6
+M1703,43.0,Designer,Education,Weekly,30,226.04,13,12,1.39,3,Dedicated Desk,"Art, Business, Technology",Active,3.8
+M1704,25.0,Analyst,Marketing,Monthly,31,91.84,10,11,1.41,1,Dedicated Desk,"Business, Design, Startups",Active,4.6
+M1705,52.0,Analyst,Design,Daily,4,52.93,8,7,0.91,0,Hot Desk,"Art, Business",Active,5.0
+M1706,49.0,Consultant,Consulting,Weekly,1,82.84,3,3,2.54,0,Meeting Room,"Startups, Writing",Active,4.0
+M1707,54.0,Developer,Marketing,Daily,34,50.03,8,7,0.81,0,Meeting Room,Business,Active,2.7
+M1708,51.0,Freelancer,Design,Monthly,9,389.66,10,12,3.78,1,Hot Desk,Art,Active,4.0
+M1709,27.0,Marketer,Healthcare,Weekly,15,454.02,8,7,5.51,2,Cabin,,Active,3.9
+M1710,25.0,Founder,E-commerce,Weekly,2,118.36,7,7,2.93,5,Dedicated Desk,"Art, Design, Technology",Expired,4.4
+M1711,30.0,Entrepreneur,Education,Monthly,22,541.89,10,12,4.84,2,Dedicated Desk,Finance,Expired,2.7
+M1712,35.0,Analyst,Manufacturing,Weekly,29,239.57,10,9,2.17,3,Dedicated Desk,"Art, Design, Writing",Active,4.3
+M1713,50.0,Founder,Marketing,Monthly,30,154.54,12,10,1.23,1,Cabin,"Ai, Design",Active,3.8
+M1714,45.0,Designer,Media,Premium,21,465.63,18,19,1.82,3,Hot Desk,Finance,Active,
+M1715,41.0,Freelancer,Manufacturing,Monthly,24,65.67,5,5,0.55,2,Dedicated Desk,"Art, Business, Finance",Active,3.7
+M1716,50.0,Designer,Marketing,Weekly,18,27.24,4,4,1.48,2,Hot Desk,"Finance, Startups, Writing",Active,4.7
+M1717,41.0,Entrepreneur,Finance,Weekly,16,252.8,8,7,2.09,0,Hot Desk,Startups,Expired,3.0
+M1718,32.0,Designer,E-commerce,Monthly,20,98.3,6,7,2.46,1,Dedicated Desk,Design,Cancelled,4.1
+M1719,,Writer,IT,Monthly,33,672.87,12,15,4.95,1,Hot Desk,"Technology, Writing",Active,3.4
+M1720,37.0,Designer,Marketing,Daily,9,,10,11,6.19,1,Cabin,Writing,Active,3.8
+M1721,21.0,Writer,Manufacturing,Monthly,17,177.68,7,5,2.84,1,Dedicated Desk,Technology,Active,5.0
+M1722,45.0,Consultant,Marketing,Monthly,22,169.95,11,9,0.98,5,Hot Desk,"Art, Business, Writing",Expired,3.4
+M1723,42.0,Freelancer,Media,Weekly,20,125.98,8,10,0.97,0,Meeting Room,"Business, Marketing, Startups",Active,3.8
+M1724,45.0,Analyst,Healthcare,Monthly,2,108.81,5,5,1.5,3,Hot Desk,Art,Expired,3.3
+M1725,37.0,Student,Education,Daily,11,88.91,9,10,1.29,1,Cabin,"Ai, Writing",Active,3.9
+M1726,46.0,Analyst,Design,Weekly,23,247.81,6,7,2.89,2,Hot Desk,"Business, Design",Active,4.0
+M1727,53.0,Developer,Healthcare,Premium,25,51.1,10,8,1.03,4,Hot Desk,"Business, Design, Startups",Expired,3.6
+M1728,39.0,Consultant,Finance,Weekly,26,610.85,8,9,6.29,2,Meeting Room,Marketing,Active,5.0
+M1729,34.0,Entrepreneur,Marketing,Monthly,35,675.31,11,12,4.42,0,Meeting Room,"Ai, Photography, Technology",Expired,4.9
+M1730,21.0,Writer,Marketing,Monthly,24,433.23,8,9,5.07,2,Hot Desk,,Active,3.4
+M1731,46.0,Freelancer,Consulting,Weekly,21,101.28,8,9,1.44,1,Hot Desk,Art,Expired,4.7
+M1732,,Founder,Finance,Premium,12,78.02,11,11,1.03,0,Cabin,Writing,Cancelled,3.8
+M1733,,Marketer,Consulting,Weekly,13,41.83,9,7,1.37,1,Hot Desk,Marketing,Active,
+M1734,50.0,Analyst,Marketing,Weekly,29,428.45,12,15,2.6,3,Meeting Room,"Finance, Startups",Active,3.6
+M1735,49.0,Entrepreneur,Media,Premium,17,181.56,7,8,2.39,1,Hot Desk,"Ai, Finance, Writing",Active,3.2
+M1736,47.0,Designer,Healthcare,Monthly,26,334.59,7,6,5.86,3,Hot Desk,"Business, Writing",Active,4.8
+M1737,36.0,Entrepreneur,Education,Monthly,5,334.27,4,5,6.6,3,Hot Desk,"Ai, Design, Finance",Active,3.5
+M1738,21.0,Consultant,Manufacturing,Daily,5,396.37,14,13,2.71,0,Hot Desk,"Ai, Art, Design",Active,5.0
+M1739,18.0,Writer,Education,Daily,8,134.07,8,7,0.69,3,Meeting Room,Startups,Expired,4.2
+M1740,25.0,Founder,IT,Monthly,7,156.94,8,10,1.92,1,Dedicated Desk,Ai,Active,3.8
+M1741,33.0,Designer,E-commerce,Weekly,22,186.08,1,1,10.0,1,Hot Desk,"Photography, Startups, Technology",Active,3.7
+M1742,45.0,Entrepreneur,Media,Weekly,23,101.77,14,17,0.73,1,Hot Desk,"Ai, Startups, Technology",Expired,5.0
+M1743,34.0,Analyst,Consulting,Monthly,20,315.02,10,12,2.98,1,Hot Desk,"Finance, Writing",Expired,4.1
+M1744,18.0,Marketer,Marketing,Weekly,11,210.7,7,7,1.37,0,Dedicated Desk,Business,Active,3.7
+M1745,25.0,Designer,IT,Daily,21,601.63,8,7,8.48,1,Dedicated Desk,"Finance, Marketing, Writing",Active,4.7
+M1746,54.0,Analyst,IT,Daily,5,177.25,5,6,3.17,1,Hot Desk,"Photography, Startups, Technology",Active,4.5
+M1747,54.0,Marketer,Marketing,Monthly,17,15.31,3,3,1.38,3,Cabin,Marketing,Expired,3.4
+M1748,31.0,Analyst,Education,Monthly,6,355.49,15,16,1.7,1,Dedicated Desk,Writing,Active,4.1
+M1749,47.0,Analyst,Manufacturing,Premium,3,78.82,6,6,0.5,2,Meeting Room,"Marketing, Technology",Active,2.8
+M1750,44.0,Analyst,Finance,Daily,6,403.08,11,8,2.94,1,Dedicated Desk,Photography,Active,4.1
+M1751,52.0,Consultant,Consulting,Weekly,4,454.1,12,9,3.01,1,Hot Desk,"Ai, Photography, Startups",Active,4.3
+M1752,50.0,Freelancer,Education,Monthly,17,30.73,11,12,0.72,1,Hot Desk,"Art, Finance, Startups",Active,4.4
+M1753,41.0,Analyst,Finance,Monthly,20,495.76,9,10,3.75,1,Meeting Room,"Ai, Technology",Active,3.4
+M1754,32.0,Designer,Education,Monthly,22,725.39,8,8,6.54,2,Hot Desk,"Marketing, Startups",Active,3.6
+M1755,41.0,Student,Finance,Premium,16,75.04,7,6,0.88,1,Hot Desk,Ai,Active,4.3
+M1756,29.0,Entrepreneur,Marketing,Monthly,7,343.06,7,7,3.68,2,Dedicated Desk,"Startups, Writing",Expired,5.0
+M1757,30.0,Writer,Design,Monthly,1,334.57,8,9,3.75,1,Dedicated Desk,"Ai, Design, Marketing",Active,4.2
+M1758,40.0,Consultant,Healthcare,Premium,25,38.24,3,2,2.72,2,Dedicated Desk,"Design, Technology",Active,3.7
+M1759,39.0,Student,Healthcare,Daily,35,272.9,11,11,2.85,4,Cabin,"Startups, Writing",Active,4.8
+M1760,39.0,Consultant,IT,Premium,10,71.65,7,8,1.64,4,Hot Desk,"Startups, Writing",Cancelled,4.2
+M1761,32.0,Developer,Finance,Monthly,8,2.94,6,6,0.5,0,Cabin,"Ai, Design, Startups",Active,4.2
+M1762,33.0,Consultant,Finance,Monthly,11,266.13,6,6,3.12,1,Meeting Room,"Marketing, Photography, Technology",Active,4.7
+M1763,18.0,Consultant,Finance,Premium,8,208.04,5,6,4.37,1,Hot Desk,"Marketing, Startups, Writing",Expired,4.0
+M1764,40.0,Writer,IT,Monthly,8,53.82,7,6,1.09,2,Hot Desk,Marketing,Active,3.4
+M1765,39.0,Marketer,Design,Monthly,18,71.9,4,3,1.39,2,Meeting Room,"Finance, Startups, Technology",Active,4.0
+M1766,52.0,Marketer,Healthcare,Weekly,28,134.36,7,5,1.25,1,Hot Desk,"Art, Startups, Technology",Expired,4.9
+M1767,36.0,Writer,Design,Monthly,25,146.78,8,9,3.29,1,Dedicated Desk,Marketing,Active,
+M1768,,Freelancer,Design,Monthly,34,106.16,7,8,2.96,0,Hot Desk,Writing,Cancelled,3.2
+M1769,20.0,Founder,Marketing,Weekly,13,29.26,4,4,1.15,1,Dedicated Desk,Writing,Expired,5.0
+M1770,25.0,Entrepreneur,Healthcare,Monthly,18,266.28,12,15,2.35,1,Cabin,"Business, Finance, Photography",Cancelled,3.8
+M1771,30.0,Marketer,Design,Monthly,14,190.24,8,9,2.41,1,Cabin,"Ai, Art, Finance",Active,4.1
+M1772,,Entrepreneur,Education,Monthly,2,274.93,9,8,3.16,0,Hot Desk,"Ai, Art, Finance",Active,5.0
+M1773,31.0,Consultant,Marketing,Daily,14,198.86,9,8,1.79,1,Hot Desk,Photography,Cancelled,3.8
+M1774,32.0,Developer,IT,Monthly,10,501.57,8,9,5.24,4,Dedicated Desk,"Finance, Marketing",Expired,3.9
+M1775,46.0,Marketer,Marketing,Daily,17,613.9,13,14,3.19,0,Hot Desk,"Design, Finance, Writing",Active,3.7
+M1776,22.0,Developer,Manufacturing,Daily,6,721.31,12,12,5.17,2,Dedicated Desk,"Ai, Design",Active,4.1
+M1777,30.0,Consultant,Design,Monthly,26,,7,7,3.13,5,Dedicated Desk,Art,Active,4.3
+M1778,24.0,Founder,Finance,Daily,30,439.34,8,8,3.34,0,Meeting Room,"Art, Technology",Cancelled,
+M1779,29.0,Analyst,E-commerce,Weekly,34,58.09,9,8,0.59,1,Hot Desk,"Ai, Art, Marketing",Active,5.0
+M1780,43.0,Marketer,Finance,Monthly,3,179.56,8,8,2.96,2,Hot Desk,Writing,Active,3.6
+M1781,19.0,Student,Finance,Weekly,5,310.26,11,12,2.3,0,Cabin,Business,Cancelled,4.4
+M1782,30.0,Designer,Finance,Premium,34,551.97,8,9,5.55,3,Dedicated Desk,Art,Active,4.1
+M1783,18.0,Developer,Consulting,Premium,30,373.9,5,4,5.02,0,Hot Desk,"Art, Finance, Writing",Active,5.0
+M1784,53.0,Freelancer,Manufacturing,Monthly,21,541.25,10,12,5.94,1,Meeting Room,"Design, Finance, Startups",Active,3.5
+M1785,44.0,Analyst,Healthcare,Premium,12,22.11,3,2,1.42,1,Dedicated Desk,"Art, Finance, Startups",Active,4.5
+M1786,27.0,Consultant,Media,Premium,19,327.41,8,7,2.44,2,Dedicated Desk,"Ai, Photography",Active,5.0
+M1787,25.0,Developer,Media,Weekly,19,446.19,5,6,6.33,1,Cabin,Business,Active,3.1
+M1788,21.0,Student,Media,Monthly,30,0.0,1,1,1.39,1,Dedicated Desk,Design,Active,3.5
+M1789,35.0,Analyst,Healthcare,Daily,19,451.25,9,11,5.57,1,Hot Desk,"Business, Startups",Cancelled,5.0
+M1790,45.0,Entrepreneur,Manufacturing,Monthly,1,505.68,7,5,5.16,2,Hot Desk,"Finance, Writing",Active,4.0
+M1791,39.0,Developer,E-commerce,Monthly,25,291.38,8,7,2.37,2,Dedicated Desk,Startups,Active,
+M1792,50.0,Developer,IT,Daily,28,254.97,3,3,7.41,0,Dedicated Desk,"Business, Marketing, Startups",Active,3.9
+M1793,30.0,Designer,Design,Weekly,11,2872.54,8,9,5.31,2,Cabin,"Marketing, Photography",Active,5.0
+M1794,28.0,Writer,Manufacturing,Premium,5,53.58,7,7,0.82,4,Dedicated Desk,"Marketing, Writing",Active,3.0
+M1795,35.0,Founder,Marketing,Weekly,5,773.95,9,7,6.66,3,Hot Desk,"Art, Photography",Cancelled,5.0
+M1796,25.0,Designer,Education,Weekly,30,160.27,6,6,2.38,1,Dedicated Desk,"Ai, Startups, Writing",Active,3.1
+M1797,54.0,Writer,Consulting,Weekly,16,474.66,11,8,3.29,0,Hot Desk,"Ai, Art, Startups",Active,3.0
+M1798,24.0,Student,Media,Monthly,19,288.54,6,5,3.3,0,Cabin,"Ai, Art, Business",Active,3.3
+M1799,35.0,Student,Healthcare,Premium,34,460.61,9,10,3.88,0,Cabin,"Art, Design",Active,4.0
+M1800,37.0,Student,Marketing,Monthly,3,521.0,9,7,6.42,1,Dedicated Desk,"Design, Marketing",Active,3.6
+M1801,20.0,Analyst,Finance,Monthly,8,208.94,7,8,3.25,3,Dedicated Desk,"Business, Marketing, Writing",Active,3.6
+M1802,35.0,Consultant,Design,Weekly,30,376.69,16,17,2.25,1,Hot Desk,"Art, Business, Photography",Expired,3.5
+M1803,34.0,Founder,Marketing,Daily,19,228.0,13,13,1.12,1,Dedicated Desk,Photography,Expired,3.5
+M1804,27.0,Student,Manufacturing,Monthly,1,168.56,6,5,1.71,5,Hot Desk,"Art, Design, Finance",Active,3.4
+M1805,22.0,Student,Design,Premium,25,1011.47,14,17,5.07,2,Dedicated Desk,,Active,4.3
+M1806,19.0,Founder,Finance,Monthly,5,399.14,8,8,5.82,1,Hot Desk,"Ai, Startups, Technology",Expired,3.7
+M1807,18.0,Developer,Marketing,Monthly,28,108.74,6,7,1.88,1,Dedicated Desk,"Photography, Startups, Technology",Active,2.2
+M1808,35.0,Developer,Manufacturing,Monthly,28,472.28,9,9,4.42,2,Hot Desk,"Business, Finance",Active,4.1
+M1809,21.0,Consultant,Marketing,Monthly,29,192.66,9,9,1.6,2,Hot Desk,"Finance, Photography",Active,4.6
+M1810,,Writer,Design,Monthly,17,4.99,13,16,0.5,4,Dedicated Desk,"Ai, Writing",Active,3.9
+M1811,27.0,Designer,Media,Monthly,10,23.73,8,6,0.7,0,Cabin,,Active,3.2
+M1812,42.0,Marketer,Media,Monthly,31,,11,10,5.39,3,Hot Desk,Startups,Expired,4.6
+M1813,42.0,Writer,Education,Monthly,20,0.0,7,8,0.5,0,Dedicated Desk,Ai,Active,3.1
+M1814,36.0,Marketer,Manufacturing,Premium,23,,7,7,4.16,3,Cabin,Startups,Expired,3.9
+M1815,50.0,Entrepreneur,Healthcare,Monthly,5,195.84,5,4,3.07,1,Dedicated Desk,"Design, Finance, Photography",Active,4.1
+M1816,22.0,Student,IT,Daily,22,,5,6,5.61,1,Dedicated Desk,Art,Active,4.9
+M1817,26.0,Marketer,Marketing,Weekly,21,246.19,9,7,2.83,4,Hot Desk,Design,Cancelled,4.5
+M1818,27.0,Founder,Manufacturing,Monthly,11,382.62,6,6,3.61,2,Hot Desk,Startups,Active,4.3
+M1819,23.0,Writer,Design,Monthly,27,322.2,10,11,3.02,2,Hot Desk,"Marketing, Photography",Active,4.8
+M1820,,Founder,Healthcare,Monthly,5,182.92,8,9,3.31,1,Meeting Room,"Marketing, Photography, Technology",Active,3.3
+M1821,29.0,Developer,Media,Monthly,26,380.39,8,8,2.5,1,Hot Desk,"Art, Marketing, Technology",Cancelled,5.0
+M1822,46.0,Student,E-commerce,Weekly,34,623.51,13,10,3.66,4,Hot Desk,Ai,Active,2.0
+M1823,29.0,Consultant,Consulting,Monthly,20,198.98,9,10,2.05,2,Hot Desk,Art,Active,5.0
+M1824,50.0,Developer,Finance,Monthly,4,444.16,7,8,4.83,1,Cabin,"Art, Photography",Expired,3.5
+M1825,46.0,Consultant,Healthcare,Monthly,20,326.76,10,9,2.79,2,Hot Desk,"Startups, Technology",Cancelled,4.4
+M1826,51.0,Analyst,Healthcare,Monthly,19,459.54,10,9,4.58,1,Cabin,Finance,Expired,5.0
+M1827,21.0,Entrepreneur,Finance,Weekly,20,108.43,7,7,1.41,0,Dedicated Desk,"Business, Startups",Active,4.5
+M1828,54.0,Consultant,Media,Monthly,10,,9,7,1.91,4,Cabin,"Art, Business, Finance",Active,4.4
+M1829,40.0,Writer,Finance,Monthly,22,,3,3,0.71,2,Meeting Room,Finance,Active,4.7
+M1830,54.0,Developer,Marketing,Premium,10,465.02,9,11,3.36,0,Dedicated Desk,"Art, Finance",Active,3.1
+M1831,31.0,Founder,Design,Monthly,20,194.17,5,4,3.25,0,Meeting Room,"Finance, Writing",Active,3.2
+M1832,53.0,Designer,Finance,Weekly,21,175.18,12,15,1.68,3,Meeting Room,"Art, Design",Active,4.3
+M1833,39.0,Founder,Consulting,Monthly,23,300.09,8,9,2.6,1,Hot Desk,Photography,Active,4.0
+M1834,20.0,Writer,Education,Monthly,28,26.95,3,3,1.1,3,Dedicated Desk,Art,Active,3.9
+M1835,33.0,Developer,Education,Weekly,31,177.39,2,2,5.16,1,Dedicated Desk,"Ai, Marketing, Photography",Expired,5.0
+M1836,23.0,Freelancer,Consulting,Premium,28,640.85,9,8,5.05,1,Cabin,Design,Active,4.9
+M1837,52.0,Developer,Consulting,Daily,28,444.79,12,15,2.5,1,Dedicated Desk,Art,Active,3.5
+M1838,29.0,Consultant,IT,Daily,31,286.39,8,6,2.17,2,Dedicated Desk,"Ai, Finance",Active,4.4
+M1839,26.0,Analyst,Education,Daily,9,0.0,11,11,0.58,2,Hot Desk,"Marketing, Technology",Expired,3.0
+M1840,38.0,Analyst,E-commerce,Weekly,11,234.55,7,7,4.49,3,Cabin,"Startups, Technology",Active,3.0
+M1841,33.0,Founder,E-commerce,Premium,19,95.16,10,8,1.28,2,Hot Desk,"Ai, Marketing, Technology",Expired,3.5
+M1842,21.0,Marketer,Manufacturing,Monthly,17,435.73,8,9,4.76,0,Dedicated Desk,"Design, Finance, Marketing",Expired,4.1
+M1843,48.0,Consultant,Healthcare,Weekly,25,88.86,9,9,0.69,3,Hot Desk,"Finance, Writing",Active,3.6
+M1844,49.0,Entrepreneur,IT,Monthly,1,65.47,6,6,1.06,2,Cabin,Technology,Active,
+M1845,45.0,Analyst,Consulting,Monthly,5,7.44,10,10,0.87,0,Cabin,"Art, Marketing, Writing",Active,4.1
+M1846,40.0,Marketer,Finance,Weekly,27,122.5,7,6,1.23,4,Hot Desk,"Business, Finance, Writing",Active,4.9
+M1847,32.0,Freelancer,Finance,Daily,29,320.23,3,2,10.0,1,Cabin,"Startups, Technology",Active,4.5
+M1848,38.0,Entrepreneur,Media,Monthly,11,60.79,6,5,2.28,2,Cabin,"Ai, Design, Finance",Active,3.4
+M1849,37.0,Freelancer,Media,Daily,11,430.36,9,11,4.03,2,Hot Desk,"Finance, Technology",Active,
+M1850,24.0,Designer,IT,Monthly,20,170.74,15,17,1.02,1,Dedicated Desk,,Active,3.5
+M1851,,Freelancer,Finance,Weekly,17,114.85,2,2,1.42,2,Hot Desk,Startups,Active,4.4
+M1852,27.0,Student,Healthcare,Monthly,6,488.09,7,7,7.97,1,Hot Desk,"Startups, Technology, Writing",Cancelled,3.8
+M1853,34.0,Developer,Education,Premium,18,279.46,8,8,2.35,4,Cabin,"Business, Marketing, Startups",Active,5.0
+M1854,23.0,Entrepreneur,Media,Daily,29,187.73,6,5,2.88,1,Hot Desk,Startups,Active,4.6
+M1855,21.0,Marketer,Marketing,Daily,26,147.08,7,5,3.51,1,Dedicated Desk,"Business, Finance, Technology",Active,3.6
+M1856,49.0,Freelancer,Healthcare,Premium,29,1343.54,14,15,7.3,0,Hot Desk,"Art, Photography",Active,3.8
+M1857,31.0,Entrepreneur,Marketing,Monthly,23,86.1,8,7,0.5,5,Hot Desk,Business,Active,5.0
+M1858,39.0,Student,Design,Monthly,31,641.53,8,9,5.38,0,Dedicated Desk,"Photography, Writing",Active,3.2
+M1859,37.0,Entrepreneur,Design,Daily,9,1168.14,14,12,6.13,2,Hot Desk,"Business, Finance, Technology",Cancelled,3.6
+M1860,45.0,Marketer,Media,Weekly,2,425.53,9,9,3.77,1,Meeting Room,Business,Active,3.6
+M1861,45.0,Consultant,Healthcare,Monthly,4,226.14,13,13,2.03,0,Hot Desk,"Art, Design, Writing",Active,3.3
+M1862,28.0,Writer,Healthcare,Premium,35,220.94,8,9,3.16,2,Dedicated Desk,Startups,Active,3.4
+M1863,49.0,Designer,Healthcare,Weekly,23,38.27,6,7,0.95,0,Cabin,Finance,Active,4.0
+M1864,31.0,Writer,Education,Monthly,9,0.0,5,5,0.5,2,Dedicated Desk,"Ai, Art, Writing",Cancelled,4.4
+M1865,48.0,Writer,Manufacturing,Monthly,30,382.73,7,5,2.9,2,Dedicated Desk,"Marketing, Startups, Writing",Active,3.0
+M1866,32.0,Freelancer,Healthcare,Daily,11,102.32,7,7,0.5,1,Hot Desk,Finance,Active,3.7
+M1867,22.0,Consultant,E-commerce,Weekly,21,214.65,7,6,1.64,1,Cabin,Startups,Active,3.5
+M1868,46.0,Founder,Consulting,Weekly,9,70.15,6,5,1.08,1,Dedicated Desk,Technology,Active,3.3
+M1869,19.0,Designer,Manufacturing,Monthly,4,96.74,8,9,2.02,1,Cabin,"Art, Finance",Active,4.8
+M1870,46.0,Freelancer,Media,Monthly,10,0.0,1,0,2.16,3,Hot Desk,"Business, Startups, Writing",Active,3.6
+M1871,19.0,Student,E-commerce,Monthly,8,178.31,15,12,0.84,2,Hot Desk,"Art, Business, Design",Active,3.1
+M1872,25.0,Developer,Marketing,Weekly,20,208.56,6,6,3.63,0,Hot Desk,"Ai, Art, Startups",Active,4.7
+M1873,,Founder,E-commerce,Monthly,1,310.65,5,5,5.88,2,Hot Desk,Ai,Active,5.0
+M1874,52.0,Marketer,Design,Monthly,9,90.97,7,8,0.95,2,Hot Desk,Design,Active,4.3
+M1875,33.0,Writer,E-commerce,Monthly,20,38.47,7,6,0.89,2,Hot Desk,Business,Active,3.4
+M1876,22.0,Writer,IT,Monthly,14,62.8,6,6,2.41,3,Hot Desk,"Art, Finance",Active,3.9
+M1877,26.0,Writer,Manufacturing,Weekly,23,51.26,7,8,0.5,3,Hot Desk,"Art, Design, Technology",Active,3.6
+M1878,51.0,Designer,Education,Monthly,23,161.21,8,9,2.46,0,Hot Desk,"Art, Design, Finance",Active,4.1
+M1879,44.0,Developer,Media,Monthly,34,299.63,5,4,5.38,2,Cabin,Finance,Active,4.6
+M1880,21.0,Student,IT,Monthly,30,0.0,11,12,0.9,2,Meeting Room,,Active,4.1
+M1881,32.0,Founder,Finance,Daily,8,525.15,6,6,6.99,3,Dedicated Desk,"Business, Photography, Technology",Active,4.1
+M1882,,Designer,Manufacturing,Monthly,25,175.17,8,7,1.79,0,Hot Desk,"Marketing, Photography, Startups",Active,3.7
+M1883,24.0,Consultant,Consulting,Monthly,22,152.39,12,10,2.01,1,Hot Desk,"Art, Photography",Active,4.6
+M1884,49.0,Marketer,Education,Weekly,21,92.94,9,10,1.52,2,Cabin,"Ai, Marketing, Startups",Expired,4.4
+M1885,40.0,Developer,Finance,Premium,28,484.11,10,9,4.36,3,Meeting Room,"Ai, Business, Design",Active,2.8
+M1886,24.0,Marketer,Consulting,Premium,6,222.54,5,4,2.72,0,Hot Desk,Business,Expired,2.9
+M1887,42.0,Student,Manufacturing,Daily,14,179.3,8,8,1.88,2,Hot Desk,Marketing,Active,3.9
+M1888,33.0,Developer,Finance,Monthly,29,99.56,10,8,1.27,1,Hot Desk,"Art, Marketing, Photography",Expired,4.8
+M1889,20.0,Developer,Media,Monthly,32,92.98,3,2,3.06,0,Hot Desk,Finance,Active,4.9
+M1890,,Founder,Education,Premium,2,223.91,5,5,6.16,1,Hot Desk,Art,Cancelled,4.6
+M1891,24.0,Consultant,E-commerce,Weekly,17,245.59,7,8,2.01,1,Dedicated Desk,"Design, Startups",Expired,4.0
+M1892,27.0,Analyst,Marketing,Weekly,10,231.99,11,13,2.66,2,Hot Desk,"Ai, Startups",Active,5.0
+M1893,50.0,Marketer,Finance,Monthly,6,33.91,6,5,0.6,0,Hot Desk,"Art, Business, Marketing",Expired,3.6
+M1894,44.0,Designer,Design,Weekly,2,386.84,10,9,2.63,0,Cabin,,Active,3.9
+M1895,22.0,Writer,Healthcare,Monthly,19,672.75,7,9,10.0,0,Cabin,"Finance, Marketing, Photography",Cancelled,3.1
+M1896,49.0,Analyst,E-commerce,Monthly,24,123.64,7,7,0.8,1,Hot Desk,"Ai, Business, Startups",Active,3.9
+M1897,39.0,Consultant,IT,Weekly,19,316.61,9,10,3.25,3,Cabin,Marketing,Active,3.5
+M1898,50.0,Student,Manufacturing,Monthly,13,260.96,11,9,1.6,4,Hot Desk,"Finance, Startups, Writing",Active,5.0
+M1899,45.0,Entrepreneur,Media,Premium,27,67.79,6,5,0.55,0,Hot Desk,"Marketing, Writing",Expired,5.0
+M1900,30.0,Analyst,Consulting,Monthly,23,213.05,12,11,1.78,3,Hot Desk,"Art, Writing",Cancelled,4.1
+M1901,37.0,Consultant,Manufacturing,Monthly,32,926.67,11,13,9.01,0,Hot Desk,Startups,Active,4.4
+M1902,37.0,Analyst,Finance,Weekly,13,183.1,6,7,3.21,2,Hot Desk,Design,Active,3.7
+M1903,44.0,Consultant,IT,Weekly,9,411.66,11,9,2.96,2,Dedicated Desk,"Finance, Writing",Active,2.3
+M1904,27.0,Student,E-commerce,Premium,16,79.71,10,11,0.88,2,Meeting Room,Design,Active,3.6
+M1905,30.0,Founder,Finance,Monthly,18,808.53,11,13,5.07,1,Hot Desk,"Business, Marketing, Technology",Cancelled,4.6
+M1906,27.0,Freelancer,Finance,Monthly,17,483.64,5,6,6.45,1,Hot Desk,Finance,Active,4.4
+M1907,28.0,Freelancer,Marketing,Premium,30,1306.37,13,13,6.28,5,Hot Desk,"Design, Photography",Active,3.8
+M1908,23.0,Analyst,Manufacturing,Daily,2,140.78,3,2,4.83,3,Hot Desk,"Art, Design",Active,4.6
+M1909,19.0,Developer,E-commerce,Monthly,19,100.98,6,7,1.17,0,Cabin,"Art, Finance",Cancelled,3.8
+M1910,52.0,Analyst,Healthcare,Weekly,16,31.9,8,7,0.93,0,Hot Desk,"Design, Finance",Active,3.3
+M1911,20.0,Designer,Finance,Daily,8,106.14,11,10,0.5,0,Dedicated Desk,"Art, Business, Design",Cancelled,4.6
+M1912,50.0,Analyst,Design,Monthly,23,20.56,5,4,1.03,0,Dedicated Desk,"Art, Marketing, Writing",Active,3.7
+M1913,18.0,Developer,Media,Monthly,29,351.74,7,7,3.13,2,Cabin,"Finance, Writing",Active,
+M1914,46.0,Consultant,Finance,Premium,20,44.69,10,8,1.01,0,Hot Desk,"Design, Writing",Active,2.7
+M1915,30.0,Freelancer,Healthcare,Weekly,3,393.43,6,6,5.24,1,Hot Desk,"Design, Startups",Expired,3.7
+M1916,,Student,IT,Premium,3,257.19,4,5,5.81,0,Hot Desk,"Art, Marketing, Technology",Active,4.5
+M1917,,Student,Design,Monthly,15,,10,10,5.58,2,Dedicated Desk,"Marketing, Photography, Technology",Active,4.4
+M1918,36.0,Founder,Education,Monthly,24,167.68,8,10,0.5,0,Dedicated Desk,"Art, Writing",Active,3.9
+M1919,34.0,Student,Media,Premium,11,311.79,9,11,2.96,2,Dedicated Desk,Finance,Active,4.3
+M1920,37.0,Writer,Manufacturing,Monthly,11,213.09,7,8,2.71,1,Hot Desk,Design,Expired,4.2
+M1921,32.0,Analyst,Finance,Monthly,31,244.6,6,6,5.48,3,Hot Desk,Marketing,Expired,3.1
+M1922,37.0,Writer,E-commerce,Weekly,1,33.76,6,7,0.57,0,Dedicated Desk,Business,Active,3.8
+M1923,48.0,Marketer,Media,Weekly,3,330.4,10,10,2.69,0,Hot Desk,Writing,Active,4.3
+M1924,34.0,Marketer,Manufacturing,Premium,6,63.08,4,3,0.55,0,Meeting Room,"Art, Startups, Writing",Active,4.5
+M1925,31.0,Writer,Manufacturing,Monthly,35,344.5,5,6,4.94,1,Cabin,"Marketing, Photography, Technology",Active,4.1
+M1926,22.0,Consultant,Finance,Weekly,18,25.03,7,7,0.5,3,Hot Desk,"Marketing, Photography, Writing",Expired,3.7
+M1927,31.0,Consultant,E-commerce,Weekly,6,401.4,7,8,8.88,3,Dedicated Desk,Art,Active,3.2
+M1928,22.0,Developer,Healthcare,Monthly,11,288.49,7,6,3.68,2,Hot Desk,"Ai, Marketing, Photography",Cancelled,4.6
+M1929,24.0,Writer,Finance,Monthly,34,111.59,6,5,2.41,1,Meeting Room,,Active,4.5
+M1930,53.0,Freelancer,Education,Weekly,25,335.35,12,14,1.43,7,Dedicated Desk,"Art, Marketing",Active,4.8
+M1931,21.0,Freelancer,Manufacturing,Monthly,8,388.59,6,6,5.65,1,Hot Desk,"Design, Technology",Active,
+M1932,35.0,Student,Healthcare,Monthly,9,47.28,10,10,0.58,2,Dedicated Desk,"Finance, Photography",Active,4.2
+M1933,48.0,Freelancer,Design,Monthly,3,0.0,5,6,0.5,2,Hot Desk,"Art, Startups",Cancelled,3.6
+M1934,53.0,Freelancer,Design,Weekly,28,313.3,6,6,3.54,2,Hot Desk,"Business, Technology, Writing",Expired,4.1
+M1935,23.0,Developer,Consulting,Monthly,5,216.9,11,8,2.27,2,Hot Desk,Art,Active,5.0
+M1936,24.0,Founder,Education,Weekly,11,73.39,0,0,3.12,0,Hot Desk,"Ai, Art, Photography",Cancelled,4.7
+M1937,31.0,Consultant,Finance,Monthly,13,220.33,6,4,2.8,1,Hot Desk,"Art, Finance",Active,3.6
+M1938,38.0,Marketer,Healthcare,Monthly,22,827.32,13,13,3.91,1,Meeting Room,"Finance, Marketing, Writing",Active,3.9
+M1939,53.0,Freelancer,Manufacturing,Monthly,22,0.0,0,0,2.41,2,Dedicated Desk,"Ai, Art, Business",Expired,3.8
+M1940,25.0,Consultant,Finance,Weekly,28,224.0,12,11,1.77,0,Meeting Room,,Active,4.2
+M1941,24.0,Consultant,Education,Premium,11,289.32,8,10,2.48,0,Hot Desk,Startups,Active,3.0
+M1942,27.0,Entrepreneur,Marketing,Daily,14,225.43,5,4,4.37,1,Cabin,"Startups, Technology",Expired,
+M1943,50.0,Analyst,Finance,Monthly,14,93.34,2,2,4.59,0,Dedicated Desk,"Ai, Art",Active,2.6
+M1944,19.0,Analyst,Media,Premium,2,239.04,8,8,3.23,3,Dedicated Desk,"Startups, Technology",Active,2.9
+M1945,32.0,Developer,Education,Monthly,26,0.0,4,3,0.5,2,Cabin,"Marketing, Technology",Expired,5.0
+M1946,22.0,Freelancer,Finance,Premium,19,122.13,3,3,2.97,4,Dedicated Desk,"Ai, Finance",Active,3.8
+M1947,23.0,Student,Education,Monthly,17,29.27,7,6,0.5,1,Dedicated Desk,"Business, Writing",Expired,5.0
+M1948,51.0,Entrepreneur,Manufacturing,Monthly,35,356.44,10,10,4.75,1,Meeting Room,,Expired,3.5
+M1949,18.0,Analyst,Manufacturing,Monthly,7,653.96,14,16,4.31,1,Hot Desk,"Marketing, Startups, Technology",Active,2.6
+M1950,29.0,Developer,Healthcare,Monthly,34,,5,5,1.11,3,Hot Desk,"Business, Photography, Startups",Active,3.4
+M1951,51.0,Entrepreneur,Marketing,Weekly,24,275.64,6,5,3.81,2,Meeting Room,"Marketing, Writing",Expired,5.0
+M1952,40.0,Designer,Consulting,Monthly,8,331.14,9,10,2.62,6,Meeting Room,Finance,Active,3.1
+M1953,20.0,Freelancer,Finance,Weekly,24,54.0,6,7,1.31,2,Dedicated Desk,"Art, Design, Writing",Active,5.0
+M1954,35.0,Marketer,Media,Premium,27,523.32,12,12,3.76,0,Cabin,"Photography, Startups, Technology",Active,4.3
+M1955,,Consultant,Media,Weekly,13,535.42,7,7,6.79,3,Meeting Room,"Art, Photography, Writing",Active,4.2
+M1956,32.0,Analyst,E-commerce,Weekly,13,139.35,9,8,1.71,1,Dedicated Desk,"Design, Writing",Active,3.6
+M1957,,Consultant,Education,Premium,30,406.25,11,10,3.26,1,Hot Desk,Marketing,Expired,3.5
+M1958,37.0,Freelancer,E-commerce,Weekly,6,137.19,10,10,1.04,3,Dedicated Desk,"Design, Marketing",Active,4.5
+M1959,42.0,Student,Media,Monthly,1,158.63,10,8,1.42,3,Hot Desk,"Business, Design, Technology",Active,
+M1960,24.0,Designer,Consulting,Monthly,24,223.39,9,10,2.51,2,Hot Desk,"Design, Writing",Cancelled,4.2
+M1961,,Analyst,Finance,Weekly,32,26.99,4,3,1.26,1,Meeting Room,"Business, Finance",Active,4.6
+M1962,54.0,Founder,Media,Weekly,18,35.27,8,6,1.18,3,Cabin,Finance,Active,3.8
+M1963,23.0,Writer,Consulting,Monthly,5,60.99,8,8,0.9,1,Cabin,Business,Cancelled,5.0
+M1964,48.0,Entrepreneur,Education,Weekly,19,716.78,9,7,5.79,3,Dedicated Desk,Ai,Active,4.3
+M1965,48.0,Developer,E-commerce,Weekly,9,484.76,9,9,4.43,0,Hot Desk,"Ai, Art, Finance",Active,5.0
+M1966,45.0,Founder,IT,Daily,29,209.96,5,5,2.45,1,Dedicated Desk,,Expired,3.4
+M1967,31.0,Freelancer,E-commerce,Monthly,22,134.12,3,2,4.65,0,Dedicated Desk,Startups,Active,4.1
+M1968,,Designer,Media,Weekly,12,341.38,9,8,4.92,1,Dedicated Desk,"Business, Startups",Active,4.9
+M1969,49.0,Consultant,Finance,Daily,22,0.0,2,1,2.15,0,Hot Desk,Technology,Expired,4.2
+M1970,23.0,Writer,IT,Monthly,24,0.0,2,2,0.99,3,Cabin,Finance,Active,4.5
+M1971,48.0,Marketer,E-commerce,Monthly,24,220.46,6,5,3.28,4,Hot Desk,"Ai, Business",Expired,3.4
+M1972,,Analyst,Education,Daily,13,426.61,8,9,5.83,2,Hot Desk,Business,Active,3.8
+M1973,43.0,Developer,Marketing,Weekly,20,281.33,4,4,4.17,0,Dedicated Desk,"Photography, Startups",Expired,3.5
+M1974,30.0,Designer,IT,Premium,2,477.47,7,6,6.59,4,Meeting Room,Finance,Active,4.0
+M1975,38.0,Student,Manufacturing,Monthly,15,469.81,7,5,4.87,2,Hot Desk,Finance,Active,4.0
+M1976,19.0,Writer,Healthcare,Monthly,14,737.49,7,6,9.55,1,Hot Desk,"Ai, Design, Writing",Active,3.7
+M1977,52.0,Writer,Manufacturing,Monthly,19,227.31,7,6,3.43,2,Meeting Room,"Finance, Technology, Writing",Active,4.5
+M1978,30.0,Analyst,Finance,Weekly,34,0.0,2,1,1.96,1,Meeting Room,"Design, Marketing, Photography",Active,3.4
+M1979,20.0,Consultant,Education,Premium,34,235.6,4,5,4.38,0,Hot Desk,"Business, Finance",Expired,2.6
+M1980,,Developer,Media,Premium,17,763.94,11,9,5.99,2,Cabin,"Ai, Photography, Writing",Expired,3.7
+M1981,42.0,Marketer,Media,Premium,23,411.56,13,12,2.98,2,Meeting Room,Business,Active,5.0
+M1982,41.0,Student,E-commerce,Weekly,4,,8,9,4.95,2,Hot Desk,"Ai, Art, Finance",Expired,
+M1983,20.0,Writer,Manufacturing,Weekly,17,214.37,9,11,1.8,1,Cabin,"Design, Startups, Technology",Active,3.5
+M1984,45.0,Writer,Consulting,Weekly,25,695.04,13,13,4.85,3,Hot Desk,"Marketing, Startups, Writing",Active,4.4
+M1985,41.0,Founder,Finance,Weekly,24,1013.32,8,8,10.0,3,Cabin,Marketing,Active,4.0
+M1986,47.0,Entrepreneur,Design,Weekly,34,283.31,14,11,1.81,0,Hot Desk,Business,Expired,4.4
+M1987,48.0,Entrepreneur,Manufacturing,Monthly,17,218.33,6,7,3.13,5,Dedicated Desk,,Active,4.7
+M1988,25.0,Student,Healthcare,Weekly,32,89.77,4,4,3.98,4,Cabin,Writing,Active,4.2
+M1989,25.0,Marketer,Consulting,Premium,35,365.83,8,8,2.35,2,Hot Desk,Technology,Active,
+M1990,52.0,Marketer,Healthcare,Daily,21,200.42,11,10,1.91,1,Cabin,"Art, Business, Marketing",Active,5.0
+M1991,37.0,Freelancer,IT,Daily,4,293.41,8,8,2.69,0,Hot Desk,"Finance, Startups, Technology",Active,
+M1992,34.0,Freelancer,Marketing,Premium,14,598.56,14,16,5.46,0,Hot Desk,"Design, Finance, Marketing",Active,4.2
+M1993,28.0,Developer,Consulting,Monthly,27,151.14,8,6,0.61,2,Meeting Room,"Business, Finance, Technology",Active,4.1
+M1994,41.0,Designer,Media,Monthly,21,131.92,9,9,1.22,1,Meeting Room,Business,Active,3.7
+M1995,45.0,Consultant,Finance,Monthly,33,237.22,9,7,2.3,3,Cabin,"Design, Finance, Technology",Active,3.2
+M1996,18.0,Entrepreneur,Education,Weekly,29,512.29,10,11,5.04,3,Meeting Room,"Art, Startups",Active,4.6
+M1997,38.0,Student,Consulting,Weekly,3,185.14,7,6,2.68,4,Hot Desk,"Photography, Writing",Cancelled,5.0
+M1998,54.0,Founder,Manufacturing,Monthly,31,109.13,5,6,1.54,1,Dedicated Desk,"Art, Finance",Active,
+M1999,28.0,Freelancer,E-commerce,Monthly,13,448.34,6,6,7.05,5,Meeting Room,"Ai, Finance",Active,4.5
+M2000,28.0,Consultant,IT,Monthly,29,142.13,3,3,3.07,3,Meeting Room,"Finance, Startups, Technology",Active,3.5

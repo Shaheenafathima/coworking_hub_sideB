@@ -1,0 +1,373 @@
+inventory_record_id,facility_id,facility_name,facility_category,facility_location,workspace_id,total_quantity,working_quantity,damaged_quantity,unavailable_quantity,minimum_required_quantity,stock_quantity,minimum_stock_level,reorder_quantity,unit_replacement_cost_inr,maintenance_cost_inr,daily_operating_cost_inr,last_maintenance_date,next_maintenance_due_date,maintenance_status,condition_status,supplier_lead_time_days,last_inspection_date,inspection_frequency_days,reported_issue_count_30d,record_date,data_origin,related_utilization_30d,avg_daily_demand_30d,recommended_action
+INV0001,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,0.0,,2025-06-21,2025-12-18,Good,Good,14,2025-10-22,30,0,2025-10-31,Synthetic,0.3911,,No Action
+INV0002,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,0.0,,2025-06-21,2025-12-18,Good,Good,14,2025-11-23,30,0,2025-11-30,Synthetic,0.4357,,No Action
+INV0003,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,1500.0,,2025-12-18,2026-06-16,Good,Good,14,2025-12-25,30,0,2025-12-31,Synthetic,0.4424,,No Action
+INV0004,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,1048.0,,2025-12-18,2026-06-16,Good,Good,14,2026-01-25,30,1,2026-01-31,Synthetic,0.4063,,No Action
+INV0005,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,0.0,,2025-12-18,2026-06-16,Good,Good,14,2026-02-22,30,0,2026-02-28,Synthetic,0.4305,,No Action
+INV0006,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,38,0,2,35,,,0,8500,4811.0,,2025-12-18,2026-06-16,Under Repair,Fair,14,2026-03-22,30,1,2026-03-31,Synthetic,0.4537,,No Action
+INV0007,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,0.0,,2025-12-18,2026-06-16,Good,Good,14,2026-04-19,30,0,2026-04-30,Synthetic,0.4318,,No Action
+INV0008,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,1588.0,,2025-12-18,2026-06-16,Good,Good,14,2026-05-19,30,1,2026-05-31,Synthetic,0.4126,,No Action
+INV0009,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,39,0,1,35,,,0,8500,4905.0,,2025-12-18,2026-06-16,Under Repair,Fair,14,2026-06-18,30,2,2026-06-30,Synthetic,0.4592,,No Action
+INV0010,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,3298.0,,2026-07-01,2026-12-28,Good,Good,14,2026-07-19,30,1,2026-07-31,Synthetic,0.4695,,No Action
+INV0011,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,0.0,,2026-07-01,2026-12-28,Good,Good,14,2026-08-19,30,0,2026-08-31,Synthetic,0.4568,,No Action
+INV0012,FAC001,Hot Desk Table,Furniture,Open Floor A,,40,40,0,0,35,,,0,8500,1794.0,,2026-07-01,2026-12-28,Good,Good,14,2026-09-18,30,1,2026-09-30,Synthetic,0.461,,No Action
+INV0013,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,40,0,0,35,,,0,9500,0.0,,2025-09-24,2026-03-23,Good,Good,14,2025-10-06,30,0,2025-10-31,Synthetic,0.3911,,No Action
+INV0014,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,38,0,2,35,,,0,9500,6626.0,,2025-09-24,2026-03-23,Under Repair,Fair,14,2025-11-04,30,3,2025-11-30,Synthetic,0.4357,,Inspect
+INV0015,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,35,5,5,35,,,5,9500,7491.0,,2025-09-24,2026-03-23,Under Repair,Fair,14,2025-12-06,30,4,2025-12-31,Synthetic,0.4424,,Replace
+INV0016,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,40,0,0,35,,,0,9500,5298.0,,2025-09-24,2026-03-23,Good,Fair,14,2026-01-07,30,2,2026-01-31,Synthetic,0.4063,,No Action
+INV0017,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,40,0,0,35,,,0,9500,1251.0,,2025-09-24,2026-03-23,Good,Good,14,2026-02-05,30,1,2026-02-28,Synthetic,0.4305,,No Action
+INV0018,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,40,0,0,35,,,0,9500,2424.0,,2026-03-29,2026-09-25,Good,Good,14,2026-03-08,30,1,2026-03-31,Synthetic,0.4537,,No Action
+INV0019,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,40,0,0,35,,,0,9500,9972.0,,2026-03-29,2026-09-25,Good,Fair,14,2026-04-07,30,2,2026-04-30,Synthetic,0.4318,,No Action
+INV0020,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,40,0,0,35,,,0,9500,2131.0,,2026-03-29,2026-09-25,Good,Good,14,2026-05-05,30,1,2026-05-31,Synthetic,0.4126,,No Action
+INV0021,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,35,0,5,35,,,0,9500,7456.0,,2026-03-29,2026-09-25,Under Repair,Fair,14,2026-06-02,30,2,2026-06-30,Synthetic,0.4592,,No Action
+INV0022,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,37,3,3,35,,,3,9500,4326.0,,2026-03-29,2026-09-25,Under Repair,Fair,14,2026-07-03,30,3,2026-07-31,Synthetic,0.4695,,Replace
+INV0023,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,37,3,3,35,,,3,9500,1425.0,,2026-03-29,2026-09-25,Under Repair,Fair,14,2026-08-03,30,1,2026-08-31,Synthetic,0.4568,,Replace
+INV0024,FAC002,Hot Desk Ergonomic Chair,Furniture,Open Floor A,,40,40,0,0,35,,,0,9500,1200.0,,2026-09-25,2027-03-24,Good,Good,14,2026-09-04,30,0,2026-09-30,Synthetic,0.461,,No Action
+INV0025,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,0.0,,2025-05-14,2025-11-10,Due Soon,Good,21,2025-10-04,30,0,2025-10-31,Synthetic,0.5413,,Schedule Maintenance
+INV0026,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,1500.0,,2025-11-10,2026-05-09,Good,Good,21,2025-11-05,30,0,2025-11-30,Synthetic,0.5623,,No Action
+INV0027,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,0.0,,2025-11-10,2026-05-09,Good,Good,21,2025-12-06,30,0,2025-12-31,Synthetic,0.5852,,No Action
+INV0028,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,0.0,,2025-11-10,2026-05-09,Good,Good,21,2026-01-07,30,0,2026-01-31,Synthetic,0.5485,,No Action
+INV0029,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,29,1,1,28,,,1,14000,2027.0,,2025-11-10,2026-05-09,Under Repair,Fair,21,2026-02-06,30,2,2026-02-28,Synthetic,0.6081,,Replace
+INV0030,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,0.0,,2025-11-10,2026-05-09,Good,Good,21,2026-03-08,30,0,2026-03-31,Synthetic,0.6283,,No Action
+INV0031,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,3586.0,,2025-11-10,2026-05-09,Due Soon,Good,21,2026-04-06,30,1,2026-04-30,Synthetic,0.5458,,Schedule Maintenance
+INV0032,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,1500.0,,2026-05-09,2026-11-05,Good,Good,21,2026-05-07,30,0,2026-05-31,Synthetic,0.5348,,No Action
+INV0033,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,0.0,,2026-05-09,2026-11-05,Good,Good,21,2026-06-08,30,0,2026-06-30,Synthetic,0.6499,,No Action
+INV0034,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,0.0,,2026-05-09,2026-11-05,Good,Good,21,2026-07-08,30,0,2026-07-31,Synthetic,0.6575,,No Action
+INV0035,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,0.0,,2026-05-09,2026-11-05,Good,Good,21,2026-08-09,30,0,2026-08-31,Synthetic,0.636,,No Action
+INV0036,FAC003,Dedicated Desk,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,14000,0.0,,2026-05-09,2026-11-05,Good,Good,21,2026-09-10,30,0,2026-09-30,Synthetic,0.6475,,No Action
+INV0037,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,0.0,,2025-06-24,2025-12-21,Good,Good,14,2025-10-29,30,0,2025-10-31,Synthetic,0.5413,,No Action
+INV0038,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,0.0,,2025-06-24,2025-12-21,Good,Good,14,2025-11-26,30,0,2025-11-30,Synthetic,0.5623,,No Action
+INV0039,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,1000.0,,2025-12-21,2026-06-19,Good,Good,14,2025-12-28,30,0,2025-12-31,Synthetic,0.5852,,No Action
+INV0040,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,0.0,,2025-12-21,2026-06-19,Good,Good,14,2026-01-26,30,0,2026-01-31,Synthetic,0.5485,,No Action
+INV0041,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,0.0,,2025-12-21,2026-06-19,Good,Good,14,2026-02-27,30,0,2026-02-28,Synthetic,0.6081,,No Action
+INV0042,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,0.0,,2025-12-21,2026-06-19,Good,Good,14,2026-03-28,30,0,2026-03-31,Synthetic,0.6283,,No Action
+INV0043,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,0.0,,2025-12-21,2026-06-19,Good,Good,14,2026-04-27,30,0,2026-04-30,Synthetic,0.5458,,No Action
+INV0044,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,0.0,,2025-12-21,2026-06-19,Good,Good,14,2026-05-25,30,0,2026-05-31,Synthetic,0.5348,,No Action
+INV0045,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,1000.0,,2026-06-19,2026-12-16,Good,Good,14,2026-06-23,30,0,2026-06-30,Synthetic,0.6499,,No Action
+INV0046,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,600.0,,2026-06-19,2026-12-16,Good,Good,14,2026-07-25,30,1,2026-07-31,Synthetic,0.6575,,No Action
+INV0047,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,1018.0,,2026-06-19,2026-12-16,Good,Good,14,2026-08-23,30,1,2026-08-31,Synthetic,0.636,,No Action
+INV0048,FAC004,Dedicated Desk Ergonomic Chair,Furniture,Dedicated Zone B,,30,30,0,0,28,,,0,12000,0.0,,2026-06-19,2026-12-16,Good,Good,14,2026-09-24,30,0,2026-09-30,Synthetic,0.6475,,No Action
+INV0049,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2025-05-23,2026-05-23,Good,Good,21,2025-09-26,60,0,2025-10-31,Synthetic,0.2387,,No Action
+INV0050,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2025-05-23,2026-05-23,Good,Good,21,2025-11-25,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0051,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2025-05-23,2026-05-23,Good,Good,21,2025-11-25,60,0,2025-12-31,Synthetic,0.2649,,No Action
+INV0052,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2025-05-23,2026-05-23,Good,Good,21,2026-01-22,60,0,2026-01-31,Synthetic,0.2438,,No Action
+INV0053,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2025-05-23,2026-05-23,Good,Good,21,2026-01-22,60,0,2026-02-28,Synthetic,0.2649,,No Action
+INV0054,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2025-05-23,2026-05-23,Good,Good,21,2026-03-24,60,0,2026-03-31,Synthetic,0.2818,,No Action
+INV0055,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2025-05-23,2026-05-23,Good,Good,21,2026-03-24,60,0,2026-04-30,Synthetic,0.2467,,No Action
+INV0056,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,2000.0,,2026-05-23,2027-05-23,Good,Good,21,2026-05-23,60,0,2026-05-31,Synthetic,0.2426,,No Action
+INV0057,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2026-05-23,2027-05-23,Good,Good,21,2026-05-23,60,0,2026-06-30,Synthetic,0.2821,,No Action
+INV0058,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2026-05-23,2027-05-23,Good,Good,21,2026-07-23,60,0,2026-07-31,Synthetic,0.2946,,No Action
+INV0059,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2026-05-23,2027-05-23,Good,Good,21,2026-07-23,60,0,2026-08-31,Synthetic,0.2798,,No Action
+INV0060,FAC005,Meeting Room Table,Furniture,Meeting Block,,8,8,0,0,6,,,0,45000,0.0,,2026-05-23,2027-05-23,Good,Good,21,2026-09-19,60,0,2026-09-30,Synthetic,0.2875,,No Action
+INV0061,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,0.0,,2025-10-01,2026-03-30,Good,Good,10,2025-10-26,60,0,2025-10-31,Synthetic,0.2387,,No Additional Purchase
+INV0062,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,0.0,,2025-10-01,2026-03-30,Good,Good,10,2025-10-26,60,0,2025-11-30,Synthetic,0.2452,,No Additional Purchase
+INV0063,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,0.0,,2025-10-01,2026-03-30,Good,Good,10,2025-12-23,60,0,2025-12-31,Synthetic,0.2649,,No Additional Purchase
+INV0064,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,61,0,3,36,,,0,7500,1839.0,,2025-10-01,2026-03-30,Under Repair,Fair,10,2025-12-23,60,1,2026-01-31,Synthetic,0.2438,,No Additional Purchase
+INV0065,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,4894.0,,2025-10-01,2026-03-30,Good,Fair,10,2026-02-20,60,2,2026-02-28,Synthetic,0.2649,,No Additional Purchase
+INV0066,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,6293.0,,2026-03-30,2026-09-26,Good,Fair,10,2026-02-20,60,2,2026-03-31,Synthetic,0.2818,,No Additional Purchase
+INV0067,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,0.0,,2026-03-30,2026-09-26,Good,Good,10,2026-04-19,60,0,2026-04-30,Synthetic,0.2467,,No Additional Purchase
+INV0068,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,375.0,,2026-03-30,2026-09-26,Good,Good,10,2026-04-19,60,1,2026-05-31,Synthetic,0.2426,,No Additional Purchase
+INV0069,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,0.0,,2026-03-30,2026-09-26,Good,Good,10,2026-06-18,60,0,2026-06-30,Synthetic,0.2821,,No Additional Purchase
+INV0070,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,0.0,,2026-03-30,2026-09-26,Good,Good,10,2026-06-18,60,0,2026-07-31,Synthetic,0.2946,,No Additional Purchase
+INV0071,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,0.0,,2026-03-30,2026-09-26,Good,Good,10,2026-08-18,60,0,2026-08-31,Synthetic,0.2798,,No Additional Purchase
+INV0072,FAC006,Meeting Room Chair,Furniture,Meeting Block,,64,64,0,0,36,,,0,7500,0.0,,2026-03-30,2026-09-26,Overdue,Good,10,2026-08-18,60,0,2026-09-30,Synthetic,0.2875,,Schedule Maintenance
+INV0073,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2025-06-14,2026-06-14,Good,Good,21,2025-09-24,60,0,2025-10-31,Synthetic,0.271,,No Additional Purchase
+INV0074,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2025-06-14,2026-06-14,Good,Good,21,2025-11-22,60,0,2025-11-30,Synthetic,0.2784,,No Additional Purchase
+INV0075,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2025-06-14,2026-06-14,Good,Good,21,2025-11-22,60,0,2025-12-31,Synthetic,0.2958,,No Additional Purchase
+INV0076,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2025-06-14,2026-06-14,Good,Good,21,2026-01-21,60,0,2026-01-31,Synthetic,0.2623,,No Additional Purchase
+INV0077,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2025-06-14,2026-06-14,Good,Good,21,2026-01-21,60,0,2026-02-28,Synthetic,0.2933,,No Additional Purchase
+INV0078,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2025-06-14,2026-06-14,Good,Good,21,2026-03-23,60,0,2026-03-31,Synthetic,0.3125,,No Additional Purchase
+INV0079,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2025-06-14,2026-06-14,Good,Good,21,2026-03-23,60,0,2026-04-30,Synthetic,0.2704,,No Additional Purchase
+INV0080,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2025-06-14,2026-06-14,Due Soon,Good,21,2026-05-20,60,0,2026-05-31,Synthetic,0.2601,,Schedule Maintenance
+INV0081,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,1500.0,,2026-06-14,2027-06-14,Good,Good,21,2026-05-20,60,0,2026-06-30,Synthetic,0.3157,,No Additional Purchase
+INV0082,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2026-06-14,2027-06-14,Good,Good,21,2026-07-18,60,0,2026-07-31,Synthetic,0.3256,,No Additional Purchase
+INV0083,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2026-06-14,2027-06-14,Good,Good,21,2026-07-18,60,0,2026-08-31,Synthetic,0.3139,,No Additional Purchase
+INV0084,FAC007,Cabin Desk,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,16000,0.0,,2026-06-14,2027-06-14,Good,Good,21,2026-09-16,60,0,2026-09-30,Synthetic,0.3194,,No Additional Purchase
+INV0085,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2025-08-08,2026-02-04,Good,Good,14,2025-10-07,60,0,2025-10-31,Synthetic,0.271,,No Additional Purchase
+INV0086,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2025-08-08,2026-02-04,Good,Good,14,2025-10-07,60,0,2025-11-30,Synthetic,0.2784,,No Additional Purchase
+INV0087,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2025-08-08,2026-02-04,Good,Good,14,2025-12-04,60,0,2025-12-31,Synthetic,0.2958,,No Additional Purchase
+INV0088,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2025-08-08,2026-02-04,Due Soon,Good,14,2025-12-04,60,0,2026-01-31,Synthetic,0.2623,,Schedule Maintenance
+INV0089,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,800.0,,2026-02-23,2026-08-22,Good,Good,14,2026-02-02,60,0,2026-02-28,Synthetic,0.2933,,No Additional Purchase
+INV0090,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2026-02-23,2026-08-22,Good,Good,14,2026-02-02,60,0,2026-03-31,Synthetic,0.3125,,No Additional Purchase
+INV0091,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2026-02-23,2026-08-22,Good,Good,14,2026-04-04,60,0,2026-04-30,Synthetic,0.2704,,No Additional Purchase
+INV0092,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2026-02-23,2026-08-22,Good,Good,14,2026-04-04,60,0,2026-05-31,Synthetic,0.2601,,No Additional Purchase
+INV0093,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2026-02-23,2026-08-22,Good,Good,14,2026-06-01,60,0,2026-06-30,Synthetic,0.3157,,No Additional Purchase
+INV0094,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,4059.0,,2026-02-23,2026-08-22,Good,Good,14,2026-07-29,60,1,2026-07-31,Synthetic,0.3256,,No Additional Purchase
+INV0095,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,800.0,,2026-08-22,2027-02-18,Good,Good,14,2026-07-29,60,0,2026-08-31,Synthetic,0.3139,,No Additional Purchase
+INV0096,FAC008,Cabin Ergonomic Chair,Furniture,Private Cabin Wing,,12,12,0,0,8,,,0,12000,0.0,,2026-08-22,2027-02-18,Good,Good,14,2026-09-28,60,0,2026-09-30,Synthetic,0.3194,,No Additional Purchase
+INV0097,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,3763.0,150.0,2025-10-10,2026-01-08,Good,Good,7,2025-10-23,30,1,2025-10-31,Synthetic,0.4662,,No Action
+INV0098,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,3804.0,150.0,2025-10-10,2026-01-08,Good,Fair,7,2025-11-20,30,4,2025-11-30,Synthetic,0.499,,Inspect
+INV0099,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,853.0,150.0,2025-10-10,2026-01-08,Due Soon,Fair,7,2025-12-18,30,4,2025-12-31,Synthetic,0.5138,,Schedule Maintenance
+INV0100,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,2994.0,150.0,2026-01-08,2026-04-08,Good,Fair,7,2026-01-19,30,3,2026-01-31,Synthetic,0.4774,,Inspect
+INV0101,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,818.0,150.0,2026-01-08,2026-04-08,Good,Fair,7,2026-02-17,30,3,2026-02-28,Synthetic,0.5193,,Inspect
+INV0102,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,2730.0,150.0,2026-01-08,2026-04-08,Due Soon,Fair,7,2026-03-21,30,4,2026-03-31,Synthetic,0.541,,Schedule Maintenance
+INV0103,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,4158.0,150.0,2026-04-08,2026-07-07,Good,Good,7,2026-04-18,30,1,2026-04-30,Synthetic,0.4888,,No Action
+INV0104,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,0.0,150.0,2026-04-08,2026-07-07,Good,Good,7,2026-05-20,30,0,2026-05-31,Synthetic,0.4737,,No Action
+INV0105,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,6913.0,150.0,2026-04-08,2026-07-07,Due Soon,Fair,7,2026-06-18,30,3,2026-06-30,Synthetic,0.5546,,Schedule Maintenance
+INV0106,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,3469.0,150.0,2026-07-12,2026-10-10,Good,Fair,7,2026-07-17,30,2,2026-07-31,Synthetic,0.5635,,No Action
+INV0107,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,2396.0,150.0,2026-07-12,2026-10-10,Good,Fair,7,2026-08-16,30,4,2026-08-31,Synthetic,0.5464,,Inspect
+INV0108,FAC009,Wi-Fi Access Point - Open Floor,Internet,Open Floor A / Dedicated Zone B,,6,6,0,0,5,,,0,12000,931.0,150.0,2026-07-12,2026-10-10,Due Soon,Fair,7,2026-09-15,30,2,2026-09-30,Synthetic,0.5543,,Schedule Maintenance
+INV0109,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,0.0,100.0,2025-08-17,2025-11-15,Due Soon,Good,7,2025-10-06,30,0,2025-10-31,Synthetic,0.2549,,Schedule Maintenance
+INV0110,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,3572.0,100.0,2025-11-23,2026-02-21,Good,Fair,7,2025-11-07,30,3,2025-11-30,Synthetic,0.2618,,Inspect
+INV0111,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,0.0,100.0,2025-11-23,2026-02-21,Good,Good,7,2025-12-05,30,0,2025-12-31,Synthetic,0.2804,,No Action
+INV0112,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,0.0,100.0,2025-11-23,2026-02-21,Good,Good,7,2026-01-06,30,0,2026-01-31,Synthetic,0.253,,No Action
+INV0113,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,3012.0,100.0,2026-02-21,2026-05-22,Good,Good,7,2026-02-07,30,1,2026-02-28,Synthetic,0.2791,,No Action
+INV0114,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,0.0,100.0,2026-02-21,2026-05-22,Good,Good,7,2026-03-08,30,0,2026-03-31,Synthetic,0.2972,,No Action
+INV0115,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,0.0,100.0,2026-02-21,2026-05-22,Good,Good,7,2026-04-08,30,0,2026-04-30,Synthetic,0.2586,,No Action
+INV0116,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,1800.0,100.0,2026-05-29,2026-08-27,Good,Good,7,2026-05-09,30,0,2026-05-31,Synthetic,0.2513,,No Action
+INV0117,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,0.0,100.0,2026-05-29,2026-08-27,Good,Good,7,2026-06-10,30,0,2026-06-30,Synthetic,0.2989,,No Action
+INV0118,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,1676.0,100.0,2026-05-29,2026-08-27,Good,Fair,7,2026-07-12,30,3,2026-07-31,Synthetic,0.3101,,Inspect
+INV0119,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,1800.0,100.0,2026-08-27,2026-11-25,Good,Good,7,2026-08-09,30,0,2026-08-31,Synthetic,0.2968,,No Action
+INV0120,FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,Meeting Block / Cabin Wing,,4,4,0,0,3,,,0,12000,0.0,100.0,2026-08-27,2026-11-25,Good,Good,7,2026-09-09,30,1,2026-09-30,Synthetic,0.3035,,No Action
+INV0121,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,3000.0,360.0,2025-10-03,2026-01-01,Good,Good,10,2025-10-04,30,0,2025-10-31,Synthetic,0.3605,,No Action
+INV0122,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,0.0,360.0,2025-10-03,2026-01-01,Good,Good,10,2025-11-05,30,0,2025-11-30,Synthetic,0.3804,,No Action
+INV0123,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,0.0,360.0,2025-10-03,2026-01-01,Due Soon,Good,10,2025-12-04,30,1,2025-12-31,Synthetic,0.3971,,Schedule Maintenance
+INV0124,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,4174.0,360.0,2026-01-01,2026-04-01,Good,Good,10,2026-01-04,30,1,2026-01-31,Synthetic,0.3652,,No Action
+INV0125,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,0.0,360.0,2026-01-01,2026-04-01,Good,Good,10,2026-02-02,30,1,2026-02-28,Synthetic,0.3992,,No Action
+INV0126,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,0.0,360.0,2026-01-01,2026-04-01,Due Soon,Good,10,2026-03-31,30,0,2026-03-31,Synthetic,0.4191,,Schedule Maintenance
+INV0127,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,3000.0,360.0,2026-04-01,2026-06-30,Good,Good,10,2026-04-30,30,0,2026-04-30,Synthetic,0.3737,,No Action
+INV0128,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,0.0,360.0,2026-04-01,2026-06-30,Good,Good,10,2026-05-31,30,0,2026-05-31,Synthetic,0.3625,,No Action
+INV0129,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,8557.0,360.0,2026-04-01,2026-06-30,Due Soon,Good,10,2026-05-31,30,1,2026-06-30,Synthetic,0.4267,,Schedule Maintenance
+INV0130,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,7110.0,360.0,2026-07-20,2026-10-18,Good,Fair,10,2026-07-31,30,2,2026-07-31,Synthetic,0.4368,,No Action
+INV0131,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,0.0,360.0,2026-07-20,2026-10-18,Good,Good,10,2026-08-30,30,0,2026-08-31,Synthetic,0.4216,,No Action
+INV0132,FAC011,Internet Router / Core Switch,Internet,Server Closet,,2,2,0,0,1,,,0,25000,0.0,360.0,2026-07-20,2026-10-18,Good,Good,10,2026-09-27,30,1,2026-09-30,Synthetic,0.4289,,No Action
+INV0133,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,0.0,270.0,2025-09-20,2025-11-19,Good,Good,12,2025-10-01,30,0,2025-10-31,Synthetic,0.3605,,No Action
+INV0134,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,2,0,1,2,,,0,38000,14646.0,180.0,2025-11-19,2026-01-18,Under Repair,Fair,12,2025-11-02,30,2,2025-11-30,Synthetic,0.3804,,No Action
+INV0135,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,1900.0,270.0,2025-11-19,2026-01-18,Good,Good,12,2025-12-04,30,1,2025-12-31,Synthetic,0.3971,,No Action
+INV0136,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,4000.0,270.0,2026-01-18,2026-03-19,Good,Good,12,2026-01-05,30,0,2026-01-31,Synthetic,0.3652,,No Action
+INV0137,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,2,1,1,2,,,1,38000,1900.0,180.0,2026-01-18,2026-03-19,Under Repair,Fair,12,2026-02-06,30,1,2026-02-28,Synthetic,0.3992,,Replace
+INV0138,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,11318.0,270.0,2026-01-18,2026-03-19,Overdue,Fair,12,2026-03-10,30,3,2026-03-31,Synthetic,0.4191,,Schedule Maintenance
+INV0139,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,4000.0,270.0,2026-04-06,2026-06-05,Good,Good,12,2026-04-09,30,0,2026-04-30,Synthetic,0.3737,,No Action
+INV0140,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,0.0,270.0,2026-04-06,2026-06-05,Due Soon,Good,12,2026-05-08,30,1,2026-05-31,Synthetic,0.3625,,Schedule Maintenance
+INV0141,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,17275.0,270.0,2026-06-20,2026-08-19,Good,Fair,12,2026-06-05,30,2,2026-06-30,Synthetic,0.4267,,No Action
+INV0142,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,18489.0,270.0,2026-06-20,2026-08-19,Good,Fair,12,2026-07-05,30,3,2026-07-31,Synthetic,0.4368,,Inspect
+INV0143,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,3,0,0,2,,,0,38000,19473.0,270.0,2026-08-19,2026-10-18,Good,Fair,12,2026-08-31,30,2,2026-08-31,Synthetic,0.4216,,No Action
+INV0144,FAC012,Printer / Scanner / Photocopier,Printing,Print Corner,,3,2,0,1,2,,,0,38000,10322.0,180.0,2026-08-19,2026-10-18,Under Repair,Fair,12,2026-09-30,30,2,2026-09-30,Synthetic,0.4289,,No Action
+INV0145,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,17,17,0,0,10,17.0,10.0,30,280,0.0,308.0,,,,Good,3,2025-10-30,7,1,2025-10-31,Synthetic,0.3605,1.1,No Action
+INV0146,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,26,26,0,0,10,26.0,10.0,30,280,0.0,196.0,,,,Good,3,2025-11-25,7,0,2025-11-30,Synthetic,0.3804,0.7,No Action
+INV0147,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,24,24,0,0,10,24.0,10.0,30,280,0.0,280.0,,,,Good,3,2025-12-29,7,1,2025-12-31,Synthetic,0.3971,1.0,No Action
+INV0148,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,30,30,0,0,10,30.0,10.0,30,280,0.0,224.0,,,,Good,3,2026-01-31,7,0,2026-01-31,Synthetic,0.3652,0.8,No Action
+INV0149,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,28,28,0,0,10,28.0,10.0,30,280,0.0,298.67,,,,Good,3,2026-02-24,7,1,2026-02-28,Synthetic,0.3992,1.067,No Action
+INV0150,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,17,17,0,0,10,17.0,10.0,30,280,0.0,382.67,,,,Good,3,2026-03-30,7,0,2026-03-31,Synthetic,0.4191,1.367,No Action
+INV0151,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,2,2,0,0,10,2.0,10.0,30,280,0.0,420.0,,,,Critical,3,2026-04-28,7,2,2026-04-30,Synthetic,0.3737,1.5,Restock
+INV0152,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,34,34,0,0,10,34.0,10.0,30,280,0.0,261.33,,,,Good,3,2026-05-25,7,0,2026-05-31,Synthetic,0.3625,0.933,No Action
+INV0153,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,26,26,0,0,10,26.0,10.0,30,280,0.0,354.67,,,,Good,3,2026-06-24,7,1,2026-06-30,Synthetic,0.4267,1.267,No Action
+INV0154,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,27,27,0,0,10,27.0,10.0,30,280,0.0,242.67,,,,Good,3,2026-07-28,7,0,2026-07-31,Synthetic,0.4368,0.867,No Action
+INV0155,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,28,28,0,0,10,28.0,10.0,30,280,0.0,261.33,,,,Good,3,2026-08-28,7,1,2026-08-31,Synthetic,0.4216,0.933,No Action
+INV0156,FAC013,Printer Paper (A4 ream),Printing,Print Corner / Storage,,30,30,0,0,10,30.0,10.0,30,280,0.0,261.33,,,,Good,3,2026-09-27,7,0,2026-09-30,Synthetic,0.4289,0.933,No Action
+INV0157,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,8,8,0,0,2,8.0,2.0,4,6500,0.0,,,,,Good,5,2025-10-24,7,0,2025-10-31,Synthetic,0.3605,0.0,No Action
+INV0158,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,5,5,0,0,2,5.0,2.0,4,6500,0.0,650.0,,,,Good,5,2025-11-30,7,0,2025-11-30,Synthetic,0.3804,0.1,No Action
+INV0159,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,5,5,0,0,2,5.0,2.0,4,6500,0.0,,,,,Good,5,2025-12-27,7,0,2025-12-31,Synthetic,0.3971,0.0,No Action
+INV0160,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,5,5,0,0,2,5.0,2.0,4,6500,0.0,,,,,Good,5,2026-01-29,7,0,2026-01-31,Synthetic,0.3652,0.0,No Action
+INV0161,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,5,5,0,0,2,5.0,2.0,4,6500,0.0,866.67,,,,Good,5,2026-02-23,7,0,2026-02-28,Synthetic,0.3992,0.133,No Action
+INV0162,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,5,5,0,0,2,5.0,2.0,4,6500,0.0,,,,,Good,5,2026-03-31,7,0,2026-03-31,Synthetic,0.4191,0.0,No Action
+INV0163,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,5,5,0,0,2,5.0,2.0,4,6500,0.0,,,,,Good,5,2026-04-24,7,0,2026-04-30,Synthetic,0.3737,0.0,No Action
+INV0164,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,6,6,0,0,2,6.0,2.0,4,6500,0.0,650.0,,,,Good,5,2026-05-27,7,0,2026-05-31,Synthetic,0.3625,0.1,No Action
+INV0165,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,6,6,0,0,2,6.0,2.0,4,6500,0.0,866.67,,,,Good,5,2026-06-30,7,0,2026-06-30,Synthetic,0.4267,0.133,No Action
+INV0166,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,5,5,0,0,2,5.0,2.0,4,6500,0.0,1083.33,,,,Good,5,2026-07-26,7,0,2026-07-31,Synthetic,0.4368,0.167,No Action
+INV0167,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,8,8,0,0,2,8.0,2.0,4,6500,0.0,1083.33,,,,Good,5,2026-08-25,7,1,2026-08-31,Synthetic,0.4216,0.167,No Action
+INV0168,FAC014,Printer Toner Cartridge,Printing,Print Corner / Storage,,8,8,0,0,2,8.0,2.0,4,6500,0.0,,,,,Good,5,2026-09-27,7,0,2026-09-30,Synthetic,0.4289,0.0,No Action
+INV0169,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,1387.0,,2025-05-23,2025-11-19,Good,Good,5,2025-09-07,60,1,2025-10-31,Synthetic,0.4662,,No Action
+INV0170,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,3465.0,,2025-11-19,2026-05-18,Good,Good,5,2025-11-06,60,1,2025-11-30,Synthetic,0.499,,No Action
+INV0171,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,114,0,6,90,,,0,650,1128.0,,2025-11-19,2026-05-18,Under Repair,Fair,5,2025-11-06,60,2,2025-12-31,Synthetic,0.5138,,No Action
+INV0172,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,119,0,1,90,,,0,650,1773.0,,2025-11-19,2026-05-18,Under Repair,Fair,5,2026-01-03,60,5,2026-01-31,Synthetic,0.4774,,Inspect
+INV0173,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,2008.0,,2025-11-19,2026-05-18,Good,Fair,5,2026-01-03,60,2,2026-02-28,Synthetic,0.5193,,No Action
+INV0174,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,0.0,,2025-11-19,2026-05-18,Good,Good,5,2026-03-04,60,0,2026-03-31,Synthetic,0.541,,No Action
+INV0175,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,378.0,,2025-11-19,2026-05-18,Good,Good,5,2026-03-04,60,1,2026-04-30,Synthetic,0.4888,,No Action
+INV0176,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,3836.0,,2026-05-18,2026-11-14,Good,Fair,5,2026-05-05,60,2,2026-05-31,Synthetic,0.4737,,No Action
+INV0177,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,856.0,,2026-05-18,2026-11-14,Good,Fair,5,2026-05-05,60,2,2026-06-30,Synthetic,0.5546,,No Action
+INV0178,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,0.0,,2026-05-18,2026-11-14,Good,Good,5,2026-07-03,60,0,2026-07-31,Synthetic,0.5635,,No Action
+INV0179,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,198.0,,2026-05-18,2026-11-14,Good,Good,5,2026-07-03,60,1,2026-08-31,Synthetic,0.5464,,No Action
+INV0180,FAC015,Power Sockets - Open Floor,Electrical,Open Floor A / Dedicated Zone B,,120,120,0,0,90,,,0,650,3267.0,,2026-05-18,2026-11-14,Good,Fair,5,2026-09-01,60,3,2026-09-30,Synthetic,0.5543,,Inspect
+INV0181,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,0.0,,2025-08-03,2026-01-30,Good,Good,5,2025-10-18,60,0,2025-10-31,Synthetic,0.2549,,No Action
+INV0182,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,0.0,,2025-08-03,2026-01-30,Good,Good,5,2025-10-18,60,0,2025-11-30,Synthetic,0.2618,,No Action
+INV0183,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,58,0,2,45,,,0,650,157.0,,2025-08-03,2026-01-30,Under Repair,Fair,5,2025-12-17,60,1,2025-12-31,Synthetic,0.2804,,No Action
+INV0184,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,1500.0,,2026-01-30,2026-07-29,Good,Good,5,2025-12-17,60,1,2026-01-31,Synthetic,0.253,,No Action
+INV0185,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,0.0,,2026-01-30,2026-07-29,Good,Good,5,2026-02-13,60,0,2026-02-28,Synthetic,0.2791,,No Action
+INV0186,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,269.0,,2026-01-30,2026-07-29,Good,Good,5,2026-02-13,60,1,2026-03-31,Synthetic,0.2972,,No Action
+INV0187,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,0.0,,2026-01-30,2026-07-29,Good,Good,5,2026-04-14,60,0,2026-04-30,Synthetic,0.2586,,No Action
+INV0188,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,0.0,,2026-01-30,2026-07-29,Good,Good,5,2026-04-14,60,0,2026-05-31,Synthetic,0.2513,,No Action
+INV0189,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,805.0,,2026-01-30,2026-07-29,Good,Good,5,2026-06-14,60,1,2026-06-30,Synthetic,0.2989,,No Action
+INV0190,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,1654.0,,2026-07-29,2027-01-25,Good,Good,5,2026-06-14,60,1,2026-07-31,Synthetic,0.3101,,No Action
+INV0191,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,0.0,,2026-07-29,2027-01-25,Good,Good,5,2026-08-11,60,0,2026-08-31,Synthetic,0.2968,,No Action
+INV0192,FAC016,Power Sockets - Meeting & Cabin,Electrical,Meeting Block / Cabin Wing,,60,60,0,0,45,,,0,650,278.0,,2026-07-29,2027-01-25,Good,Good,5,2026-08-11,60,1,2026-09-30,Synthetic,0.3035,,No Action
+INV0193,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,15,14,1,1,8,14.0,8.0,20,350,0.0,,,,,Good,4,2025-10-21,14,0,2025-10-31,Synthetic,0.4662,0.0,No Action
+INV0194,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,11,11,0,0,8,11.0,8.0,20,350,0.0,35.0,,,,Fair,4,2025-11-19,14,0,2025-11-30,Synthetic,0.499,0.1,No Action
+INV0195,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,12,11,1,1,8,11.0,8.0,20,350,0.0,,,,,Fair,4,2025-12-26,14,0,2025-12-31,Synthetic,0.5138,0.0,No Action
+INV0196,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,10,10,0,0,8,10.0,8.0,20,350,0.0,11.67,,,,Fair,4,2026-01-25,14,0,2026-01-31,Synthetic,0.4774,0.033,No Action
+INV0197,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,29,29,0,0,8,29.0,8.0,20,350,0.0,11.67,,,,Good,4,2026-02-23,14,0,2026-02-28,Synthetic,0.5193,0.033,No Action
+INV0198,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,28,28,0,0,8,28.0,8.0,20,350,0.0,11.67,,,,Good,4,2026-03-25,14,0,2026-03-31,Synthetic,0.541,0.033,No Action
+INV0199,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,29,27,2,2,8,27.0,8.0,20,350,0.0,11.67,,,,Good,4,2026-04-21,14,0,2026-04-30,Synthetic,0.4888,0.033,No Action
+INV0200,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,28,27,1,1,8,27.0,8.0,20,350,0.0,,,,,Good,4,2026-05-31,14,0,2026-05-31,Synthetic,0.4737,0.0,No Action
+INV0201,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,28,27,1,1,8,27.0,8.0,20,350,0.0,,,,,Good,4,2026-06-16,14,0,2026-06-30,Synthetic,0.5546,0.0,No Action
+INV0202,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,26,26,0,0,8,26.0,8.0,20,350,0.0,11.67,,,,Good,4,2026-07-29,14,0,2026-07-31,Synthetic,0.5635,0.033,No Action
+INV0203,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,24,24,0,0,8,24.0,8.0,20,350,0.0,23.33,,,,Good,4,2026-08-30,14,0,2026-08-31,Synthetic,0.5464,0.067,No Action
+INV0204,FAC017,Charging Cable / Adapter,Electrical,Reception Store,,23,23,0,0,8,23.0,8.0,20,350,0.0,11.67,,,,Good,4,2026-09-25,14,0,2026-09-30,Synthetic,0.5543,0.033,No Action
+INV0205,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,0.0,2560.0,2025-09-21,2025-12-20,Good,Good,14,2025-10-14,30,1,2025-10-31,Synthetic,0.4662,,No Action
+INV0206,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,7,0,1,6,,,0,42000,8477.0,2240.0,2025-09-21,2025-12-20,Under Repair,Fair,14,2025-11-12,30,5,2025-11-30,Synthetic,0.499,,Inspect
+INV0207,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,18154.0,2560.0,2025-12-20,2026-03-20,Good,Fair,14,2025-12-11,30,4,2025-12-31,Synthetic,0.5138,,Inspect
+INV0208,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,0.0,2560.0,2025-12-20,2026-03-20,Good,Good,14,2026-01-09,30,0,2026-01-31,Synthetic,0.4774,,No Action
+INV0209,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,0.0,2560.0,2025-12-20,2026-03-20,Good,Good,14,2026-02-09,30,1,2026-02-28,Synthetic,0.5193,,No Action
+INV0210,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,6000.0,2560.0,2026-03-20,2026-06-18,Good,Fair,14,2026-03-12,30,2,2026-03-31,Synthetic,0.541,,No Action
+INV0211,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,0.0,2560.0,2026-03-20,2026-06-18,Good,Good,14,2026-04-11,30,0,2026-04-30,Synthetic,0.4888,,No Action
+INV0212,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,0.0,2560.0,2026-03-20,2026-06-18,Good,Good,14,2026-05-09,30,0,2026-05-31,Synthetic,0.4737,,No Action
+INV0213,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,6397.0,2560.0,2026-03-20,2026-06-18,Overdue,Good,14,2026-06-07,30,1,2026-06-30,Synthetic,0.5546,,Schedule Maintenance
+INV0214,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,6998.0,2560.0,2026-07-05,2026-10-03,Good,Fair,14,2026-07-06,30,2,2026-07-31,Synthetic,0.5635,,No Action
+INV0215,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,0.0,2560.0,2026-07-05,2026-10-03,Good,Good,14,2026-08-06,30,0,2026-08-31,Synthetic,0.5464,,No Action
+INV0216,FAC018,Air Conditioner - Open Floor,Climate Control,Open Floor A / Dedicated Zone B,,8,8,0,0,6,,,0,42000,0.0,2560.0,2026-07-05,2026-10-03,Due Soon,Good,14,2026-09-06,30,0,2026-09-30,Synthetic,0.5543,,Schedule Maintenance
+INV0217,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,0.0,5200.0,2025-08-25,2025-11-23,Good,Good,14,2025-10-14,30,0,2025-10-31,Synthetic,0.2549,,No Additional Purchase
+INV0218,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,0.0,5200.0,2025-08-25,2025-11-23,Overdue,Good,14,2025-11-15,30,0,2025-11-30,Synthetic,0.2618,,Schedule Maintenance
+INV0219,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,9000.0,5200.0,2025-12-06,2026-03-06,Good,Good,14,2025-12-16,30,0,2025-12-31,Synthetic,0.2804,,No Additional Purchase
+INV0220,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,0.0,5200.0,2025-12-06,2026-03-06,Good,Good,14,2026-01-15,30,0,2026-01-31,Synthetic,0.253,,No Additional Purchase
+INV0221,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,19,0,1,14,,,0,36000,3701.0,4940.0,2025-12-06,2026-03-06,Under Repair,Fair,14,2026-02-15,30,1,2026-02-28,Synthetic,0.2791,,No Additional Purchase
+INV0222,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,19,1,1,14,,,1,36000,10800.0,4940.0,2026-03-06,2026-06-04,Under Repair,Fair,14,2026-03-16,30,2,2026-03-31,Synthetic,0.2972,,Replace
+INV0223,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,1127.0,5200.0,2026-03-06,2026-06-04,Good,Good,14,2026-04-13,30,1,2026-04-30,Synthetic,0.2586,,No Additional Purchase
+INV0224,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,1060.0,5200.0,2026-03-06,2026-06-04,Due Soon,Fair,14,2026-05-14,30,2,2026-05-31,Synthetic,0.2513,,Schedule Maintenance
+INV0225,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,9000.0,5200.0,2026-06-04,2026-09-02,Good,Good,14,2026-06-13,30,0,2026-06-30,Synthetic,0.2989,,No Additional Purchase
+INV0226,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,1292.0,5200.0,2026-06-04,2026-09-02,Good,Good,14,2026-07-12,30,1,2026-07-31,Synthetic,0.3101,,No Additional Purchase
+INV0227,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,20,0,0,14,,,0,36000,0.0,5200.0,2026-06-04,2026-09-02,Due Soon,Good,14,2026-08-11,30,0,2026-08-31,Synthetic,0.2968,,Schedule Maintenance
+INV0228,FAC019,Air Conditioner - Meeting & Cabin,Climate Control,Meeting Block / Cabin Wing,,20,19,1,1,14,,,1,36000,10800.0,4940.0,2026-09-02,2026-12-01,Under Repair,Fair,14,2026-09-10,30,2,2026-09-30,Synthetic,0.3035,,Replace
+INV0229,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2025-05-25,2025-11-21,Good,Good,7,2025-09-20,60,0,2025-10-31,Synthetic,0.3605,,No Action
+INV0230,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,1565.0,240.0,2025-11-21,2026-05-20,Good,Good,7,2025-11-19,60,1,2025-11-30,Synthetic,0.3804,,No Action
+INV0231,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2025-11-21,2026-05-20,Good,Good,7,2025-11-19,60,0,2025-12-31,Synthetic,0.3971,,No Action
+INV0232,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2025-11-21,2026-05-20,Good,Good,7,2026-01-16,60,0,2026-01-31,Synthetic,0.3652,,No Action
+INV0233,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2025-11-21,2026-05-20,Good,Good,7,2026-01-16,60,0,2026-02-28,Synthetic,0.3992,,No Action
+INV0234,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2025-11-21,2026-05-20,Good,Good,7,2026-03-17,60,0,2026-03-31,Synthetic,0.4191,,No Action
+INV0235,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,1214.0,240.0,2025-11-21,2026-05-20,Good,Good,7,2026-03-17,60,1,2026-04-30,Synthetic,0.3737,,No Action
+INV0236,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,1200.0,240.0,2026-05-20,2026-11-16,Good,Good,7,2026-05-14,60,0,2026-05-31,Synthetic,0.3625,,No Action
+INV0237,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2026-05-20,2026-11-16,Good,Good,7,2026-05-14,60,0,2026-06-30,Synthetic,0.4267,,No Action
+INV0238,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2026-05-20,2026-11-16,Good,Good,7,2026-07-13,60,0,2026-07-31,Synthetic,0.4368,,No Action
+INV0239,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2026-05-20,2026-11-16,Good,Good,7,2026-07-13,60,0,2026-08-31,Synthetic,0.4216,,No Action
+INV0240,FAC020,Ventilation / Exhaust Fan,Climate Control,All Zones,,6,6,0,0,4,,,0,3500,0.0,240.0,2026-05-20,2026-11-16,Good,Good,7,2026-09-09,60,0,2026-09-30,Synthetic,0.4289,,No Action
+INV0241,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,2806.0,150.0,2025-10-06,2025-11-20,Good,Good,10,2025-10-15,30,1,2025-10-31,Synthetic,0.3605,,No Action
+INV0242,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,1500.0,150.0,2025-11-25,2026-01-09,Good,Good,10,2025-11-12,30,0,2025-11-30,Synthetic,0.3804,,No Action
+INV0243,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,3333.0,150.0,2025-11-25,2026-01-09,Due Soon,Good,10,2025-12-14,30,1,2025-12-31,Synthetic,0.3971,,Schedule Maintenance
+INV0244,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,2981.0,150.0,2026-01-26,2026-03-12,Good,Good,10,2026-01-11,30,1,2026-01-31,Synthetic,0.3652,,No Action
+INV0245,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,0.0,150.0,2026-01-26,2026-03-12,Due Soon,Good,10,2026-02-11,30,1,2026-02-28,Synthetic,0.3992,,Schedule Maintenance
+INV0246,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,753.0,150.0,2026-01-26,2026-03-12,Overdue,Good,10,2026-03-13,30,1,2026-03-31,Synthetic,0.4191,,Schedule Maintenance
+INV0247,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,1500.0,150.0,2026-04-26,2026-06-10,Good,Good,10,2026-04-10,30,1,2026-04-30,Synthetic,0.3737,,No Action
+INV0248,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,0.0,150.0,2026-04-26,2026-06-10,Due Soon,Good,10,2026-05-09,30,0,2026-05-31,Synthetic,0.3625,,Schedule Maintenance
+INV0249,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,2696.0,150.0,2026-06-10,2026-07-25,Good,Good,10,2026-06-07,30,1,2026-06-30,Synthetic,0.4267,,No Action
+INV0250,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,1500.0,150.0,2026-07-25,2026-09-08,Good,Good,10,2026-07-08,30,0,2026-07-31,Synthetic,0.4368,,No Action
+INV0251,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,0.0,150.0,2026-07-25,2026-09-08,Due Soon,Good,10,2026-08-08,30,0,2026-08-31,Synthetic,0.4216,,Schedule Maintenance
+INV0252,FAC021,Water Dispenser,Drinking Water,Pantry / Floor Corners,,5,5,0,0,3,,,0,14000,3175.0,150.0,2026-09-27,2026-11-11,Good,Fair,10,2026-09-09,30,2,2026-09-30,Synthetic,0.4289,,No Action
+INV0253,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,10,9,1,1,12,9.0,12.0,36,90,0.0,264.0,,,,Fair,1,2025-10-31,3,2,2025-10-31,Synthetic,0.3605,2.933,Restock
+INV0254,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,27,27,0,0,12,27.0,12.0,36,90,0.0,390.0,,,,Good,1,2025-11-27,3,1,2025-11-30,Synthetic,0.3804,4.333,No Action
+INV0255,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,42,41,1,1,12,41.0,12.0,36,90,0.0,369.0,,,,Good,1,2025-12-29,3,2,2025-12-31,Synthetic,0.3971,4.1,No Action
+INV0256,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,24,22,2,2,12,22.0,12.0,36,90,0.0,267.0,,,,Good,1,2026-01-30,3,2,2026-01-31,Synthetic,0.3652,2.967,No Action
+INV0257,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,8,8,0,0,12,8.0,12.0,36,90,0.0,306.0,,,,Fair,1,2026-02-28,3,3,2026-02-28,Synthetic,0.3992,3.4,Restock
+INV0258,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,15,15,0,0,12,15.0,12.0,36,90,0.0,303.0,,,,Fair,1,2026-03-28,3,1,2026-03-31,Synthetic,0.4191,3.367,No Action
+INV0259,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,11,11,0,0,12,11.0,12.0,36,90,0.0,264.0,,,,Fair,1,2026-04-27,3,2,2026-04-30,Synthetic,0.3737,2.933,Restock
+INV0260,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,24,23,1,1,12,23.0,12.0,36,90,0.0,285.0,,,,Good,1,2026-05-29,3,2,2026-05-31,Synthetic,0.3625,3.167,No Action
+INV0261,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,21,21,0,0,12,21.0,12.0,36,90,0.0,330.0,,,,Good,1,2026-06-29,3,1,2026-06-30,Synthetic,0.4267,3.667,No Action
+INV0262,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,25,25,0,0,12,25.0,12.0,36,90,0.0,366.0,,,,Good,1,2026-07-29,3,2,2026-07-31,Synthetic,0.4368,4.067,No Action
+INV0263,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,16,16,0,0,12,16.0,12.0,36,90,0.0,258.0,,,,Fair,1,2026-08-27,3,1,2026-08-31,Synthetic,0.4216,2.867,No Action
+INV0264,FAC022,Drinking Water Can (20L),Drinking Water,Pantry / Store,,13,13,0,0,12,13.0,12.0,36,90,0.0,375.0,,,,Fair,1,2026-09-28,3,2,2026-09-30,Synthetic,0.4289,4.167,Restock
+INV0265,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,0.0,,2025-08-01,2026-08-01,Good,Good,14,2025-09-01,90,0,2025-10-31,Synthetic,0.4662,,No Action
+INV0266,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,3320.0,,2025-08-01,2026-08-01,Good,Fair,14,2025-09-01,90,2,2025-11-30,Synthetic,0.499,,No Action
+INV0267,FAC023,Locker,Other,Locker Area,,60,58,0,2,40,,,0,6500,5129.0,,2025-08-01,2026-08-01,Under Repair,Fair,14,2025-12-02,90,2,2025-12-31,Synthetic,0.5138,,No Action
+INV0268,FAC023,Locker,Other,Locker Area,,60,59,0,1,40,,,0,6500,5857.0,,2025-08-01,2026-08-01,Under Repair,Fair,14,2025-12-02,90,3,2026-01-31,Synthetic,0.4774,,Inspect
+INV0269,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,1882.0,,2025-08-01,2026-08-01,Good,Fair,14,2025-12-02,90,2,2026-02-28,Synthetic,0.5193,,No Action
+INV0270,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,0.0,,2025-08-01,2026-08-01,Good,Good,14,2026-03-03,90,0,2026-03-31,Synthetic,0.541,,No Action
+INV0271,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,0.0,,2025-08-01,2026-08-01,Good,Good,14,2026-03-03,90,0,2026-04-30,Synthetic,0.4888,,No Action
+INV0272,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,0.0,,2025-08-01,2026-08-01,Good,Good,14,2026-05-30,90,0,2026-05-31,Synthetic,0.4737,,No Action
+INV0273,FAC023,Locker,Other,Locker Area,,60,58,0,2,40,,,0,6500,1635.0,,2025-08-01,2026-08-01,Under Repair,Fair,14,2026-05-30,90,1,2026-06-30,Synthetic,0.5546,,No Action
+INV0274,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,0.0,,2025-08-01,2026-08-01,Due Soon,Good,14,2026-05-30,90,0,2026-07-31,Synthetic,0.5635,,Schedule Maintenance
+INV0275,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,3000.0,,2026-08-10,2027-08-10,Good,Good,14,2026-08-28,90,0,2026-08-31,Synthetic,0.5464,,No Action
+INV0276,FAC023,Locker,Other,Locker Area,,60,60,0,0,40,,,0,6500,0.0,,2026-08-10,2027-08-10,Good,Good,14,2026-08-28,90,0,2026-09-30,Synthetic,0.5543,,No Action
+INV0277,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,0,1,1,1,,,1,55000,11976.0,0.0,2025-10-25,2026-02-22,Out of Service,Critical,21,2025-10-19,60,3,2025-10-31,Synthetic,0.2387,,Replace
+INV0278,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-25,2026-02-22,Good,Good,21,2025-10-19,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0279,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-25,2026-02-22,Good,Good,21,2025-12-16,60,1,2025-12-31,Synthetic,0.2649,,No Action
+INV0280,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-25,2026-02-22,Good,Good,21,2025-12-16,60,0,2026-01-31,Synthetic,0.2438,,No Action
+INV0281,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-02-22,2026-06-22,Good,Good,21,2026-02-13,60,0,2026-02-28,Synthetic,0.2649,,No Action
+INV0282,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,0.0,45.0,2026-02-22,2026-06-22,Good,Good,21,2026-02-13,60,0,2026-03-31,Synthetic,0.2818,,No Action
+INV0283,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,17269.0,45.0,2026-02-22,2026-06-22,Good,Good,21,2026-04-15,60,1,2026-04-30,Synthetic,0.2467,,No Action
+INV0284,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,7485.0,45.0,2026-02-22,2026-06-22,Good,Good,21,2026-04-15,60,1,2026-05-31,Synthetic,0.2426,,No Action
+INV0285,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-06-22,2026-10-20,Good,Good,21,2026-06-15,60,0,2026-06-30,Synthetic,0.2821,,No Action
+INV0286,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,0.0,45.0,2026-06-22,2026-10-20,Good,Good,21,2026-06-15,60,0,2026-07-31,Synthetic,0.2946,,No Action
+INV0287,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,0.0,45.0,2026-06-22,2026-10-20,Good,Good,21,2026-08-13,60,0,2026-08-31,Synthetic,0.2798,,No Action
+INV0288,FAC024,Projector / Display - MR01,Other,Meeting Room MR01,MR01,1,1,0,0,1,,,0,55000,0.0,45.0,2026-06-22,2026-10-20,Good,Good,21,2026-08-13,60,0,2026-09-30,Synthetic,0.2875,,No Action
+INV0289,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,1200.0,45.0,2025-10-30,2026-02-27,Good,Good,21,2025-10-31,60,0,2025-10-31,Synthetic,0.2387,,No Action
+INV0290,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-30,2026-02-27,Good,Good,21,2025-10-31,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0291,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-30,2026-02-27,Good,Good,21,2025-12-31,60,0,2025-12-31,Synthetic,0.2649,,No Action
+INV0292,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-30,2026-02-27,Good,Good,21,2025-12-31,60,0,2026-01-31,Synthetic,0.2438,,No Action
+INV0293,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,19324.0,45.0,2026-02-27,2026-06-27,Good,Good,21,2026-02-27,60,1,2026-02-28,Synthetic,0.2649,,No Action
+INV0294,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2026-02-27,2026-06-27,Good,Good,21,2026-02-27,60,0,2026-03-31,Synthetic,0.2818,,No Action
+INV0295,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2026-02-27,2026-06-27,Good,Good,21,2026-04-28,60,0,2026-04-30,Synthetic,0.2467,,No Action
+INV0296,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2026-02-27,2026-06-27,Good,Good,21,2026-04-28,60,0,2026-05-31,Synthetic,0.2426,,No Action
+INV0297,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,16218.0,45.0,2026-02-27,2026-06-27,Overdue,Good,21,2026-06-26,60,1,2026-06-30,Synthetic,0.2821,,Schedule Maintenance
+INV0298,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2026-02-27,2026-06-27,Overdue,Good,21,2026-06-26,60,0,2026-07-31,Synthetic,0.2946,,Schedule Maintenance
+INV0299,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2026-02-27,2026-06-27,Overdue,Good,21,2026-08-25,60,0,2026-08-31,Synthetic,0.2798,,Schedule Maintenance
+INV0300,FAC025,Projector / Display - MR02,Other,Meeting Room MR02,MR02,1,1,0,0,1,,,0,55000,0.0,45.0,2026-02-27,2026-06-27,Overdue,Good,21,2026-08-25,60,0,2026-09-30,Synthetic,0.2875,,Schedule Maintenance
+INV0301,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2025-09-03,2026-01-01,Good,Good,21,2025-09-30,60,0,2025-10-31,Synthetic,0.2387,,No Action
+INV0302,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2025-09-03,2026-01-01,Good,Good,21,2025-11-29,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0303,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2025-09-03,2026-01-01,Due Soon,Good,21,2025-11-29,60,0,2025-12-31,Synthetic,0.2649,,Schedule Maintenance
+INV0304,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-01-01,2026-05-01,Good,Good,21,2026-01-28,60,0,2026-01-31,Synthetic,0.2438,,No Action
+INV0305,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2026-01-01,2026-05-01,Good,Good,21,2026-01-28,60,0,2026-02-28,Synthetic,0.2649,,No Action
+INV0306,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2026-01-01,2026-05-01,Good,Good,21,2026-03-28,60,0,2026-03-31,Synthetic,0.2818,,No Action
+INV0307,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2026-01-01,2026-05-01,Due Soon,Good,21,2026-03-28,60,0,2026-04-30,Synthetic,0.2467,,Schedule Maintenance
+INV0308,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-05-01,2026-08-29,Good,Good,21,2026-05-28,60,1,2026-05-31,Synthetic,0.2426,,No Action
+INV0309,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2026-05-01,2026-08-29,Good,Good,21,2026-05-28,60,0,2026-06-30,Synthetic,0.2821,,No Action
+INV0310,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2026-05-01,2026-08-29,Good,Good,21,2026-07-27,60,0,2026-07-31,Synthetic,0.2946,,No Action
+INV0311,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-08-29,2026-12-27,Good,Good,21,2026-07-27,60,0,2026-08-31,Synthetic,0.2798,,No Action
+INV0312,FAC026,Projector / Display - MR03,Other,Meeting Room MR03,MR03,1,1,0,0,1,,,0,55000,0.0,45.0,2026-08-29,2026-12-27,Good,Good,21,2026-09-25,60,0,2026-09-30,Synthetic,0.2875,,No Action
+INV0313,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,0.0,45.0,2025-07-26,2025-11-23,Good,Good,21,2025-09-21,60,0,2025-10-31,Synthetic,0.2387,,No Action
+INV0314,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,1200.0,45.0,2025-11-23,2026-03-23,Good,Good,21,2025-11-20,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0315,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,1128.0,45.0,2025-11-23,2026-03-23,Good,Good,21,2025-11-20,60,1,2025-12-31,Synthetic,0.2649,,No Action
+INV0316,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,0.0,45.0,2025-11-23,2026-03-23,Good,Good,21,2026-01-21,60,0,2026-01-31,Synthetic,0.2438,,No Action
+INV0317,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,0.0,45.0,2025-11-23,2026-03-23,Good,Good,21,2026-01-21,60,0,2026-02-28,Synthetic,0.2649,,No Action
+INV0318,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-03-23,2026-07-21,Good,Good,21,2026-03-24,60,0,2026-03-31,Synthetic,0.2818,,No Action
+INV0319,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,0.0,45.0,2026-03-23,2026-07-21,Good,Good,21,2026-03-24,60,0,2026-04-30,Synthetic,0.2467,,No Action
+INV0320,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,0.0,45.0,2026-03-23,2026-07-21,Good,Good,21,2026-05-24,60,0,2026-05-31,Synthetic,0.2426,,No Action
+INV0321,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,0.0,45.0,2026-03-23,2026-07-21,Good,Good,21,2026-05-24,60,0,2026-06-30,Synthetic,0.2821,,No Action
+INV0322,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-07-28,2026-11-25,Good,Good,21,2026-07-21,60,0,2026-07-31,Synthetic,0.2946,,No Action
+INV0323,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,0.0,45.0,2026-07-28,2026-11-25,Good,Good,21,2026-07-21,60,0,2026-08-31,Synthetic,0.2798,,No Action
+INV0324,FAC027,Projector / Display - MR04,Other,Meeting Room MR04,MR04,1,1,0,0,1,,,0,55000,0.0,45.0,2026-07-28,2026-11-25,Good,Good,21,2026-09-17,60,0,2026-09-30,Synthetic,0.2875,,No Action
+INV0325,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,0.0,45.0,2025-07-21,2025-11-18,Good,Good,21,2025-10-03,60,0,2025-10-31,Synthetic,0.2387,,No Action
+INV0326,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,1200.0,45.0,2025-11-18,2026-03-18,Good,Good,21,2025-10-03,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0327,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,0.0,45.0,2025-11-18,2026-03-18,Good,Good,21,2025-12-02,60,0,2025-12-31,Synthetic,0.2649,,No Action
+INV0328,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,0.0,45.0,2025-11-18,2026-03-18,Good,Good,21,2026-01-30,60,0,2026-01-31,Synthetic,0.2438,,No Action
+INV0329,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,0.0,45.0,2025-11-18,2026-03-18,Good,Good,21,2026-01-30,60,0,2026-02-28,Synthetic,0.2649,,No Action
+INV0330,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-03-18,2026-07-16,Good,Good,21,2026-03-30,60,0,2026-03-31,Synthetic,0.2818,,No Action
+INV0331,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,0.0,45.0,2026-03-18,2026-07-16,Good,Good,21,2026-03-30,60,0,2026-04-30,Synthetic,0.2467,,No Action
+INV0332,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,0,1,1,1,,,1,55000,2750.0,0.0,2026-03-18,2026-07-16,Out of Service,Critical,21,2026-05-31,60,1,2026-05-31,Synthetic,0.2426,,Replace
+INV0333,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,0.0,45.0,2026-03-18,2026-07-16,Good,Good,21,2026-05-31,60,0,2026-06-30,Synthetic,0.2821,,No Action
+INV0334,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-07-16,2026-11-13,Good,Good,21,2026-05-31,60,1,2026-07-31,Synthetic,0.2946,,No Action
+INV0335,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,0,1,1,1,,,1,55000,2750.0,0.0,2026-07-16,2026-11-13,Out of Service,Critical,21,2026-08-01,60,1,2026-08-31,Synthetic,0.2798,,Replace
+INV0336,FAC028,Projector / Display - MR05,Other,Meeting Room MR05,MR05,1,1,0,0,1,,,0,55000,6090.0,45.0,2026-07-16,2026-11-13,Good,Good,21,2026-09-28,60,1,2026-09-30,Synthetic,0.2875,,No Action
+INV0337,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,1200.0,45.0,2025-10-21,2026-02-18,Good,Good,21,2025-10-30,60,0,2025-10-31,Synthetic,0.2387,,No Action
+INV0338,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-21,2026-02-18,Good,Good,21,2025-10-30,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0339,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-21,2026-02-18,Good,Good,21,2025-12-28,60,0,2025-12-31,Synthetic,0.2649,,No Action
+INV0340,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-21,2026-02-18,Good,Good,21,2025-12-28,60,0,2026-01-31,Synthetic,0.2438,,No Action
+INV0341,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,0.0,45.0,2025-10-21,2026-02-18,Overdue,Good,21,2026-02-24,60,0,2026-02-28,Synthetic,0.2649,,Schedule Maintenance
+INV0342,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-03-07,2026-07-05,Good,Good,21,2026-02-24,60,0,2026-03-31,Synthetic,0.2818,,No Action
+INV0343,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,0.0,45.0,2026-03-07,2026-07-05,Good,Good,21,2026-04-23,60,0,2026-04-30,Synthetic,0.2467,,No Action
+INV0344,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,0.0,45.0,2026-03-07,2026-07-05,Good,Good,21,2026-04-23,60,0,2026-05-31,Synthetic,0.2426,,No Action
+INV0345,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,5929.0,45.0,2026-03-07,2026-07-05,Due Soon,Good,21,2026-06-20,60,1,2026-06-30,Synthetic,0.2821,,Schedule Maintenance
+INV0346,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-07-05,2026-11-02,Good,Good,21,2026-06-20,60,0,2026-07-31,Synthetic,0.2946,,No Action
+INV0347,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,6052.0,45.0,2026-07-05,2026-11-02,Good,Good,21,2026-08-20,60,1,2026-08-31,Synthetic,0.2798,,No Action
+INV0348,FAC029,Projector / Display - MR06,Other,Meeting Room MR06,MR06,1,1,0,0,1,,,0,55000,0.0,45.0,2026-07-05,2026-11-02,Good,Good,21,2026-08-20,60,0,2026-09-30,Synthetic,0.2875,,No Action
+INV0349,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,536.0,45.0,2025-09-25,2026-01-23,Good,Good,21,2025-09-06,60,1,2025-10-31,Synthetic,0.2387,,No Action
+INV0350,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,0.0,45.0,2025-09-25,2026-01-23,Good,Good,21,2025-11-03,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0351,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,0.0,45.0,2025-09-25,2026-01-23,Good,Good,21,2025-11-03,60,0,2025-12-31,Synthetic,0.2649,,No Action
+INV0352,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-01-23,2026-05-23,Good,Good,21,2026-01-01,60,0,2026-01-31,Synthetic,0.2438,,No Action
+INV0353,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,0.0,45.0,2026-01-23,2026-05-23,Good,Good,21,2026-02-28,60,0,2026-02-28,Synthetic,0.2649,,No Action
+INV0354,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,0.0,45.0,2026-01-23,2026-05-23,Good,Good,21,2026-02-28,60,0,2026-03-31,Synthetic,0.2818,,No Action
+INV0355,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,0.0,45.0,2026-01-23,2026-05-23,Good,Good,21,2026-04-30,60,0,2026-04-30,Synthetic,0.2467,,No Action
+INV0356,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,1729.0,45.0,2026-05-23,2026-09-20,Good,Good,21,2026-04-30,60,1,2026-05-31,Synthetic,0.2426,,No Action
+INV0357,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,0.0,45.0,2026-05-23,2026-09-20,Good,Good,21,2026-06-28,60,0,2026-06-30,Synthetic,0.2821,,No Action
+INV0358,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,0.0,45.0,2026-05-23,2026-09-20,Good,Good,21,2026-06-28,60,0,2026-07-31,Synthetic,0.2946,,No Action
+INV0359,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,8773.0,45.0,2026-05-23,2026-09-20,Good,Good,21,2026-08-27,60,1,2026-08-31,Synthetic,0.2798,,No Action
+INV0360,FAC030,Projector / Display - MR07,Other,Meeting Room MR07,MR07,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-09-20,2027-01-18,Good,Good,21,2026-08-27,60,0,2026-09-30,Synthetic,0.2875,,No Action
+INV0361,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,0.0,45.0,2025-09-28,2026-01-26,Good,Good,21,2025-09-27,60,0,2025-10-31,Synthetic,0.2387,,No Action
+INV0362,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,0.0,45.0,2025-09-28,2026-01-26,Good,Good,21,2025-11-26,60,0,2025-11-30,Synthetic,0.2452,,No Action
+INV0363,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,0.0,45.0,2025-09-28,2026-01-26,Good,Good,21,2025-11-26,60,0,2025-12-31,Synthetic,0.2649,,No Action
+INV0364,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,0,0,1,1,,,0,55000,14355.0,0.0,2026-01-26,2026-05-26,Out of Service,Critical,21,2026-01-25,60,1,2026-01-31,Synthetic,0.2438,,No Action
+INV0365,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,12045.0,45.0,2026-01-26,2026-05-26,Good,Fair,21,2026-01-25,60,2,2026-02-28,Synthetic,0.2649,,No Action
+INV0366,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,16495.0,45.0,2026-01-26,2026-05-26,Good,Good,21,2026-03-27,60,1,2026-03-31,Synthetic,0.2818,,No Action
+INV0367,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,1371.0,45.0,2026-01-26,2026-05-26,Good,Good,21,2026-03-27,60,1,2026-04-30,Synthetic,0.2467,,No Action
+INV0368,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,1200.0,45.0,2026-05-26,2026-09-23,Good,Good,21,2026-05-28,60,0,2026-05-31,Synthetic,0.2426,,No Action
+INV0369,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,0.0,45.0,2026-05-26,2026-09-23,Good,Good,21,2026-05-28,60,0,2026-06-30,Synthetic,0.2821,,No Action
+INV0370,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,0.0,45.0,2026-05-26,2026-09-23,Good,Good,21,2026-07-26,60,0,2026-07-31,Synthetic,0.2946,,No Action
+INV0371,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,0.0,45.0,2026-05-26,2026-09-23,Good,Good,21,2026-07-26,60,0,2026-08-31,Synthetic,0.2798,,No Action
+INV0372,FAC031,Projector / Display - MR08,Other,Meeting Room MR08,MR08,1,1,0,0,1,,,0,55000,0.0,45.0,2026-05-26,2026-09-23,Overdue,Good,21,2026-09-23,60,0,2026-09-30,Synthetic,0.2875,,Schedule Maintenance

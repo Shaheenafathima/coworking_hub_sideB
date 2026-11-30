@@ -1,0 +1,32 @@
+facility_id,facility_name,facility_category,total_quantity,working_quantity,damaged_quantity,unavailable_quantity,maintenance_status,condition_status,unit_replacement_cost_inr,equipment_defect_status,maintenance_action_recommended,replacement_need_flag
+FAC001,Hot Desk Table,Furniture,40,40,0,0,Good,Good,8500,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC017,Charging Cable / Adapter,Electrical,23,23,0,0,,Good,350,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC018,Air Conditioner - Open Floor,Climate Control,8,8,0,0,Due Soon,Good,42000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC030,Projector / Display - MR07,Other,1,1,0,0,Good,Good,55000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC012,Printer / Scanner / Photocopier,Printing,3,2,0,1,Under Repair,Fair,38000,1 unit(s) unavailable; Currently under repair,Track repair turnaround with vendor,No - Service / Repair Existing
+FAC016,Power Sockets - Meeting & Cabin,Electrical,60,60,0,0,Good,Good,650,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC013,Printer Paper (A4 ream),Printing,30,30,0,0,,Good,280,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC015,Power Sockets - Open Floor,Electrical,120,120,0,0,Good,Fair,650,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC011,Internet Router / Core Switch,Internet,2,2,0,0,Good,Good,25000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC019,Air Conditioner - Meeting & Cabin,Climate Control,20,19,1,1,Under Repair,Fair,36000,1 unit(s) damaged; Currently under repair,"Repair damaged units; replace if repair cost exceeds 60% of replacement (INR 36,000)",No - Service / Repair Existing
+FAC004,Dedicated Desk Ergonomic Chair,Furniture,30,30,0,0,Good,Good,12000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC029,Projector / Display - MR06,Other,1,1,0,0,Good,Good,55000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC026,Projector / Display - MR03,Other,1,1,0,0,Good,Good,55000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC005,Meeting Room Table,Furniture,8,8,0,0,Good,Good,45000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC027,Projector / Display - MR04,Other,1,1,0,0,Good,Good,55000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC025,Projector / Display - MR02,Other,1,1,0,0,Overdue,Good,55000,Preventive maintenance overdue,Dispatch maintenance technician immediately,No - Service / Repair Existing
+FAC003,Dedicated Desk,Furniture,30,30,0,0,Good,Good,14000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC006,Meeting Room Chair,Furniture,64,64,0,0,Overdue,Good,7500,Preventive maintenance overdue,Dispatch maintenance technician immediately,No - Service / Repair Existing
+FAC024,Projector / Display - MR01,Other,1,1,0,0,Good,Good,55000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC023,Locker,Other,60,60,0,0,Good,Good,6500,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC014,Printer Toner Cartridge,Printing,8,8,0,0,,Good,6500,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC028,Projector / Display - MR05,Other,1,1,0,0,Good,Good,55000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC007,Cabin Desk,Furniture,12,12,0,0,Good,Good,16000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC022,Drinking Water Can (20L),Drinking Water,13,13,0,0,,Fair,90,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC002,Hot Desk Ergonomic Chair,Furniture,40,40,0,0,Good,Good,9500,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC008,Cabin Ergonomic Chair,Furniture,12,12,0,0,Good,Good,12000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC021,Water Dispenser,Drinking Water,5,5,0,0,Good,Fair,14000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC009,Wi-Fi Access Point - Open Floor,Internet,6,6,0,0,Due Soon,Fair,12000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC020,Ventilation / Exhaust Fan,Climate Control,6,6,0,0,Good,Good,3500,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,4,4,0,0,Good,Good,12000,Fully functional,Routine inspection and maintenance schedule,No - Service / Repair Existing
+FAC031,Projector / Display - MR08,Other,1,1,0,0,Overdue,Good,55000,Preventive maintenance overdue,Dispatch maintenance technician immediately,No - Service / Repair Existing

@@ -1,0 +1,5 @@
+workspace_type,records,mean_utilization,median_utilization,mean_utilization_pct,median_utilization_pct
+Cabin,5110,0.29239939334637965,0.1667,29.24,16.67
+Dedicated Desk,5110,0.5933729354207437,0.6667,59.34,66.67
+Hot Desk,5110,0.4359001956947162,0.35,43.59,35.0
+Meeting Room,5110,0.26360078277886495,0.125,26.36,12.5

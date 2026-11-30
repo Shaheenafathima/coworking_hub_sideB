@@ -1,0 +1,4 @@
+sentiment,records,mean_rating
+Negative,308,2.0
+Neutral,521,3.0
+Positive,2571,4.434850252819914

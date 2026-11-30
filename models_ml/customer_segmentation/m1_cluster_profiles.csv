@@ -1,0 +1,6 @@
+cluster,member_count,member_share_pct,monthly_spending,visit_frequency,avg_visit_duration_hours,workspace_booking_count,meeting_room_hours,event_participation_count,networking_sessions_attended,guest_invites,weekend_visit_ratio,feedback_rating,days_since_last_visit,membership_duration_months,suggested_segment_name
+0,495,24.8,107.94,4.42,3.57,3.39,1.95,0.45,0.34,0.41,0.2,3.64,57.79,8.25,At-risk / less-recent users
+1,516,25.8,237.47,18.75,7.64,13.77,2.39,1.09,1.14,0.72,0.07,4.39,8.07,24.34,Engaged workspace users
+2,343,17.2,269.17,11.99,4.51,7.31,4.6,7.44,7.81,3.07,0.22,4.65,12.52,18.87,Community-oriented users
+3,318,15.9,154.74,13.97,5.84,6.3,1.29,1.9,1.06,0.6,0.44,4.09,14.15,11.09,Engaged workspace users
+4,328,16.4,658.68,10.91,4.79,17.47,21.87,2.05,2.9,6.32,0.05,4.46,15.83,26.29,Engaged workspace users

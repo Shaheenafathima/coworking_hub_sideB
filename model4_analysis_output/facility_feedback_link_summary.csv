@@ -1,0 +1,16 @@
+facility_id,facility_name_usage,facility_category,linked_feedback_records,mean_feedback_rating,negative_feedback_records,negative_feedback_pct
+FAC001,Hot Desk Table,Furniture,2,3.0,0,0.0
+FAC002,Hot Desk Ergonomic Chair,Furniture,235,4.02,15,6.38
+FAC004,Dedicated Desk Ergonomic Chair,Furniture,283,4.18,10,3.53
+FAC006,Meeting Room Chair,Furniture,50,4.44,1,2.0
+FAC008,Cabin Ergonomic Chair,Furniture,82,4.35,4,4.88
+FAC009,Wi-Fi Access Point - Open Floor,Internet,568,4.14,16,2.82
+FAC010,Wi-Fi Access Point - Meeting & Cabin,Internet,119,4.32,6,5.04
+FAC012,Printer / Scanner / Photocopier,Printing,125,4.14,1,0.8
+FAC015,Power Sockets - Open Floor,Electrical,91,4.07,2,2.2
+FAC016,Power Sockets - Meeting & Cabin,Electrical,23,4.43,0,0.0
+FAC018,Air Conditioner - Open Floor,Climate Control,109,4.18,3,2.75
+FAC019,Air Conditioner - Meeting & Cabin,Climate Control,16,3.94,0,0.0
+FAC021,Water Dispenser,Drinking Water,115,4.21,0,0.0
+FAC023,Locker,Other,2,3.0,0,0.0
+FAC024,Projector / Display - MR01,Other,1,2.0,1,100.0

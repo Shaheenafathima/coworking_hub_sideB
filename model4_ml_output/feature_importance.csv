@@ -1,0 +1,15 @@
+feature,importance
+numeric__hour,0.32639100549181316
+numeric__calendar_day_of_week,0.3205260641117273
+numeric__total_capacity,0.10960454210790173
+categorical__workspace_type_Dedicated Desk,0.09821964617153499
+numeric__is_holiday,0.06603607717361025
+categorical__workspace_type_Hot Desk,0.019564677261006833
+numeric__calendar_is_weekend,0.01826259129654135
+numeric__calendar_day,0.011436006549717121
+numeric__calendar_month,0.008666450136751882
+categorical__workspace_type_Cabin,0.006426709654754531
+categorical__workspace_type_Meeting Room,0.005877987600750479
+numeric__is_event_day,0.005623963447209286
+numeric__is_exam_season,0.0023372611278625393
+numeric__calendar_year,0.0010270178688186076

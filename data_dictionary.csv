@@ -1,0 +1,89 @@
+file,column,data_type,role,description,valid_values_or_range
+customer_workspace_usage.csv,usage_id,string,ID/key,Unique usage record ID (U000001...),unique
+customer_workspace_usage.csv,booking_id,string,ID/key,Booking ID; one booking per usage record in this file,unique
+customer_workspace_usage.csv,member_id,string,ID/key,Customer ID; same IDs as 1_customer_segmentation_dataset (M0001-M2000),exists in dataset 1
+customer_workspace_usage.csv,workspace_id,string,ID/key,"Workspace instance: HD01-40, DD01-30, MR01-08, CB01-12",prefix matches workspace_type
+customer_workspace_usage.csv,workspace_type,category,Input (known before use),Type of workspace booked,"Hot Desk, Dedicated Desk, Meeting Room, Cabin"
+customer_workspace_usage.csv,usage_date,date,Input (known before use),Date of (planned) usage,2025-10-01..2026-09-30
+customer_workspace_usage.csv,start_hour,int,Input (known before use),Start hour,7..20
+customer_workspace_usage.csv,duration_hours,float,Outcome (known only after use),ACTUAL usage hours; 0 for Cancelled/No-show,"0..10, <= booked_duration_hours"
+customer_workspace_usage.csv,booking_status,category,Outcome (known only after use),Result of the booking,"Completed, Cancelled, No-show"
+customer_workspace_usage.csv,advance_booking_days,int,Input (known before use),Days between booking and use,0..~25
+customer_workspace_usage.csv,membership_type,category,Input (known before use),Member's plan (from dataset 1),"Daily, Weekly, Monthly, Premium"
+customer_workspace_usage.csv,monthly_spending,float INR,Context,"Member's spend for that calendar month = dataset-1 spending x 40 (assumed INR rate) x monthly variation. Member-level, NOT the sum of rows in this sample",INR >= 0
+customer_workspace_usage.csv,workspace_price_inr,float INR,Outcome (known only after use),Amount charged for this usage. 0 when covered by the plan; no-show fee for meeting rooms/cabins; 0 for cancelled,INR >= 0
+customer_workspace_usage.csv,discount_inr,float INR,Outcome (known only after use),Plan/promo discount on the charged amount,0 <= discount <= price
+customer_workspace_usage.csv,customer_rating,int,Outcome (known only after use),Overall rating. Blank = customer did not respond (~38% of Completed) or booking not completed,1..5 or blank
+customer_workspace_usage.csv,workspace_condition_rating,int,Outcome (known only after use),Condition rating (blank if not given),1..5 or blank
+customer_workspace_usage.csv,workspace_cleanliness_rating,int,Outcome (known only after use),Cleanliness rating (blank if not given),1..5 or blank
+customer_workspace_usage.csv,internet_quality_rating,int,Outcome (known only after use),Internet rating (blank if not given),1..5 or blank
+customer_workspace_usage.csv,facility_satisfaction_rating,int,Outcome (known only after use),Facility rating (blank if not given),1..5 or blank
+customer_workspace_usage.csv,preferred_workspace_type,category,Context,RECORDED preferred workspace from the member profile (dataset 1),4 workspace types
+customer_workspace_usage.csv,reason_for_workspace_choice,category,Context,RECORDED reason at booking time. Blank = not recorded (~30%); never inferred,"Quiet work, Team meeting, Privacy, Low price, Long working hours, Convenient location, Availability, Other"
+customer_workspace_usage.csv,reason_for_not_booking,category,Outcome (known only after use),RECORDED reason given for Cancelled/No-show. Blank when booking completed or no reason recorded,"Price too high, No availability, Facility problem, Poor internet, Uncomfortable furniture, Unsuitable workspace, No current need, Other"
+customer_workspace_usage.csv,customer_segment,category,Derived / Leakage-risk,INFERRED by a rule on the member's whole-period profile in dataset 1 (meeting hours>=10 -> Meeting-focused; visits<8 -> Occasional; spend<180 -> Budget-conscious; else Frequent). NOT a recorded fact; do not use as an input when predicting outcomes in the same period,"Frequent User, Occasional User, Meeting-focused User, Budget-conscious User"
+customer_workspace_usage.csv,is_repeat_customer,0/1,Derived,1 if the member has an EARLIER record in this file (past information only),"0,1"
+customer_workspace_usage.csv,data_origin,category,Context,Origin of the record,Synthetic (100%)
+customer_workspace_usage.csv,booked_duration_hours,float,Input (known before use) (extra column),Extra column: booked length; needed to bill no-shows and to bound actual duration,0.5..10
+facility_usage_log.csv,facility_usage_id,string,ID/key,Unique log ID,unique
+facility_usage_log.csv,facility_id,string,ID/key,Matches facility_inventory_maintenance.facility_id,exists in inventory
+facility_usage_log.csv,facility_name,string,Context,Facility name,matches inventory
+facility_usage_log.csv,facility_category,category,Context,Facility category,"Furniture, Internet, Printing, Electrical, Climate Control, Drinking Water, Other"
+facility_usage_log.csv,member_id,string,ID/key,Customer using the facility; blank for staff/system incident rows,blank or exists in dataset 1
+facility_usage_log.csv,booking_id,string,ID/key,Linked booking (Completed only); blank for incident rows,blank or exists in usage file
+facility_usage_log.csv,workspace_id,string,ID/key,Linked workspace; blank for incident rows,blank or valid ID
+facility_usage_log.csv,usage_date,date,Input (known before use),Date of use / incident start,in range
+facility_usage_log.csv,usage_hour,int,Input (known before use),"Hour of use, inside the booked window; incident start hour for incident rows",7..20
+facility_usage_log.csv,usage_count,int,Outcome (known only after use),"Uses/transactions (sessions, print+scan jobs, refills, charging sessions); 0 for incident rows. Synthetic, derived from bookings - not real monitoring",int >= 0
+facility_usage_log.csv,usage_duration_minutes,int,Outcome (known only after use),"Duration where measurable (blank for printing, water, cables); downtime minutes for incident rows",minutes >= 0
+facility_usage_log.csv,available_quantity_at_time,int,Input (known before use),Working units not in use (furniture) or working units (services); stock on hand for consumables,<= working_quantity_at_time
+facility_usage_log.csv,working_quantity_at_time,int,Input (known before use),Working units that day (total minus broken/under repair); stock for consumables,<= total_quantity
+facility_usage_log.csv,facility_availability_rate,float,Input (known before use),working_quantity / total_quantity; blank for consumables (not meaningful),0..1
+facility_usage_log.csv,facility_issue_reported,0/1,Outcome (known only after use),1 if an issue was reported at that use (or incident row),"0,1"
+facility_usage_log.csv,facility_issue_type,category,Outcome (known only after use),Type of issue; blank if none,"Broken, Unavailable, Low Stock, Slow Internet, Power Failure, Poor Cooling, Empty Water Dispenser, Paper Shortage, Toner Shortage, Other"
+facility_usage_log.csv,issue_severity,category,Outcome (known only after use),Severity; blank if none,"Low, Medium, High, Critical"
+facility_usage_log.csv,customer_satisfaction_rating,int,Outcome (known only after use),Facility satisfaction where given (blank otherwise),1..5 or blank
+facility_usage_log.csv,data_origin,category,Context,Origin of the record,Synthetic (100%)
+facility_inventory_maintenance.csv,inventory_record_id,string,ID/key,Unique snapshot ID,unique
+facility_inventory_maintenance.csv,facility_id,string,ID/key,Asset/facility ID. FAC001-FAC023 pooled assets/consumables; FAC024-FAC031 = projector per meeting room,31 facilities
+facility_inventory_maintenance.csv,facility_name,string,Context,Facility name,
+facility_inventory_maintenance.csv,facility_category,category,Context,Category,"Furniture, Internet, Printing, Electrical, Climate Control, Drinking Water, Other"
+facility_inventory_maintenance.csv,facility_location,string,Context,Room/area in the hub,
+facility_inventory_maintenance.csv,workspace_id,string,ID/key,Set only for per-room assets (projectors MR01-MR08); blank for pooled assets,blank or valid ID
+facility_inventory_maintenance.csv,total_quantity,int,Context,Durable: units owned. Consumable: units on hand incl. defective,int >= 0
+facility_inventory_maintenance.csv,working_quantity,int,Input (known before use),Units currently working (consumable: usable stock),<= total
+facility_inventory_maintenance.csv,damaged_quantity,int,Input (known before use),Units awaiting repair/replacement (not yet under maintenance),working + damaged <= total
+facility_inventory_maintenance.csv,unavailable_quantity,int,Input (known before use),= total - working (damaged + under maintenance),damaged <= unavailable <= total
+facility_inventory_maintenance.csv,minimum_required_quantity,int,Context,"Minimum desired working units (furniture: based on 90th-percentile occupancy in dataset 4, a fixed planning parameter); consumables: minimum stock",int >= 0
+facility_inventory_maintenance.csv,stock_quantity,int,Input (known before use),Consumables only: stock on hand; blank for durable assets,blank for durable
+facility_inventory_maintenance.csv,minimum_stock_level,int,Context,Consumables only: re-order trigger level,blank for durable
+facility_inventory_maintenance.csv,reorder_quantity,int,Derived,"Consumables: standard order size. Durable: units to replace when action = Replace, else 0",int >= 0
+facility_inventory_maintenance.csv,unit_replacement_cost_inr,float INR,Context,Estimated cost per unit (consumable: unit price),INR >= 0
+facility_inventory_maintenance.csv,maintenance_cost_inr,float INR,Outcome (known only after use),Preventive + repair cost incurred in the snapshot month (replacement purchases excluded; consumables 0),INR >= 0
+facility_inventory_maintenance.csv,daily_operating_cost_inr,float INR,Context,"Estimated running cost/day; blank where not meaningful (furniture, sockets, lockers)",INR >= 0 or blank
+facility_inventory_maintenance.csv,last_maintenance_date,date,Input (known before use),Last preventive maintenance (durable only; blank for consumables = not applicable),<= record_date
+facility_inventory_maintenance.csv,next_maintenance_due_date,date,Derived,last maintenance + interval (durable only),> last_maintenance_date
+facility_inventory_maintenance.csv,maintenance_status,category,Derived,Out of Service > Under Repair (any unit unavailable) > Overdue > Due Soon (<=15 days) > Good; blank for consumables,"Good, Due Soon, Overdue, Under Repair, Out of Service"
+facility_inventory_maintenance.csv,condition_status,category,Derived,From units unavailable vs minimum required (consumables: stock vs minimum; never 'Damaged'),"Good, Fair, Damaged, Critical"
+facility_inventory_maintenance.csv,supplier_lead_time_days,int,Context,Expected restock/replacement lead time,days >= 0
+facility_inventory_maintenance.csv,last_inspection_date,date,Input (known before use),Last inspection / stock check,<= record_date
+facility_inventory_maintenance.csv,inspection_frequency_days,int,Context,Inspection interval,days > 0
+facility_inventory_maintenance.csv,reported_issue_count_30d,int,Input (known before use),Incidents in the 30 days up to record_date; equals incident rows in facility_usage_log,int >= 0
+facility_inventory_maintenance.csv,record_date,date,Context,Month-end snapshot date,"12 snapshots, 2025-10-31..2026-09-30"
+facility_inventory_maintenance.csv,data_origin,category,Context,Origin of the record,Synthetic (100%)
+facility_inventory_maintenance.csv,related_utilization_30d,float,Input (known before use) (extra column),Extra: mean utilization_rate (dataset 4) of the related workspace types over the previous 30 days (past only),0..1
+facility_inventory_maintenance.csv,avg_daily_demand_30d,float,Input (known before use) (extra column),Extra: consumables only - mean daily consumption over previous 30 days,blank for durable
+facility_inventory_maintenance.csv,recommended_action,category,Derived / Leakage-risk (extra column),"Extra: RULE-BASED recommendation, NOT a model output. Replace/Repair if units damaged; Restock if consumable below minimum or days-of-cover < lead time+3; Schedule Maintenance if due/overdue; Inspect if >=3 issues/30d; No Additional Purchase if capacity >= 1.4x requirement and utilization < 35%; else No Action. Do not use as an input when learning to predict it","No Action, No Additional Purchase, Schedule Maintenance, Inspect, Repair, Replace, Restock"
+customer_feedback.csv,feedback_id,string,ID/key,Unique feedback ID,unique
+customer_feedback.csv,member_id,string,ID/key,Customer,exists in dataset 1
+customer_feedback.csv,booking_id,string,ID/key,Related booking; blank for ~6% general feedback,blank or exists in usage file
+customer_feedback.csv,feedback_date,date,Outcome (known only after use),"0-3 days after usage, capped at 2026-09-30",in range
+customer_feedback.csv,workspace_type,category,Context,Workspace type of the booking,4 workspace types
+customer_feedback.csv,facility_name,string,Context,Facility concerned; blank when category is not facility-related,matches inventory names
+customer_feedback.csv,feedback_category,category,Outcome (known only after use),Topic of the feedback,"Price, Availability, Comfort, Cleanliness, Internet, Printing, Power, Cooling, Drinking Water, Noise, Privacy, Other"
+customer_feedback.csv,feedback_text,string,Outcome (known only after use),"Short templated text with varied wording, consistent with sentiment/category",
+customer_feedback.csv,sentiment,category,Outcome (known only after use),"Derived from rating: 1-2 Negative, 3 Neutral, 4-5 Positive","Positive, Neutral, Negative"
+customer_feedback.csv,satisfaction_rating,int,Outcome (known only after use),Equals the booking's overall rating when one exists,1..5
+customer_feedback.csv,requested_improvement,string,Outcome (known only after use),Requested change (templated),
+customer_feedback.csv,would_use_again,0/1,Outcome (known only after use),Likelihood rises with rating,"0,1"
+customer_feedback.csv,data_origin,category,Context,Origin of the record,Synthetic (100%)

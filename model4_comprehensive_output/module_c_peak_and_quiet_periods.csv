@@ -1,0 +1,99 @@
+day_of_week,hour,mean_occupancy_rate,mean_occupied,mean_unoccupied,occupancy_percent,period_classification,business_action
+Wednesday,13,0.849922641509434,19.547169811320753,2.952830188679245,84.9922641509434,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Tuesday,13,0.8389841346153847,19.528846153846153,2.9711538461538463,83.89841346153847,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Wednesday,12,0.8271221698113207,20.00943396226415,2.490566037735849,82.71221698113207,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Wednesday,14,0.8111641509433962,18.07547169811321,4.4245283018867925,81.11641509433963,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Tuesday,12,0.8066519230769231,19.658653846153847,2.8413461538461537,80.66519230769231,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Thursday,13,0.7996009615384616,18.653846153846153,3.8461538461538463,79.96009615384617,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Tuesday,14,0.789585576923077,17.966346153846153,4.533653846153846,78.95855769230769,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Thursday,12,0.7743990384615385,18.8125,3.6875,77.43990384615384,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Thursday,14,0.7572899038461538,17.08173076923077,5.418269230769231,75.72899038461539,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Wednesday,11,0.7565268867924528,18.95754716981132,3.542452830188679,75.65268867924529,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Monday,13,0.7535668269230769,18.173076923076923,4.326923076923077,75.35668269230769,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Tuesday,11,0.7450350961538461,18.778846153846153,3.7211538461538463,74.50350961538462,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Monday,12,0.7407874999999999,18.721153846153847,3.7788461538461537,74.07875,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Monday,14,0.7276836538461539,17.14903846153846,5.350961538461538,72.76836538461538,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Wednesday,15,0.7065245283018867,16.132075471698112,6.367924528301887,70.65245283018868,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Thursday,11,0.7057326923076922,17.83653846153846,4.663461538461538,70.57326923076921,Peak Period (Congestion Risk),Enforce booking duration limits; surge/standard pricing; open spillover hot-desks
+Tuesday,15,0.6966740384615384,16.115384615384617,6.384615384615385,69.66740384615385,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,13,0.6857379807692308,16.75,5.75,68.57379807692308,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,12,0.6799673076923077,17.379807692307693,5.1201923076923075,67.99673076923078,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Monday,11,0.6745990384615385,17.596153846153847,4.903846153846154,67.45990384615385,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Thursday,15,0.6692302884615385,15.26923076923077,7.230769230769231,66.92302884615385,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,14,0.646075,15.3125,7.1875,64.6075,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Monday,15,0.6293302884615385,14.865384615384615,7.634615384615385,62.933028846153846,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,11,0.6284442307692307,16.471153846153847,6.028846153846154,62.84442307692307,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Wednesday,10,0.6282231132075472,16.41509433962264,6.084905660377358,62.82231132075472,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Tuesday,10,0.6161072115384616,16.28846153846154,6.211538461538462,61.61072115384616,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Thursday,10,0.5787254807692308,15.326923076923077,7.173076923076923,57.87254807692308,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Monday,10,0.57628125,15.653846153846153,6.846153846153846,57.628125,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,15,0.5644245192307692,13.596153846153847,8.903846153846153,56.442451923076916,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Wednesday,16,0.5575084905660377,13.160377358490566,9.339622641509434,55.75084905660377,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Tuesday,16,0.5378581730769231,12.903846153846153,9.596153846153847,53.785817307692305,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,10,0.5137028846153846,14.096153846153847,8.403846153846153,51.37028846153846,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Thursday,16,0.5071298076923078,12.177884615384615,10.322115384615385,50.712980769230775,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Monday,16,0.4950701923076923,12.211538461538462,10.288461538461538,49.50701923076923,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Wednesday,9,0.47476415094339625,13.231132075471699,9.268867924528301,47.47641509433962,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Tuesday,9,0.4627399038461538,12.95673076923077,9.54326923076923,46.27399038461538,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,16,0.4557677884615385,11.322115384615385,11.177884615384615,45.57677884615385,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Thursday,9,0.43040576923076923,12.149038461538462,10.350961538461538,43.04057692307693,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Monday,9,0.42816298076923076,12.16826923076923,10.33173076923077,42.816298076923076,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Wednesday,17,0.4202070754716981,10.60377358490566,11.89622641509434,42.02070754716981,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Tuesday,17,0.41370240384615387,10.471153846153847,12.028846153846153,41.370240384615386,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Thursday,17,0.3969548076923077,9.961538461538462,12.538461538461538,39.69548076923077,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Monday,17,0.3850980769230769,10.009615384615385,12.490384615384615,38.50980769230769,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,9,0.38349182692307693,10.899038461538462,11.600961538461538,38.34918269230769,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Wednesday,8,0.37114669811320755,10.589622641509434,11.910377358490566,37.11466981132075,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Tuesday,8,0.36826730769230764,10.576923076923077,11.923076923076923,36.826730769230764,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Monday,8,0.3462759615384616,10.01923076923077,12.48076923076923,34.627596153846156,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Thursday,8,0.34567403846153844,9.8125,12.6875,34.567403846153844,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,17,0.34435096153846156,9.033653846153847,13.466346153846153,34.43509615384615,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Wednesday,18,0.33538066037735853,8.816037735849056,13.683962264150944,33.53806603773585,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Tuesday,18,0.32908846153846155,8.798076923076923,13.701923076923077,32.908846153846156,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Thursday,18,0.3139442307692307,8.375,14.125,31.394423076923072,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Tuesday,7,0.3111807692307692,8.860576923076923,13.639423076923077,31.11807692307692,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Friday,8,0.31069903846153846,9.067307692307692,13.432692307692308,31.069903846153846,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Wednesday,7,0.30723679245283014,8.783018867924529,13.716981132075471,30.723679245283016,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Monday,18,0.30709326923076924,8.350961538461538,14.149038461538462,30.709326923076922,Moderate / Standard Period,Maintain standard operational schedule and staffing
+Tuesday,19,0.2912283653846154,8.024038461538462,14.475961538461538,29.122836538461538,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Thursday,7,0.28461971153846155,8.225961538461538,14.274038461538462,28.461971153846154,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Monday,7,0.2845355769230769,8.288461538461538,14.211538461538462,28.45355769230769,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Wednesday,19,0.2817617924528302,7.85377358490566,14.64622641509434,28.176179245283016,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Friday,18,0.27884423076923076,7.701923076923077,14.798076923076923,27.884423076923078,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Thursday,19,0.2752423076923077,7.5625,14.9375,27.52423076923077,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Monday,19,0.2736783653846154,7.677884615384615,14.822115384615385,27.36783653846154,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Tuesday,20,0.26886971153846156,7.5,15.0,26.886971153846158,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Wednesday,20,0.26670990566037733,7.443396226415095,15.056603773584905,26.670990566037734,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Friday,7,0.2644245192307692,7.615384615384615,14.884615384615385,26.44245192307692,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Thursday,20,0.25877740384615383,7.2548076923076925,15.245192307692308,25.877740384615382,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Monday,20,0.25668990384615387,7.206730769230769,15.29326923076923,25.668990384615388,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Friday,19,0.24230865384615383,6.855769230769231,15.64423076923077,24.23086538461538,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,12,0.23898846153846154,6.764423076923077,15.735576923076923,23.898846153846154,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Friday,20,0.22688221153846153,6.471153846153846,16.028846153846153,22.688221153846154,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,13,0.22596394230769232,6.1875,16.3125,22.59639423076923,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,14,0.21045865384615384,5.5576923076923075,16.942307692307693,21.045865384615382,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,11,0.20865288461538462,6.100961538461538,16.39903846153846,20.865288461538462,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,15,0.19719615384615383,5.206730769230769,17.29326923076923,19.719615384615384,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,10,0.17868365384615384,5.259615384615385,17.240384615384617,17.868365384615384,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,12,0.1532014423076923,4.644230769230769,17.85576923076923,15.32014423076923,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,16,0.15179951923076923,4.091346153846154,18.408653846153847,15.179951923076922,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,13,0.1437451923076923,4.235576923076923,18.264423076923077,14.37451923076923,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,9,0.14206490384615383,4.384615384615385,18.115384615384617,14.206490384615384,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,11,0.1326875,4.206730769230769,18.29326923076923,13.26875,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,14,0.1226326923076923,3.644230769230769,18.85576923076923,12.26326923076923,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,17,0.11886538461538462,3.375,19.125,11.886538461538462,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,8,0.11578076923076923,3.5625,18.9375,11.578076923076923,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,10,0.11109471153846154,3.543269230769231,18.95673076923077,11.109471153846155,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,15,0.11061442307692307,3.2403846153846154,19.259615384615383,11.061442307692307,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,18,0.10408365384615384,3.0336538461538463,19.466346153846153,10.408365384615385,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,7,0.09655048076923077,2.9471153846153846,19.552884615384617,9.655048076923077,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,20,0.09098317307692307,2.605769230769231,19.89423076923077,9.098317307692307,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Saturday,19,0.0903423076923077,2.6923076923076925,19.807692307692307,9.034230769230769,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,16,0.08998173076923077,2.673076923076923,19.826923076923077,8.998173076923077,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,9,0.08854086538461538,2.8509615384615383,19.64903846153846,8.854086538461537,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,17,0.07627740384615385,2.2788461538461537,20.221153846153847,7.627740384615385,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,8,0.07519711538461539,2.375,20.125,7.519711538461539,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,18,0.06590432692307692,1.9230769230769231,20.576923076923077,6.590432692307692,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,7,0.06550288461538462,1.9375,20.5625,6.550288461538462,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,20,0.06221538461538461,1.7644230769230769,20.735576923076923,6.221538461538461,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
+Sunday,19,0.059972596153846154,1.75,20.75,5.997259615384616,Quiet Period (Surplus Capacity),"Offer targeted off-peak flex passes, student study bundles, or host community events"
